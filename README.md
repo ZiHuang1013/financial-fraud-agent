@@ -1,47 +1,44 @@
-# 青盾：自进化金融反诈智能体
+# 青盾：自进化金融欺诈识别智能体
 
-面向青年转账场景的轻量反诈 Demo。系统读取转账语境或聊天文本，输出风险等级、诈骗类型、命中信号、解释、追问与干预建议；后续通过红队案例生成、裁判评测、失败驱动技能更新和跨轮回放实现可审计的“自我进化”。
+当前版本是可运行的 Demo V0.5，包括透明规则基线、ChatAnywhere 大模型接入、结构化风险结果、浏览器界面和小型评测集。
 
-## 当前阶段
+## 快速启动
 
-- `MVP-0`：规则型离线 Demo，可直接运行，不需要 API Key。
-- `MVP-1`：接入大模型，完成结构化反诈判断与案例检索。
-- `MVP-2`：接入 Challenger、Judge、Skill Analyzer 和 Replay。
-- 正式阶段：收集并标注真实授权数据，完成固定测试集和消融实验。
+1. 安装 Python 3.10 或更高版本，并在安装时勾选 `Add Python to PATH`。
+2. 双击 `start_demo.bat`，或者在项目目录执行 `python app.py`。
+3. 浏览器打开 <http://127.0.0.1:8000>。
 
-## 快速运行
+不配置 API Key 也能使用规则模式。
+
+## 配置 ChatAnywhere
+
+复制 `.env.example` 并重命名为 `.env`，填写：
+
+```env
+CHATANYWHERE_API_KEY=你的密钥
+CHATANYWHERE_BASE_URL=https://api.chatanywhere.tech/v1
+CHATANYWHERE_MODEL=deepseek-v3.2
+LLM_TIMEOUT_SECONDS=60
+```
+
+`.env` 已被 Git 忽略。禁止将真实密钥提交到 GitHub。
+
+## 评测
 
 ```powershell
-python -m src.demo
+python evaluate.py rules
+python evaluate.py llm
 python -m unittest discover -s tests -v
 ```
 
-## 目录
+规则基线故意保持简单，用于和后续大模型、技能库版本比较，不代表最终效果。样例数据位于 `data/demo_cases.jsonl`，系统提示词位于 `prompts/fraud_detector_system.txt`。
 
-```text
-data/               示例案例、后续标注数据
-docs/               设计文档与协作说明
-src/detector/       反诈判断、规则和输出结构
-src/evolution/      红队、裁判、技能更新与回放接口
-src/retrieval/      案例检索接口
-tests/              自动测试
-```
+## 下一阶段
 
-## 协作约定
+- 扩充并人工复核 50—100 条案例；
+- 保存预测轨迹和失败案例；
+- 从失败案例中提炼候选技能；
+- 建立 Hard Probe 与 Easy Probe；
+- 比较技能更新前后的召回率、误报率和稳定性。
 
-1. `main` 只保留可运行版本。
-2. 功能分支建议：`agent-dev`、`frontend-dev`、`data-dev`。
-3. 禁止提交密码、API Key、身份证号、银行卡号、手机号和未经授权的聊天记录。
-4. 第三方论文仓库不复制进本仓库，只在文档中引用来源。
-5. 每次提交尽量只完成一个明确任务，并附测试结果。
-
-## 参考工作
-
-- Ctx2Skill：对抗式技能发现与 Cross-Time Replay
-- Agent0：能力边界任务和不确定性筛选
-- OPID：episode-level / step-level 层次化技能
-- MultiAgent4Fraud：欺诈场景、行为轨迹检测与防御评测
-- RogueAgent：多智能体适应、共享反思与干预研究
-
-本项目仅用于比赛原型和研究演示，不替代银行风控、公安机关判断或法律意见。
-
+本项目仅用于比赛研究和风险提示，不构成公安、司法或银行的最终认定。真实数据必须脱敏。
