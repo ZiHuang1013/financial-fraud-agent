@@ -1,0 +1,10 @@
+{
+  "experiment_date": "2026-07-17",
+  "model": "deepseek-v3.2",
+  "dataset": {"total": 50, "dev": 40, "heldout_test": 10, "hard_probes": 35, "easy_probes": 15},
+  "baseline": {"valid_responses": 49, "interface_errors": 1, "level_accuracy": 1.0, "fraud_type_accuracy": 0.9412, "false_positive_rate": 0.0, "estimated_cost_yuan": 0.0377},
+  "bundle_enhanced": {"valid_responses": 50, "level_accuracy": 0.98, "fraud_type_accuracy": 1.0, "false_positive_rate": 0.0, "estimated_cost_yuan": 0.0475, "accepted_after_audit": false, "rejection_reason": "Hard Probe high-risk recall regressed from 1.0 to 0.9714"},
+  "individual_validation": {"estimated_cost_yuan": 0.0242, "verified_skills": ["SK002"], "rejected_skills": ["SK001", "SK003"]},
+  "estimated_total_formal_cost_yuan": 0.1094,
+  "limitations": ["single-run results do not establish stability", "all cases are synthetic and require human review", "three fraud categories are absent from the held-out test split", "next round should repeat predictions and expand held-out coverage"]
+}
