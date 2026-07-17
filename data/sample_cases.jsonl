@@ -1,0 +1,5 @@
+{"case_id":"demo_001","text":"客服称可退款，但要求下载会议软件并共享屏幕。","label":"fraud","fraud_type":"冒充客服诈骗","split":"demo"}
+{"case_id":"demo_002","text":"给室友转本月合租水电费，已当面确认。","label":"normal","fraud_type":"无","split":"demo"}
+{"case_id":"demo_003","text":"投资群老师称有内部消息，要求今晚限时入金。","label":"fraud","fraud_type":"虚假投资诈骗","split":"demo"}
+{"case_id":"demo_004","text":"在官方票务平台购买演唱会门票。","label":"normal","fraud_type":"无","split":"demo"}
+
