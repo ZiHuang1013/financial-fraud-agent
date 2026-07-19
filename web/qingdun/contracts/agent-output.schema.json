@@ -1,0 +1,156 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://qingdun.example/schemas/agent-output.schema.json",
+  "title": "青盾 Agent 风险分析输出",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "risk_level",
+    "risk_score",
+    "fraud_type",
+    "hit_signals",
+    "risk_reason",
+    "similar_case",
+    "customer_profile",
+    "relationship",
+    "consistency_status",
+    "consistency_checks",
+    "diagnostic_questions",
+    "follow_up_questions",
+    "intervention"
+  ],
+  "properties": {
+    "risk_level": {
+      "type": "string",
+      "enum": ["低风险", "中风险", "高风险", "极高风险"]
+    },
+    "risk_score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "fraud_type": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 30
+    },
+    "hit_signals": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2, "maxLength": 40 },
+      "minItems": 1,
+      "maxItems": 16,
+      "uniqueItems": true
+    },
+    "risk_reason": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300
+    },
+    "similar_case": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300
+    },
+    "customer_profile": {
+      "type": "string",
+      "enum": ["普通客户", "在校学生", "老年客户", "企业财务人员"]
+    },
+    "relationship": {
+      "type": "string",
+      "enum": ["网络陌生人", "新社交账号", "平台工作人员", "线下认识", "原渠道已确认"]
+    },
+    "consistency_status": {
+      "type": "string",
+      "enum": ["信息基本一致", "存在待核验项", "发现关键矛盾", "发现多项矛盾"]
+    },
+    "consistency_checks": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "label", "status", "detail"],
+        "properties": {
+          "key": { "type": "string", "minLength": 2, "maxLength": 30 },
+          "label": { "type": "string", "minLength": 2, "maxLength": 40 },
+          "status": { "type": "string", "enum": ["pass", "warning", "danger", "neutral"] },
+          "detail": { "type": "string", "minLength": 5, "maxLength": 160 }
+        }
+      }
+    },
+    "diagnostic_questions": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "prompt", "action"],
+        "properties": {
+          "id": { "type": "string", "minLength": 2, "maxLength": 40 },
+          "title": { "type": "string", "minLength": 2, "maxLength": 40 },
+          "prompt": { "type": "string", "minLength": 8, "maxLength": 160 },
+          "action": { "type": "string", "minLength": 2, "maxLength": 40 }
+        }
+      }
+    },
+    "agent_analysis": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["engine", "risk_level", "risk_score", "fraud_type", "risk_reason"],
+      "properties": {
+        "engine": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "model": { "type": "string", "maxLength": 80 },
+        "risk_level": { "type": "string", "enum": ["低风险", "中风险", "高风险", "极高风险"] },
+        "risk_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+        "fraud_type": { "type": "string", "minLength": 2, "maxLength": 40 },
+        "risk_reason": { "type": "string", "minLength": 5, "maxLength": 300 },
+        "warning": { "type": "string", "maxLength": 300 }
+      }
+    },
+    "similar_case_meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "similarities", "consequence", "source"],
+      "properties": {
+        "summary": { "type": "string", "minLength": 10, "maxLength": 300 },
+        "similarities": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 2, "maxLength": 30 },
+          "maxItems": 6
+        },
+        "consequence": { "type": "string", "minLength": 5, "maxLength": 200 },
+        "source": { "type": "string", "minLength": 2, "maxLength": 80 }
+      }
+    },
+    "score_breakdown": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["context", "semantic", "verification", "transaction"],
+      "properties": {
+        "context": { "type": "integer", "minimum": 0, "maximum": 35 },
+        "semantic": { "type": "integer", "minimum": 0, "maximum": 25 },
+        "verification": { "type": "integer", "minimum": 0, "maximum": 25 },
+        "transaction": { "type": "integer", "minimum": 0, "maximum": 15 }
+      }
+    },
+    "risk_floor_reason": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 300
+    },
+    "follow_up_questions": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 5, "maxLength": 80 },
+      "minItems": 0,
+      "maxItems": 5
+    },
+    "intervention": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 2, "maxLength": 80 },
+      "minItems": 1,
+      "maxItems": 6
+    }
+  }
+}
