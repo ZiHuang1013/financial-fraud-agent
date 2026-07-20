@@ -3,9 +3,8 @@ name = "financial-fraud-agent"
 version = "0.1.0"
 description = "A lightweight self-evolving financial fraud detection agent demo"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = ["reportlab>=4.0"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
 testpaths = ["tests"]
-

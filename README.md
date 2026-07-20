@@ -1,14 +1,18 @@
 # 青盾：自进化金融欺诈识别智能体
 
-当前版本是可运行的 Demo V0.5，包括透明规则基线、ChatAnywhere 大模型接入、结构化风险结果、浏览器界面和小型评测集。
+当前版本是可运行的团队 Demo，包括透明规则基线、ChatAnywhere 大模型接入、结构化风险结果、青盾手机银行风格原型和小型评测集。
 
 ## 快速启动
 
 1. 安装 Python 3.10 或更高版本，并在安装时勾选 `Add Python to PATH`。
-2. 双击 `start_demo.bat`，或者在项目目录执行 `python app.py`。
-3. 浏览器打开 <http://127.0.0.1:8000>。
+2. 在项目目录执行 `python app.py`。
+3. 浏览器打开 <http://127.0.0.1:8000> 查看队友原有 Agent Demo，打开 <http://127.0.0.1:8000/qingdun/> 查看青盾完整原型。
 
 不配置 API Key 也能使用规则模式。
+
+青盾原型会在本地调用团队 Agent 的 `/api/analyze` 接口；接口不可用时保留本地语境风控结果。截图 OCR 仅在 macOS 上调用 Apple Vision，图片在本机临时处理并立即删除；其他系统仍可使用手动输入和规则模式。风险处置凭证通过本地 `/api/report` 接口生成 PDF。
+
+如需单独查看青盾原型的说明、接口字段和演示路径，见 [`web/qingdun/README.md`](web/qingdun/README.md)。
 
 ## 配置 ChatAnywhere
 

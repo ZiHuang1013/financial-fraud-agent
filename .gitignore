@@ -9,9 +9,10 @@ venv/
 outputs/
 logs/
 tmp/
+output/
+web/qingdun/bin/
 .docx_review/
 references/
 source_plan.docx
 project_tasks.docx
 *.db
-

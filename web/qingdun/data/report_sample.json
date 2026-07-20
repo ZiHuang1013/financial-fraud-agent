@@ -1,0 +1,38 @@
+{
+  "event_id": "QD-20260713-090512",
+  "created_at": "2026-07-13 09:05:12",
+  "generated_at": "2026-07-13 09:12:30",
+  "purpose": "兼职刷单",
+  "amount": 3680,
+  "recipient_masked": "陌***户",
+  "new_recipient": true,
+  "customer_profile": "在校学生",
+  "relationship": "网络陌生人",
+  "repeat_warning": true,
+  "risk_level": "极高风险",
+  "risk_score": 89,
+  "fraud_type": "刷单返利诈骗",
+  "action": "冷静期与人工核验",
+  "hit_signals": ["高收益诱导", "限时催促", "保密要求", "异常资金动作", "陌生个人账户"],
+  "risk_reason": "该转账语境疑似刷单返利诈骗，同时命中高收益诱导、限时催促、保密要求和异常资金动作等要素，建议立即停止转账并进入冷静期。",
+  "score_breakdown": {
+    "context": 35,
+    "semantic": 16,
+    "verification": 23,
+    "transaction": 15
+  },
+  "risk_floor_reason": "语境与核验问答同时密集命中，触发极高风险底线。",
+  "consistency_status": "发现多项矛盾",
+  "consistency_checks": [
+    {"key": "purpose", "label": "申报用途与聊天语境", "status": "danger", "detail": "申报用途与截图话术不一致，存在用途伪装。"},
+    {"key": "account", "label": "对方身份与收款主体", "status": "danger", "detail": "项目名义与个人收款账户不一致。"}
+  ],
+  "intervention": ["立即暂停本次转账", "进入 10 分钟冷静期", "联系官方渠道或拨打 96110", "建议银行端人工核验"],
+  "timeline": [
+    {"time": "2026-07-13 09:05:12", "event": "完成转账语境风险评估"},
+    {"time": "2026-07-13 09:06:03", "event": "用户执行进入冷静期"},
+    {"time": "2026-07-13 09:06:04", "event": "生成银行端人工核验记录"}
+  ],
+  "data_source": "用户主动填写文本与核验问答",
+  "model_version": "青盾 Mock Risk Engine v1.2"
+}

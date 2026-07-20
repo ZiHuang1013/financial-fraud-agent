@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>青盾反诈专家 Agent 原型</title>
+    <link rel="stylesheet" href="styles.css?v=1.4">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">工</span>
+          <div>
+            <p class="eyebrow">模拟中国工商银行手机银行 · 非官方产品</p>
+            <h1>青盾转账安全助手</h1>
+          </div>
+        </div>
+        <div class="topbar-status">
+          <span class="status-pill live" id="service-status">本地风控已就绪</span>
+          <span class="status-pill data-boundary">不使用真实银行数据</span>
+          <span class="status-pill demo-badge">竞赛演示原型</span>
+          <button type="button" class="presentation-button" id="presentation-mode-button">进入录屏模式</button>
+        </div>
+      </header>
+
+      <main class="workspace">
+        <nav class="side-nav" aria-label="原型模块">
+          <div class="nav-group customer-group">
+            <p class="nav-group-label">客户服务</p>
+            <button class="nav-item active" data-view="workflow">
+              <span class="nav-mark">1</span>
+              转账风险评估
+            </button>
+            <button class="nav-item" data-view="result">
+              <span class="nav-mark">2</span>
+              风险评估结果
+            </button>
+          </div>
+          <div class="nav-group">
+            <p class="nav-group-label">风险管理</p>
+            <button class="nav-item" data-view="dashboard">
+              <span class="nav-mark">3</span>
+              风险监测看板
+            </button>
+          </div>
+          <div class="nav-group engineering-group">
+            <p class="nav-group-label">演示配置</p>
+            <button class="nav-item" data-view="interface">
+              <span class="nav-mark">4</span>
+              系统接入管理
+            </button>
+          </div>
+        </nav>
+
+        <section class="view active" id="workflow-view">
+          <div class="flow-layout">
+            <section class="panel transfer-panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="section-label">客户转账环节</p>
+                  <h2>境内转账</h2>
+                </div>
+                <span class="secure-label">安全环境</span>
+              </div>
+
+              <div class="scenario-picker" aria-label="演示场景">
+                <span>快速演示</span>
+                <button type="button" class="scenario-button active" data-scenario="investment">虚假投资</button>
+                <button type="button" class="scenario-button" data-scenario="coached">用途伪装</button>
+                <button type="button" class="scenario-button" data-scenario="refund">客服退款</button>
+                <button type="button" class="scenario-button" data-scenario="normal">正常转账</button>
+              </div>
+
+              <form id="transfer-form" class="form-grid">
+                <label>
+                  转账金额
+                  <input type="number" id="amount" min="1" value="3680" inputmode="decimal">
+                </label>
+                <label>
+                  收款人/账户备注
+                  <input type="text" id="recipient" value="陌生个人账户">
+                </label>
+                <label>
+                  转账用途
+                  <select id="purpose">
+                    <option value="兼职刷单">兼职刷单</option>
+                    <option value="投资理财">投资理财</option>
+                    <option value="客服退款">客服退款</option>
+                    <option value="游戏交易">游戏交易</option>
+                    <option value="票务演出">票务演出</option>
+                    <option value="校园贷">校园贷</option>
+                    <option value="租房押金">租房押金</option>
+                    <option value="亲友借款">亲友借款</option>
+                    <option value="日常消费">日常消费</option>
+                  </select>
+                </label>
+                <label>
+                  客户特征
+                  <select id="customer-profile">
+                    <option value="普通客户">普通客户</option>
+                    <option value="在校学生" selected>在校学生</option>
+                    <option value="老年客户">老年客户</option>
+                    <option value="企业财务人员">企业财务人员</option>
+                  </select>
+                </label>
+                <label>
+                  与对方的关系
+                  <select id="relationship">
+                    <option value="网络陌生人" selected>网络认识，未线下见面</option>
+                    <option value="新社交账号">熟人使用的新社交账号</option>
+                    <option value="平台工作人员">自称平台或机构工作人员</option>
+                    <option value="线下认识">线下认识的亲友或商户</option>
+                    <option value="原渠道已确认">已通过原联系方式确认</option>
+                  </select>
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="new-recipient" checked>
+                  新收款人或首次转账
+                </label>
+              </form>
+
+              <div class="question-block" id="question-block">
+                <div class="block-title">
+                  <span class="alert-dot"></span>
+                  交易安全核验
+                </div>
+                <label class="checkbox-row">
+                  <input type="checkbox" data-question="urgency" checked>
+                  对方要求尽快转账或错过就失效
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" data-question="secrecy" checked>
+                  对方要求不要告诉家人、老师或银行
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" data-question="prepay" checked>
+                  对方要求先垫付、充值、交保证金或解冻费
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" data-question="coaching">
+                  对方教我如何向银行解释，或要求隐瞒真实用途
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" data-question="remote">
+                  对方要求共享屏幕、下载会议软件，或仅用短视频证明身份
+                </label>
+              </div>
+
+              <div class="verification-context">
+                <div class="block-title">独立核验情况</div>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="identity-verified">
+                  已在对方不参与的情况下，通过原电话或当面方式确认身份
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="official-channel-verified">
+                  已在官方网站、官方 App 或线下机构核对交易事项
+                </label>
+                <label class="checkbox-row">
+                  <input type="checkbox" id="repeat-warning">
+                  近 7 天已收到过同类交易风险提醒
+                </label>
+              </div>
+
+              <label class="text-area-label">
+                聊天文本或转账说明
+                <textarea id="chat-text" rows="8">老师带单稳赚，名额只剩今天。先转到这个个人账户做入金，不要告诉家人，完成后返利和本金一起退。</textarea>
+              </label>
+
+              <div class="upload-row">
+                <label class="file-drop">
+                  <input type="file" id="screenshot-input" accept="image/*">
+                  选择聊天截图
+                  <span>仅识别本次主动上传的图片，不读取其他应用</span>
+                </label>
+                <div class="ocr-preview" id="ocr-preview">
+                  <span class="empty-state">未上传截图</span>
+                </div>
+              </div>
+
+              <div class="action-row">
+                <button type="button" class="primary-button" id="analyze-button">开始识别风险</button>
+                <button type="button" class="secondary-button" id="reset-button">重置输入</button>
+              </div>
+            </section>
+
+            <aside class="panel preview-panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="section-label">综合风险评估</p>
+                  <h2>实时风险评估结果</h2>
+                </div>
+                <span class="status-pill" id="preview-level">待识别</span>
+              </div>
+              <div class="score-meter">
+                <div class="score-value" id="preview-score">--</div>
+                <div class="meter-track">
+                  <div class="meter-fill" id="meter-fill"></div>
+                </div>
+                <p id="preview-reason">填写转账信息后，系统会融合规则、文本语义、追问结果和交易基础特征。</p>
+              </div>
+              <div class="signal-list" id="preview-signals"></div>
+              <div class="mini-flow">
+                <div class="mini-step done">转账字段</div>
+                <div class="mini-step done">语境补采</div>
+                <div class="mini-step">Agent 解释</div>
+                <div class="mini-step">分层干预</div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view" id="result-view">
+          <div class="result-layout">
+            <section class="panel result-summary">
+              <div class="risk-banner" id="risk-banner">
+                <div>
+                  <p class="section-label">智能风控评估</p>
+                  <h2 id="result-level">待识别</h2>
+                </div>
+                <div class="result-score" id="result-score">--</div>
+              </div>
+              <div class="result-grid">
+                <div>
+                  <p class="field-label">风险场景判定</p>
+                  <strong id="result-type">--</strong>
+                </div>
+                <div>
+                  <p class="field-label">建议处置措施</p>
+                  <strong id="result-action">--</strong>
+                </div>
+              </div>
+              <p class="reason-text" id="result-reason">请先在“转账风险评估”页完成一次风险识别。</p>
+              <div class="tag-list" id="result-tags"></div>
+              <div class="agent-trace" id="agent-trace" hidden>
+                <div>
+                  <p class="field-label">团队 Agent 联合判断</p>
+                  <strong id="agent-trace-title">等待 Agent 返回</strong>
+                </div>
+                <p id="agent-trace-reason"></p>
+              </div>
+
+              <section class="consistency-section" aria-label="关键信息一致性核验">
+                <div class="score-heading">
+                  <div>
+                    <p class="field-label">交叉验证</p>
+                    <strong>关键信息一致性核验</strong>
+                  </div>
+                  <span class="consistency-status" id="consistency-status">等待评估</span>
+                </div>
+                <div class="consistency-grid" id="consistency-grid"></div>
+              </section>
+
+              <section class="score-explanation" id="score-explanation" aria-label="风险评分构成">
+                <div class="score-heading">
+                  <div>
+                    <p class="field-label">可解释评分</p>
+                    <strong>风险评分构成</strong>
+                  </div>
+                  <span id="score-floor-note">等待评估</span>
+                </div>
+                <div class="score-breakdown" id="score-breakdown"></div>
+                <div class="score-thresholds" aria-label="风险分级区间">
+                  <span class="threshold low">0-34 低风险</span>
+                  <span class="threshold medium">35-59 中风险</span>
+                  <span class="threshold high">60-79 高风险</span>
+                  <span class="threshold critical">80-100 极高风险</span>
+                </div>
+              </section>
+            </section>
+
+            <section class="panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="section-label">风险说明与处置</p>
+                  <h2>风险核验与处置建议</h2>
+                </div>
+              </div>
+              <div class="case-box">
+                <div class="case-heading">
+                  <span>脱敏案例库</span>
+                  <span id="case-source">案例待匹配</span>
+                </div>
+                <p id="similar-case">暂无案例。</p>
+                <div class="case-similarities" id="case-similarities"></div>
+                <div class="case-consequence">
+                  <span>典型风险后果</span>
+                  <strong id="case-consequence">--</strong>
+                </div>
+              </div>
+              <section class="wakeup-section" aria-label="诊断式风险核验">
+                <div class="case-heading">
+                  <span>诊断式唤醒核验</span>
+                  <span id="wakeup-progress">0/0 已核验</span>
+                </div>
+                <p class="wakeup-intro">请暂时离开对方的通话或屏幕共享环境，逐项完成独立核验。完成核验不会自动放行高风险交易。</p>
+                <div class="wakeup-questions" id="wakeup-questions"></div>
+              </section>
+              <div class="intervention-list" id="intervention-list"></div>
+              <div class="action-feedback" id="action-feedback" hidden></div>
+              <div class="action-row">
+                <button class="primary-button" id="primary-resolution">执行风险处置</button>
+                <button class="secondary-button" id="mark-verified">登记核验结果</button>
+                <button class="emergency-button" id="open-emergency-assist">已经转账，立即止付</button>
+                <button class="ghost-button" data-nav-target="dashboard">查看风险监测看板</button>
+              </div>
+
+              <section class="emergency-assist" id="emergency-assist" hidden>
+                <div class="emergency-heading">
+                  <div>
+                    <p class="section-label">转账后紧急保护</p>
+                    <h3>止付协助清单</h3>
+                  </div>
+                  <span class="urgency-badge" id="urgency-badge">黄金处置窗口</span>
+                </div>
+                <p>资金是否能够止付以银行和公安机关实际处理结果为准。请立即使用官方渠道，不要继续向对方付款。</p>
+                <label class="elapsed-select">
+                  转账距今时间
+                  <select id="elapsed-time">
+                    <option value="10">15 分钟以内</option>
+                    <option value="45">15-60 分钟</option>
+                    <option value="360">1-24 小时</option>
+                    <option value="2880">超过 24 小时</option>
+                  </select>
+                </label>
+                <div class="emergency-progress">
+                  <span id="emergency-progress-text">0/4 已完成</span>
+                  <span class="emergency-track"><span id="emergency-progress-fill"></span></span>
+                </div>
+                <div class="emergency-steps" id="emergency-steps"></div>
+                <div class="emergency-actions">
+                  <button type="button" class="secondary-button" id="copy-stop-summary">复制止付信息摘要</button>
+                  <span id="copy-stop-feedback" aria-live="polite"></span>
+                </div>
+              </section>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="dashboard-view">
+          <div class="dashboard-grid">
+            <section class="stat-card">
+              <p>高风险拦截</p>
+              <strong id="stat-high">0</strong>
+              <span>本地演示记录</span>
+            </section>
+            <section class="stat-card">
+              <p>平均风险分</p>
+              <strong id="stat-score">0</strong>
+              <span>最近识别样本</span>
+            </section>
+            <section class="stat-card">
+              <p>已触发干预</p>
+              <strong id="stat-interventions">0</strong>
+              <span>暂停/核验/提醒</span>
+            </section>
+            <section class="stat-card">
+              <p>止付协助</p>
+              <strong id="stat-emergency">0</strong>
+              <span>已转账风险事件</span>
+            </section>
+
+            <section class="panel chart-panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="section-label">风险监测分析</p>
+                  <h2>风险场景类型分布</h2>
+                </div>
+              </div>
+              <div class="bar-chart" id="fraud-chart"></div>
+            </section>
+
+            <section class="panel records-panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="section-label">风险事件明细</p>
+                  <h2>近期风险评估记录</h2>
+                </div>
+                <span class="table-note">单条记录可生成一页式 PDF 核验凭证</span>
+              </div>
+              <div class="records-table" id="records-table"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="interface-view">
+          <div class="interface-layout">
+            <section class="panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="section-label">Agent 接口规范</p>
+                  <h2>风险评估结果数据结构</h2>
+                </div>
+                <button class="ghost-button" id="copy-json">复制示例</button>
+              </div>
+              <pre class="json-box" id="json-output"></pre>
+            </section>
+            <section class="panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="section-label">系统接入状态</p>
+                  <h2>模块接入与数据准备</h2>
+                </div>
+              </div>
+              <ul class="check-list">
+                <li><span class="check done"></span>前端已按统一字段渲染结果</li>
+                <li><span class="check done"></span>Mock 风险评分可替换为真实 Agent API</li>
+                <li><span class="check done"></span>截图已接入本机中文 OCR 真功能</li>
+                <li><span class="check done"></span>银行端看板已接入本地识别记录</li>
+                <li><span class="check wait"></span>等待 A 提供稳定 Prompt 与规则库</li>
+                <li><span class="check wait"></span>等待 C 提供标注案例与 Mock JSON 批量样本</li>
+              </ul>
+            </section>
+          </div>
+        </section>
+      </main>
+      <footer class="competition-footer">
+        第十七届“工行杯”竞赛演示 · 主赛道：金融安全服务 · 支撑方向：数字金融、青年群体服务
+      </footer>
+    </div>
+
+    <script src="app.js?v=1.4"></script>
+  </body>
+</html>
