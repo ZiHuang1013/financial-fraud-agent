@@ -1,0 +1,1 @@
+{"experiment_name":"chinese_rule_baseline_v1","dataset_version":"0.1.0","split":["dev","validation"],"engine":"rule","model":"","repeat_count":1,"random_seed":20260721,"skills":[]}

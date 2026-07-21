@@ -1,0 +1,4 @@
+run,requests,valid,total_cost_yuan,average_cost_yuan,average_latency_seconds,median_latency_seconds,p95_latency_seconds
+rule,200,200,0.0,0.0,0.0001056,0.0000918,0.0001301
+llm_baseline_smoke,40,40,0.0343464,0.00085866,30.5583,28.4354,53.8550
+llm_sk002_smoke,40,40,0.0368520,0.00092130,30.5699,25.5690,64.1210
