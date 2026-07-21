@@ -1,0 +1,8 @@
+{
+  "splits": {
+    "dev": 120,
+    "test": 40,
+    "validation": 40
+  },
+  "group_policy": "source_group_id atomic"
+}

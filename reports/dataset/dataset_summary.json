@@ -1,0 +1,71 @@
+{
+  "dataset_version": "0.1.0",
+  "generated_at": "2026-07-21",
+  "seed": 20260721,
+  "total_sources": 10,
+  "source_levels": {
+    "S": 5,
+    "A": 3,
+    "B": 2
+  },
+  "source_verification": {
+    "verified": 10
+  },
+  "total_cases": 200,
+  "labels": {
+    "fraud": 110,
+    "insufficient": 20,
+    "normal": 70
+  },
+  "construction_types": {
+    "controlled_synthetic": 60,
+    "information_insufficient": 20,
+    "normal_counterfactual": 70,
+    "public_case_rewritten": 50
+  },
+  "fraud_types": {
+    "ai_impersonation": 11,
+    "fake_investment": 11,
+    "impersonated_acquaintance_or_leader": 11,
+    "impersonated_customer_service": 11,
+    "insufficient": 20,
+    "loan_or_credit": 11,
+    "normal": 70,
+    "phishing_or_account_takeover": 11,
+    "romance_or_trust_fraud": 11,
+    "ticket_game_virtual_goods": 33
+  },
+  "risk_levels": {
+    "high": 110,
+    "low": 70,
+    "medium": 20
+  },
+  "risk_stages": {
+    "initial_contact": 20,
+    "not_applicable": 70,
+    "payment_completed": 22,
+    "preparing_payment": 33,
+    "repeated_payment": 44,
+    "sensitive_information": 11
+  },
+  "probe_types": {
+    "easy": 70,
+    "hard": 60,
+    "standard": 70
+  },
+  "difficulty": {
+    "easy": 30,
+    "hard": 60,
+    "medium": 110
+  },
+  "splits": {
+    "dev": 120,
+    "test": 40,
+    "validation": 40
+  },
+  "multi_actor_cases": 10,
+  "conversation_cases": 10,
+  "human_review_status": {
+    "unreviewed": 200
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "auto_quality_status": {
+    "accepted": 200
+  },
+  "human_review_status": {
+    "unreviewed": 200
+  },
+  "privacy_pattern_hits": [],
+  "warning": "自动审核不能替代两名组员独立人工审核；accepted表示自动结构检查通过。"
+}
