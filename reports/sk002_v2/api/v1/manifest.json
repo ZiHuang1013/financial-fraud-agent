@@ -1,0 +1,26 @@
+{
+  "experiment_id": "v1-20260721182344",
+  "started_at": "2026-07-21T18:23:44.009348+08:00",
+  "finished_at": "2026-07-21T18:29:35.170029+08:00",
+  "dataset_version": "0.1.0",
+  "case_count": 14,
+  "splits": [
+    "dev"
+  ],
+  "model": "deepseek-v3.2",
+  "engine": "llm",
+  "skills_loaded": [
+    "SK002@1.0.0"
+  ],
+  "prompt_path": "prompts/experiments/chinese_sk002_system_v1.txt",
+  "prompt_sha256": "d153eb26d557917623d6cd99ce39ace92b9b091a597e7f2dadd0d024d7da6ea7",
+  "temperature": 0.1,
+  "max_tokens": 900,
+  "repeat_count": 1,
+  "random_seed": 20260721,
+  "price_config": {
+    "input_per_1k": 0.0012,
+    "output_per_1k": 0.0018
+  },
+  "human_review_warning": true
+}

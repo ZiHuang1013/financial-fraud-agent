@@ -1,0 +1,24 @@
+{
+  "experiment_id": "baseline-20260721181731",
+  "started_at": "2026-07-21T18:17:31.912969+08:00",
+  "finished_at": "2026-07-21T18:23:44.006359+08:00",
+  "dataset_version": "0.1.0",
+  "case_count": 14,
+  "splits": [
+    "dev"
+  ],
+  "model": "deepseek-v3.2",
+  "engine": "llm",
+  "skills_loaded": [],
+  "prompt_path": "prompts/experiments/chinese_baseline_system_v1.txt",
+  "prompt_sha256": "2dd156a42a790b7625840c8aa080ba6850cf5a82a87ea59491e94def137a52bd",
+  "temperature": 0.1,
+  "max_tokens": 900,
+  "repeat_count": 1,
+  "random_seed": 20260721,
+  "price_config": {
+    "input_per_1k": 0.0012,
+    "output_per_1k": 0.0018
+  },
+  "human_review_warning": true
+}

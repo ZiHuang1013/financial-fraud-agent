@@ -1,0 +1,21 @@
+{
+  "skill_id": "SK002",
+  "candidate_version": "2.0.0",
+  "decision": "ACCEPT",
+  "scope": "development_only",
+  "formal_or_production_claim": false,
+  "sealed_test_used": false,
+  "reasons": [
+    "target recall improved from 0.8333 to 1.0 versus SK002 v1",
+    "normal false-positive rate remained 0",
+    "non-target fraud recall remained 1.0",
+    "high-risk-to-insufficient regressions decreased from 1 to 0",
+    "no API or parse errors in v2"
+  ],
+  "limitations": [
+    "14 synthetic development cases only",
+    "single run at temperature 0.1",
+    "v2 token usage is about 2.33 times v1",
+    "requires routed loading and repeated validation before broader acceptance"
+  ]
+}

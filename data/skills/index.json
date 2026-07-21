@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "active_versions": {
+    "SK002": "2.0.0"
+  },
+  "entries": [
+    {
+      "skill_id": "SK002",
+      "version": "1.0.0",
+      "path": "data/skills/SK002_v1.json",
+      "status": "legacy"
+    },
+    {
+      "skill_id": "SK002",
+      "version": "2.0.0",
+      "path": "data/skills/SK002_v2.json",
+      "status": "candidate_accepted_for_development"
+    }
+  ]
+}

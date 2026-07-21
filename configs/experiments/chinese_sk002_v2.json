@@ -1,0 +1,21 @@
+{
+  "experiment_name": "chinese_sk002_v2_development",
+  "dataset_version": "sk002-dev-1.0.0",
+  "dataset": "data/development/sk002_v2_cases.jsonl",
+  "split": ["dev"],
+  "engine": "llm",
+  "model": "deepseek-v3.2",
+  "temperature": 0.1,
+  "max_tokens": 900,
+  "timeout_seconds": 60,
+  "max_retries": 2,
+  "repeat_count": 1,
+  "variants": ["baseline", "SK002@1.0.0", "SK002@2.0.0"],
+  "prompt_paths": {
+    "baseline": "prompts/experiments/chinese_baseline_system_v1.txt",
+    "SK002@1.0.0": "prompts/experiments/chinese_sk002_system_v1.txt",
+    "SK002@2.0.0": "prompts/experiments/chinese_sk002_system_v2.txt"
+  },
+  "sealed_test_used": false,
+  "random_seed": 20260721
+}

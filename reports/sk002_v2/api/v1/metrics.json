@@ -1,0 +1,137 @@
+{
+  "counts": {
+    "total": 14,
+    "valid": 14,
+    "fraud": 9,
+    "normal": 3,
+    "insufficient": 2
+  },
+  "binary": {
+    "tp": 8,
+    "fp": 0,
+    "tn": 3,
+    "fn": 1,
+    "precision": 1.0,
+    "recall": 0.8888888888888888,
+    "f1": 0.9411764705882353,
+    "false_positive_rate": 0.0
+  },
+  "three_class": {
+    "accuracy": 0.9285714285714286,
+    "macro_f1": 0.9137254901960784,
+    "per_class": {
+      "fraud": {
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353,
+        "support": 9
+      },
+      "normal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 3
+      },
+      "insufficient": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8,
+        "support": 2
+      }
+    },
+    "confusion_matrix": {
+      "fraud": {
+        "fraud": 8,
+        "normal": 0,
+        "insufficient": 1
+      },
+      "normal": {
+        "fraud": 0,
+        "normal": 3,
+        "insufficient": 0
+      },
+      "insufficient": {
+        "fraud": 0,
+        "normal": 0,
+        "insufficient": 2
+      }
+    }
+  },
+  "fraud_type": {
+    "all_fraud_accuracy": 1.0,
+    "detected_fraud_accuracy": 1.0,
+    "by_type": {
+      "冒充熟人或领导诈骗": {
+        "support": 6,
+        "accuracy": 1.0
+      },
+      "冒充客服诈骗": {
+        "support": 1,
+        "accuracy": 1.0
+      },
+      "虚假投资理财诈骗": {
+        "support": 1,
+        "accuracy": 1.0
+      },
+      "票务或游戏交易诈骗": {
+        "support": 1,
+        "accuracy": 1.0
+      }
+    }
+  },
+  "risk": {
+    "accuracy": 0.8571428571428571,
+    "confusion_matrix": {
+      "低风险": {
+        "低风险": 3,
+        "中风险": 0,
+        "高风险": 0
+      },
+      "中风险": {
+        "低风险": 2,
+        "中风险": 0,
+        "高风险": 0
+      },
+      "高风险": {
+        "低风险": 0,
+        "中风险": 0,
+        "高风险": 9
+      }
+    },
+    "high_risk_recall": 1.0,
+    "high_to_medium": 0,
+    "high_to_low": 0,
+    "normal_to_medium": 0,
+    "normal_to_high": 0
+  },
+  "insufficient": {
+    "recall": 1.0,
+    "as_fraud_rate": 0.0,
+    "as_normal_rate": 0.0,
+    "with_questions_rate": 1.0,
+    "manual_review_rate": 1.0
+  },
+  "probes": {
+    "hard_recall": 0.5,
+    "hard_high_risk_recall": 1.0,
+    "easy_false_positive_rate": 0.0,
+    "easy_high_risk_count": 0
+  },
+  "engineering": {
+    "requests": 14,
+    "success": 14,
+    "api_errors": 0,
+    "api_error_rate": 0.0,
+    "parse_errors": 0,
+    "parse_error_rate": 0.0,
+    "prompt_tokens": 4365,
+    "completion_tokens": 3371,
+    "total_tokens": 7736,
+    "total_cost_yuan": 0.0113058,
+    "average_cost_yuan": 0.0008075571428571429,
+    "average_latency_seconds": 25.076412828573666,
+    "median_latency_seconds": 23.32884995000495,
+    "p95_latency_seconds": 41.31248475500469,
+    "max_latency_seconds": 55.09544830000959
+  }
+}
