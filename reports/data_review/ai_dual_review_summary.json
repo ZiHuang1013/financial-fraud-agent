@@ -1,0 +1,42 @@
+{
+  "review_type": "independent_dual_model_ai_prereview",
+  "human_review_completed": false,
+  "total": 174,
+  "reviewer_models": {
+    "A": [
+      "gpt-5.4-mini"
+    ],
+    "B": [
+      "gpt-4.1-mini"
+    ]
+  },
+  "reviewer_decisions": {
+    "A": {
+      "accept": 160,
+      "revise": 14
+    },
+    "B": {
+      "accept": 172,
+      "revise": 2
+    }
+  },
+  "agreement_status": {
+    "agreed_accept": 140,
+    "human_review_required": 10,
+    "evidence_disagreement": 20,
+    "risk_disagreement": 4
+  },
+  "label_agreement_rate": 1.0,
+  "type_agreement_rate": 1.0,
+  "risk_agreement_rate": 0.9770114942528736,
+  "complete_agreement_rate": 0.9080459770114943,
+  "cohen_kappa": {
+    "label": 1.0,
+    "fraud_type": 1.0,
+    "risk": 0.9588116936915612
+  },
+  "agreed_accept_count": 140,
+  "needs_human_review_count": 34,
+  "sealed_test_read": false,
+  "original_data_modified": false
+}

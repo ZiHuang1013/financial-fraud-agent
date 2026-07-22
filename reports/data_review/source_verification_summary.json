@@ -1,0 +1,20 @@
+{
+  "verification_date": "2026-07-22",
+  "method": "Directly opened registered public URLs and checked official page identity; case-level semantic alignment remains separately audited.",
+  "used_source_ids": ["SRC0001", "SRC0002", "SRC0003", "SRC0004", "SRC0005", "SRC0006", "SRC0007", "SRC0008"],
+  "results": [
+    {"source_id":"SRC0001","status":"reachable_official","authority":"最高人民法院","alignment_note":"页面含虚假中奖、钓鱼网站、保证金/公证费/税款等事实"},
+    {"source_id":"SRC0002","status":"reachable_official","authority":"最高人民法院","alignment_note":"官方典型案例页面可访问；具体衍生文本仍不得冒充原文"},
+    {"source_id":"SRC0003","status":"reachable_official","authority":"最高人民检察院","alignment_note":"官方金融投资诈骗典型案例页面可访问"},
+    {"source_id":"SRC0004","status":"reachable_official","authority":"国家互联网信息办公室","alignment_note":"官方未成年人电信网络诈骗典型案例页面可访问"},
+    {"source_id":"SRC0005","status":"reachable_official","authority":"广州市公安局","alignment_note":"官方未成年人游戏交易诈骗团伙页面可访问"},
+    {"source_id":"SRC0006","status":"reachable_official_republication","authority":"东莞市公安局页面，来源标注广东省公安厅","alignment_note":"页面明确列出虚假票务、私下交易、虚假链接和验证码等手法"},
+    {"source_id":"SRC0007","status":"reachable_official","authority":"南京市公安局","alignment_note":"官方征信修复风险警示页面可访问"},
+    {"source_id":"SRC0008","status":"reachable_official","authority":"北京市房山区政府/北京反诈","alignment_note":"官方冒充电商物流客服诈骗页面可访问"}
+  ],
+  "limitations": [
+    "Reachability and official ownership do not prove every generated or rewritten detail is source-supported.",
+    "normal_counterfactual, controlled_synthetic, information_insufficient and synthetic records are not real cases.",
+    "No sealed test case was opened for this review."
+  ]
+}

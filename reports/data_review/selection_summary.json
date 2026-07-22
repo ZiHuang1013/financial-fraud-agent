@@ -1,0 +1,29 @@
+{
+  "total": 174,
+  "sealed_test_read": false,
+  "labels": {
+    "fraud": 97,
+    "insufficient": 18,
+    "normal": 59
+  },
+  "splits": {
+    "dev": 134,
+    "validation": 40
+  },
+  "construction_types": {
+    "public_case_rewritten": 40,
+    "controlled_synthetic": 48,
+    "information_insufficient": 16,
+    "normal_counterfactual": 56,
+    "synthetic": 14
+  },
+  "selection_reasons": {
+    "dev_high_risk_fraud": 66,
+    "hard_probe": 48,
+    "all_validation": 40,
+    "all_insufficient": 16,
+    "all_normal": 56,
+    "easy_probe": 56,
+    "sk002_specialty_development": 14
+  }
+}
