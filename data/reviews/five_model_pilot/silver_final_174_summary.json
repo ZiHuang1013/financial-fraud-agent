@@ -1,0 +1,37 @@
+{
+  "total": 174,
+  "unique_case_ids": 174,
+  "sealed_test_included": false,
+  "unresolved_cases": 0,
+  "label_sources": {
+    "dual_model_agreement_silver": 124,
+    "five_model_plurality_silver": 50
+  },
+  "changed_from_original": {
+    "risk_level": 23
+  },
+  "final_label_counts": {
+    "fraud": 97,
+    "insufficient": 18,
+    "normal": 59
+  },
+  "final_type_counts": {
+    "phishing_or_account_takeover": 11,
+    "ai_impersonation": 11,
+    "fake_investment": 12,
+    "ticket_game_virtual_goods": 34,
+    "loan_or_credit": 11,
+    "impersonated_customer_service": 12,
+    "insufficient": 18,
+    "normal": 59,
+    "impersonated_acquaintance_or_leader": 6
+  },
+  "final_risk_counts": {
+    "high": 92,
+    "medium": 5,
+    "low": 77
+  },
+  "human_gold_confirmed": 0,
+  "dataset_grade": "model_consensus_silver",
+  "note": "50条由五模型多数投票裁决；124条由双模型一致结果裁决。全部无待处理状态，但仍不是两名真人确认的金标准。"
+}
