@@ -46,3 +46,7 @@ python -m unittest discover -s tests -v
 ## 阶段3.3
 运行：`C:\Users\86135\anaconda3\python.exe -m src.self_play.stage33 --dry-run` 或 `--run`。结果见 `reports/self_play/stage_3_3/STAGE_3_3_REPORT.md`。旧validation不重跑，正式test继续封存。
 
+
+## 阶段3.3.1
+结构化输出稳定性与补充验收：`C:\Users\86135\anaconda3\python.exe -m src.self_play.stage331 --dry-run`。诊断、开发复算、Shadow Holdout和总结分别使用 `--diagnose`、`--run-development`、`--run-shadow-holdout`、`--summarize`。结果见 `reports/self_play/stage_3_3_1/STAGE_3_3_1_REPORT.md`。
+

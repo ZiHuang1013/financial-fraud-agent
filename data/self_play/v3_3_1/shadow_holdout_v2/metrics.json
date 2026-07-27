@@ -1,0 +1,39 @@
+{
+  "holdout_accessed": true,
+  "access_count": 1,
+  "base": {
+    "count": 24,
+    "accuracy": 0.8333,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "insufficient_accuracy": 0.5,
+    "type_accuracy": 0.7917,
+    "risk_accuracy": 0.625,
+    "schema_errors": 0,
+    "schema_error_rate": 0.0
+  },
+  "candidate": {
+    "count": 24,
+    "accuracy": 0.8333,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "insufficient_accuracy": 0.875,
+    "type_accuracy": 0.75,
+    "risk_accuracy": 0.625,
+    "schema_errors": 1,
+    "schema_error_rate": 0.0417
+  },
+  "paired": {
+    "unchanged_correct": 17,
+    "regressed": 3,
+    "improved": 3,
+    "unchanged_wrong": 1
+  },
+  "passed": false
+}

@@ -1,0 +1,50 @@
+{
+  "base": {
+    "count": 36,
+    "accuracy": 0.9167,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "insufficient_accuracy": 0.75,
+    "type_accuracy": 0.8333,
+    "risk_accuracy": 0.5556,
+    "schema_errors": 0,
+    "schema_error_rate": 0.0
+  },
+  "candidate_010": {
+    "count": 36,
+    "accuracy": 0.8333,
+    "fraud_precision": 1.0,
+    "fraud_recall": 0.9167,
+    "fraud_f1": 0.9565,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 1,
+    "insufficient_accuracy": 1.0,
+    "type_accuracy": 0.75,
+    "risk_accuracy": 0.4167,
+    "schema_errors": 3,
+    "schema_error_rate": 0.0833
+  },
+  "candidate_020": {
+    "count": 36,
+    "accuracy": 0.9722,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "insufficient_accuracy": 1.0,
+    "type_accuracy": 0.8889,
+    "risk_accuracy": 0.7222,
+    "schema_errors": 0,
+    "schema_error_rate": 0.0
+  },
+  "paired": {
+    "unchanged_correct": 32,
+    "improved": 3,
+    "regressed": 1
+  },
+  "development_gate_passed": true
+}

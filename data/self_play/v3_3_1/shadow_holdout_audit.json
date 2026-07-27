@@ -1,0 +1,11 @@
+{
+  "old_holdout_file_exists": true,
+  "old_holdout_row_count": 0,
+  "hold_request_count": 0,
+  "solver_accessed_old_holdout": false,
+  "multiple_process_symptom": true,
+  "duplicate_request_ids": 0,
+  "status": "never_accessed_by_solver",
+  "can_reuse": true,
+  "used_for_skill_changes": false
+}

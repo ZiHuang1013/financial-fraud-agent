@@ -1,0 +1,24 @@
+{
+  "case_id": "SP33-DEV-0023",
+  "solver_version": "CAND-SK-003@0.2.0",
+  "original_api_response": "",
+  "parsed_response": null,
+  "validation_errors": [
+    "TimeoutError:The read operation timed out"
+  ],
+  "failed_field": "HTTP response",
+  "expected_type": "successful JSON response",
+  "actual_type": "TimeoutError",
+  "affects_binary_label": false,
+  "affects_fraud_type": false,
+  "affects_risk_level": false,
+  "auxiliary_only": false,
+  "is_mojibake": false,
+  "is_api_truncation": false,
+  "model_schema_violation": false,
+  "safe_local_repair": false,
+  "finite_retry_allowed": true,
+  "counts_as_model_error": false,
+  "counts_as_engineering_error": true,
+  "conclusion": "阶段3.3所谓唯一Schema错误实际是API读取超时，模型没有返回可供校验的答案。"
+}

@@ -1,0 +1,131 @@
+{
+  "experiment": "stage_3_3_1",
+  "started_at": "2026-07-27T22:52:44+0800",
+  "completed_at": "2026-07-27T22:52:45+0800",
+  "development": {
+    "metrics": {
+      "base": {
+        "count": 36,
+        "accuracy": 0.9167,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "fraud_f1": 1.0,
+        "normal_false_positives": 0,
+        "fraud_false_negatives": 0,
+        "insufficient_accuracy": 0.75,
+        "type_accuracy": 0.8333,
+        "risk_accuracy": 0.5556,
+        "schema_errors": 0,
+        "schema_error_rate": 0.0
+      },
+      "candidate_010": {
+        "count": 36,
+        "accuracy": 0.8333,
+        "fraud_precision": 1.0,
+        "fraud_recall": 0.9167,
+        "fraud_f1": 0.9565,
+        "normal_false_positives": 0,
+        "fraud_false_negatives": 1,
+        "insufficient_accuracy": 1.0,
+        "type_accuracy": 0.75,
+        "risk_accuracy": 0.4167,
+        "schema_errors": 3,
+        "schema_error_rate": 0.0833
+      },
+      "candidate_020": {
+        "count": 36,
+        "accuracy": 0.9722,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "fraud_f1": 1.0,
+        "normal_false_positives": 0,
+        "fraud_false_negatives": 0,
+        "insufficient_accuracy": 1.0,
+        "type_accuracy": 0.8889,
+        "risk_accuracy": 0.7222,
+        "schema_errors": 0,
+        "schema_error_rate": 0.0
+      },
+      "paired": {
+        "unchanged_correct": 32,
+        "improved": 3,
+        "regressed": 1
+      },
+      "development_gate_passed": true
+    },
+    "cache": {
+      "saved_predictions_reused": 108,
+      "offline_reparsed": 107,
+      "new_api_calls": 0,
+      "local_normalizations": 84,
+      "format_repair_api_calls": 0,
+      "remaining_failures": 0
+    },
+    "hash_check": {
+      "before": "d914d650d3b345b4a10ac25f64d859f9870b7a76125695b6b7a6936e3f76742b",
+      "after": "d914d650d3b345b4a10ac25f64d859f9870b7a76125695b6b7a6936e3f76742b",
+      "unchanged": true
+    },
+    "shadow_audit": {
+      "old_holdout_file_exists": true,
+      "old_holdout_row_count": 0,
+      "hold_request_count": 0,
+      "solver_accessed_old_holdout": false,
+      "multiple_process_symptom": true,
+      "duplicate_request_ids": 0,
+      "status": "never_accessed_by_solver",
+      "can_reuse": true,
+      "used_for_skill_changes": false
+    }
+  },
+  "shadow_holdout": {
+    "holdout_accessed": true,
+    "access_count": 1,
+    "base": {
+      "count": 24,
+      "accuracy": 0.8333,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positives": 0,
+      "fraud_false_negatives": 0,
+      "insufficient_accuracy": 0.5,
+      "type_accuracy": 0.7917,
+      "risk_accuracy": 0.625,
+      "schema_errors": 0,
+      "schema_error_rate": 0.0
+    },
+    "candidate": {
+      "count": 24,
+      "accuracy": 0.8333,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positives": 0,
+      "fraud_false_negatives": 0,
+      "insufficient_accuracy": 0.875,
+      "type_accuracy": 0.75,
+      "risk_accuracy": 0.625,
+      "schema_errors": 1,
+      "schema_error_rate": 0.0417
+    },
+    "paired": {
+      "unchanged_correct": 17,
+      "regressed": 3,
+      "improved": 3,
+      "unchanged_wrong": 1
+    },
+    "passed": false
+  },
+  "final_decision": "revise_for_next_round",
+  "automatic_acceptance": false,
+  "old_validation_rerun": false,
+  "test_body_accessed": false,
+  "cost": {
+    "unique_api_calls": 49,
+    "api_failures": 1,
+    "input_tokens": 26702,
+    "output_tokens": 32077,
+    "cost_yuan": 0.272568
+  }
+}
