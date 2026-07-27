@@ -1,0 +1,24 @@
+{
+  "mode": "dry_run_no_api",
+  "blueprints": 40,
+  "corruptions": 8,
+  "planned_calls_before_candidate": 57,
+  "maximum_calls_if_all_gates_pass": 178,
+  "planned_by_role": {
+    "challenger_batches": 4,
+    "corruptor_batches": 2,
+    "solver_base": 40,
+    "solver_sk002_max": 7,
+    "judge_primary_batches": 2,
+    "judge_secondary_batches_max": 2,
+    "skill_extractor_max": 1,
+    "candidate_solver_max": 40,
+    "validation_max": 80
+  },
+  "estimated_input_tokens": 150000,
+  "estimated_output_tokens": 85000,
+  "estimated_cost_yuan_upper_bound": 2.85,
+  "estimated_average_latency_seconds": 18,
+  "validation_accessed": false,
+  "validation_precondition": "multi-case candidate frozen and passes development gate"
+}

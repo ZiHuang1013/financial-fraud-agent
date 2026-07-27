@@ -1,0 +1,20 @@
+{
+  "automatic_acceptance": false,
+  "decisions": [
+    {
+      "skill_id": "CAND-SK-003",
+      "decision": "revise_for_next_round",
+      "development_gate_passed": true,
+      "fixed": 2,
+      "source_failures": 2,
+      "normal_false_positives": 1,
+      "development_decision": "ready_for_human_review",
+      "validation_decision": "revise_for_next_round",
+      "validation_reason": {
+        "delta_binary_accuracy": -0.075,
+        "delta_fraud_f1": -0.0314,
+        "delta_normal_false_positives": 0
+      }
+    }
+  ]
+}

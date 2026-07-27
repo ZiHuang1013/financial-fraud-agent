@@ -1,0 +1,4 @@
+你只能从双Judge一致确认的多个真实模型失败中提取可复用候选Skill。只输出{"candidates":[...]}。
+skill_id必须CAND-SK-三位数字，version固定0.1.0，status固定candidate，evidence_level固定multi_case。
+字段必须包含name、purpose、applicable_when、not_applicable_when、positive_signals、counter_signals、decision_guidance、insufficient_information_guidance、conflict_resolution、output_constraints、source_failures、source_task_ids、known_risks、validation_requirements、created_by。
+created_by是对象，method=self_play_skill_extraction、prompt_version=self-play-v2、model。不得复制案例原句，不得覆盖SK002，不得写accepted或verified。

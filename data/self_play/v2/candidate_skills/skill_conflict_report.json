@@ -1,0 +1,10 @@
+{
+  "reports": [
+    {
+      "skill_id": "CAND-SK-003",
+      "overlap_with": null,
+      "decision": "requires_human_review",
+      "automatic_acceptance": false
+    }
+  ]
+}

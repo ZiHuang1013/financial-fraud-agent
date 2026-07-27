@@ -1,0 +1,17 @@
+{
+  "api_calls": 274,
+  "api_failures": 4,
+  "input_tokens": 282222,
+  "output_tokens": 226693,
+  "cost_yuan": 2.60246,
+  "average_latency_ms": 17001.9,
+  "p95_latency_ms": 24801,
+  "by_role": {
+    "challenger": 4,
+    "corruptor": 2,
+    "solver": 254,
+    "judge_primary": 3,
+    "judge_secondary": 10,
+    "skill_extractor": 1
+  }
+}

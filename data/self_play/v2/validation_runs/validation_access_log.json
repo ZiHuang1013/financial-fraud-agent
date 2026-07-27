@@ -1,0 +1,10 @@
+{
+  "validation_accessed": true,
+  "access_count": 1,
+  "accessed_at": "2026-07-27T20:32:43+0800",
+  "candidate_manifest_sha256": "96ebca175b81ec51d63b916478fac01f17032fc23c3ea34219fa8875eb5b2571",
+  "actual_execution_complete": true,
+  "completed_at": "2026-07-27T20:53:09+0800",
+  "validation_case_count": 40,
+  "candidate_id": "CAND-SK-003"
+}

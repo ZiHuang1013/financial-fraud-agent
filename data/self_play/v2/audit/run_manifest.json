@@ -1,0 +1,43 @@
+{
+  "experiment": "self_play_stage_3_2",
+  "started_at": "2026-07-27T20:21:53+0800",
+  "completed_at": "2026-07-27T20:32:43+0800",
+  "result_kind": "synthetic_self_play_real_api_not_formal_performance",
+  "blueprint_count": 40,
+  "generated_task_count": 40,
+  "rejected_task_count": 0,
+  "corruption_count": 8,
+  "primary_judgment_count": 47,
+  "secondary_judgment_count": 23,
+  "confirmed_failure_count": 7,
+  "judge_disagreement_count": 1,
+  "candidate_skill_count": 1,
+  "candidate_auto_accepted": false,
+  "validation_accessed": true,
+  "cost_latency": {
+    "api_calls": 274,
+    "api_failures": 4,
+    "input_tokens": 282222,
+    "output_tokens": 226693,
+    "cost_yuan": 2.60246,
+    "average_latency_ms": 17001.9,
+    "p95_latency_ms": 24801,
+    "by_role": {
+      "challenger": 4,
+      "corruptor": 2,
+      "solver": 254,
+      "judge_primary": 3,
+      "judge_secondary": 10,
+      "skill_extractor": 1
+    }
+  },
+  "engineering_error_count": 1,
+  "validation_access_count": 1,
+  "validation_decision": "revise_for_next_round",
+  "base_schema_errors": 1,
+  "sk002_schema_errors": 0,
+  "candidate_schema_errors": 2,
+  "primary_solver_correct": 31,
+  "bad_questions_rejected_by_judge": 8,
+  "test_accessed": false
+}

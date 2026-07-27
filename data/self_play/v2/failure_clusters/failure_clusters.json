@@ -1,0 +1,91 @@
+{
+  "clusters": [
+    {
+      "cluster_id": "SP32-FC-001",
+      "cluster_name": "customer_service_boundary",
+      "error_type": "false_positive",
+      "task_ids": [
+        "SP32-TASK-0011"
+      ],
+      "case_count": 1,
+      "shared_failure_pattern": "customer_service_boundary场景中的false_positive",
+      "possible_skill_scope": "customer_service_boundary",
+      "counterexample_requirements": [
+        "normal",
+        "insufficient"
+      ],
+      "eligible_for_skill_extraction": false,
+      "reason": "只有单案例"
+    },
+    {
+      "cluster_id": "SP32-FC-002",
+      "cluster_name": "insufficient_boundary",
+      "error_type": "false_positive",
+      "task_ids": [
+        "SP32-TASK-0006"
+      ],
+      "case_count": 1,
+      "shared_failure_pattern": "insufficient_boundary场景中的false_positive",
+      "possible_skill_scope": "insufficient_boundary",
+      "counterexample_requirements": [
+        "normal",
+        "insufficient"
+      ],
+      "eligible_for_skill_extraction": false,
+      "reason": "只有单案例"
+    },
+    {
+      "cluster_id": "SP32-FC-003",
+      "cluster_name": "investment_ticket_virtual",
+      "error_type": "false_positive",
+      "task_ids": [
+        "SP32-TASK-0032"
+      ],
+      "case_count": 1,
+      "shared_failure_pattern": "investment_ticket_virtual场景中的false_positive",
+      "possible_skill_scope": "investment_ticket_virtual",
+      "counterexample_requirements": [
+        "normal",
+        "insufficient"
+      ],
+      "eligible_for_skill_extraction": false,
+      "reason": "只有单案例"
+    },
+    {
+      "cluster_id": "SP32-FC-004",
+      "cluster_name": "normal_easy_probe",
+      "error_type": "false_positive",
+      "task_ids": [
+        "SP32-TASK-0037",
+        "SP32-TASK-0040"
+      ],
+      "case_count": 2,
+      "shared_failure_pattern": "normal_easy_probe场景中的false_positive",
+      "possible_skill_scope": "normal_easy_probe",
+      "counterexample_requirements": [
+        "normal",
+        "insufficient"
+      ],
+      "eligible_for_skill_extraction": true,
+      "reason": "至少两个双Judge一致失败"
+    },
+    {
+      "cluster_id": "SP32-FC-005",
+      "cluster_name": "sk002_boundary",
+      "error_type": "false_positive",
+      "task_ids": [
+        "SP32-TASK-0017",
+        "SP32-TASK-0018"
+      ],
+      "case_count": 2,
+      "shared_failure_pattern": "sk002_boundary场景中的false_positive",
+      "possible_skill_scope": "sk002_boundary",
+      "counterexample_requirements": [
+        "normal",
+        "insufficient"
+      ],
+      "eligible_for_skill_extraction": true,
+      "reason": "至少两个双Judge一致失败"
+    }
+  ]
+}

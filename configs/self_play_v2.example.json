@@ -1,0 +1,87 @@
+﻿{
+    "experiment_name":  "self_play_stage_3_2",
+    "prompt_version":  "self-play-v2",
+    "random_seed":  20260727,
+    "global_concurrency":  3,
+    "max_retries":  3,
+    "models":  {
+                   "challenger":  {
+                                      "provider":  "alibaba",
+                                      "model":  "qwen3.5-plus",
+                                      "base_url_env":  "CHATANYWHERE_BASE_URL",
+                                      "api_key_env":  "CHATANYWHERE_API_KEY",
+                                      "temperature":  0.7,
+                                      "max_tokens":  6500,
+                                      "timeout":  180,
+                                      "concurrency":  1,
+                                      "retry_count":  3,
+                                      "input_price_yuan_per_1k":  0.00056,
+                                      "output_price_yuan_per_1k":  0.00336
+                                  },
+                   "corruptor":  {
+                                     "provider":  "deepseek",
+                                     "model":  "deepseek-v4-pro",
+                                     "base_url_env":  "CHATANYWHERE_BASE_URL",
+                                     "api_key_env":  "CHATANYWHERE_API_KEY",
+                                     "temperature":  0.5,
+                                     "max_tokens":  5000,
+                                     "timeout":  180,
+                                     "concurrency":  1,
+                                     "retry_count":  3,
+                                     "input_price_yuan_per_1k":  0.003,
+                                     "output_price_yuan_per_1k":  0.006
+                                 },
+                   "solver":  {
+                                  "provider":  "deepseek",
+                                  "model":  "deepseek-v4-pro",
+                                  "base_url_env":  "CHATANYWHERE_BASE_URL",
+                                  "api_key_env":  "CHATANYWHERE_API_KEY",
+                                  "temperature":  0,
+                                  "max_tokens":  1200,
+                                  "timeout":  150,
+                                  "concurrency":  3,
+                                  "retry_count":  3,
+                                  "input_price_yuan_per_1k":  0.003,
+                                  "output_price_yuan_per_1k":  0.006
+                              },
+                   "judge_primary":  {
+                                         "provider":  "openai",
+                                         "model":  "gpt-5.4-mini",
+                                         "base_url_env":  "CHATANYWHERE_BASE_URL",
+                                         "api_key_env":  "CHATANYWHERE_API_KEY",
+                                         "temperature":  0,
+                                         "max_tokens":  7000,
+                                         "timeout":  240,
+                                         "concurrency":  1,
+                                         "retry_count":  3,
+                                         "input_price_yuan_per_1k":  0.00525,
+                                         "output_price_yuan_per_1k":  0.0315
+                                     },
+                   "judge_secondary":  {
+                                           "provider":  "openai",
+                                           "model":  "gpt-5.4-mini",
+                                           "base_url_env":  "CHATANYWHERE_BASE_URL",
+                                           "api_key_env":  "CHATANYWHERE_API_KEY",
+                                           "temperature":  0,
+                                           "max_tokens":  7000,
+                                           "timeout":  240,
+                                           "concurrency":  1,
+                                           "retry_count":  3,
+                                           "input_price_yuan_per_1k":  0.00525,
+                                           "output_price_yuan_per_1k":  0.0315
+                                       },
+                   "skill_extractor":  {
+                                           "provider":  "openai",
+                                           "model":  "gpt-5.4-mini",
+                                           "base_url_env":  "CHATANYWHERE_BASE_URL",
+                                           "api_key_env":  "CHATANYWHERE_API_KEY",
+                                           "temperature":  0.2,
+                                           "max_tokens":  5000,
+                                           "timeout":  240,
+                                           "concurrency":  1,
+                                           "retry_count":  3,
+                                           "input_price_yuan_per_1k":  0.00525,
+                                           "output_price_yuan_per_1k":  0.0315
+                                       }
+               }
+}
