@@ -1,0 +1,12 @@
+{
+  "api_calls": 163,
+  "api_failures": 1,
+  "input_tokens": 131775,
+  "output_tokens": 121779,
+  "cost_yuan": 1.125999,
+  "average_latency_ms": 17446.5,
+  "p95_latency_ms": 32287,
+  "by_role": {
+    "solver": 163
+  }
+}

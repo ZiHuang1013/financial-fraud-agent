@@ -1,0 +1,9 @@
+{
+  "test_body_accessed": false,
+  "old_validation_rerun": false,
+  "threshold": 0.9,
+  "development_count": 36,
+  "shadow_holdout_count": 0,
+  "flagged": [],
+  "passed": true
+}

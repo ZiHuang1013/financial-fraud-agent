@@ -42,3 +42,7 @@ python -m unittest discover -s tests -v
 - 比较技能更新前后的召回率、误报率和稳定性。
 
 本项目仅用于比赛研究和风险提示，不构成公安、司法或银行的最终认定。真实数据必须脱敏。
+
+## 阶段3.3
+运行：`C:\Users\86135\anaconda3\python.exe -m src.self_play.stage33 --dry-run` 或 `--run`。结果见 `reports/self_play/stage_3_3/STAGE_3_3_REPORT.md`。旧validation不重跑，正式test继续封存。
+

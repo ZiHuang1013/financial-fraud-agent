@@ -1,0 +1,80 @@
+{
+  "experiment": "self_play_stage_3_3",
+  "started_at": "2026-07-27T22:04:20+0800",
+  "completed_at": "2026-07-27T22:10:57+0800",
+  "result_kind": "controlled_synthetic_not_formal_performance",
+  "candidate": "CAND-SK-003@0.2.0",
+  "development_count": 36,
+  "shadow_holdout_count": 0,
+  "development": {
+    "base": {
+      "count": 36,
+      "accuracy": 0.9167,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positives": 0,
+      "fraud_false_negatives": 0,
+      "insufficient_accuracy": 0.75,
+      "type_accuracy": 0.8333,
+      "risk_accuracy": 0.5556,
+      "schema_errors": 0,
+      "schema_error_rate": 0.0
+    },
+    "candidate_010": {
+      "count": 36,
+      "accuracy": 0.9167,
+      "fraud_precision": 1.0,
+      "fraud_recall": 0.9167,
+      "fraud_f1": 0.9565,
+      "normal_false_positives": 0,
+      "fraud_false_negatives": 1,
+      "insufficient_accuracy": 1.0,
+      "type_accuracy": 0.8333,
+      "risk_accuracy": 0.5,
+      "schema_errors": 0,
+      "schema_error_rate": 0.0
+    },
+    "candidate_020": {
+      "count": 36,
+      "accuracy": 0.9444,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positives": 0,
+      "fraud_false_negatives": 0,
+      "insufficient_accuracy": 1.0,
+      "type_accuracy": 0.8611,
+      "risk_accuracy": 0.6944,
+      "schema_errors": 1,
+      "schema_error_rate": 0.0278
+    },
+    "paired": {
+      "unchanged_correct": 31,
+      "improved": 3,
+      "regressed": 2
+    }
+  },
+  "development_gate_passed": false,
+  "shadow_holdout": {
+    "access_count": 0,
+    "passed": false,
+    "reason": "development_or_leakage_gate_failed"
+  },
+  "final_decision": "reject_candidate",
+  "automatic_acceptance": false,
+  "old_validation_rerun": false,
+  "test_body_accessed": false,
+  "cost_latency": {
+    "api_calls": 163,
+    "api_failures": 1,
+    "input_tokens": 131775,
+    "output_tokens": 121779,
+    "cost_yuan": 1.125999,
+    "average_latency_ms": 17446.5,
+    "p95_latency_ms": 32287,
+    "by_role": {
+      "solver": 163
+    }
+  }
+}

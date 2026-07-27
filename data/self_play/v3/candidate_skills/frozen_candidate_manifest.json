@@ -1,0 +1,8 @@
+{
+  "skill_id": "CAND-SK-003",
+  "version": "0.2.0",
+  "sha256": "38ac5f4ade0735d433ff84e2ca5d3285c9c7f4a43b4c42b4a22d3142e3dae3b1",
+  "frozen_at": "2026-07-27T22:10:55+0800",
+  "development_gate_passed": false,
+  "status": "candidate"
+}

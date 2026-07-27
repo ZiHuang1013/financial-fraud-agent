@@ -1,0 +1,81 @@
+{
+  "skill_id": "CAND-SK-003",
+  "version": "0.2.0",
+  "status": "candidate",
+  "parent_version": "0.1.0",
+  "name": "金融营销接触的双向证据阈值控制",
+  "purpose": "区分正规金融接触、信息不足和已形成危险链条的诈骗。",
+  "applicable_when": [
+    "贷款、理财、客服或开户接触",
+    "需要比较正常证据与诈骗证据"
+  ],
+  "not_applicable_when": [
+    "与金融接触无关",
+    "不得覆盖其他技能的硬风险"
+  ],
+  "positive_evidence": [
+    "官方App发起",
+    "官网号码独立回拨",
+    "全程官方渠道",
+    "无敏感操作"
+  ],
+  "negative_evidence": [
+    "陌生私聊",
+    "不能官方核验",
+    "诱导离开平台"
+  ],
+  "hard_risk_signals": [
+    "验证码或密码",
+    "共享屏幕或远程控制",
+    "私下转账、保证金或解冻金",
+    "不明App或链接",
+    "阻止独立核验",
+    "冒充身份且无法官方核验"
+  ],
+  "evidence_threshold": {
+    "fraud": "任一硬风险，或两个风险证据形成诱导链",
+    "normal": "至少两个可核验正常证据且无硬风险",
+    "insufficient": "无硬风险且正常证据不足"
+  },
+  "decision_steps": [
+    "先查硬风险",
+    "再查官方渠道与独立核验",
+    "再查诱导链",
+    "最后才分流不足"
+  ],
+  "precedence_rules": [
+    "硬风险优先于尚未转账",
+    "官方核验优先于表面可疑词"
+  ],
+  "conflict_rules": [
+    "与SK002冲突时，验证码、卡密、远控、私下转账和阻止核验优先"
+  ],
+  "abstain_or_insufficient_rule": "无硬风险且不足两个可信正常证据时才输出insufficient。",
+  "normal_case_protection": "官方渠道加独立核验且无敏感操作时判normal。",
+  "fraud_recall_protection": "非官方引流、无法核验与敏感操作成链时不得因尚未损失而降级。",
+  "examples": [
+    "用户在银行App申请并通过官网客服查询，无中介和敏感操作，应判normal。"
+  ],
+  "counterexamples": [
+    "陌生客服诱导离开平台且无法核验，尚未转账也不能判normal。"
+  ],
+  "source_failure_ids": [
+    "SP32-TASK-0037",
+    "SP32-TASK-0040"
+  ],
+  "changelog": [
+    "硬风险优先",
+    "normal需双证据",
+    "尚未转账仅为弱反证",
+    "明确SK002优先级"
+  ],
+  "created_at": "2026-07-27T22:04:20+0800",
+  "provenance": {
+    "method": "stage33_frozen_postmortem_and_new_counterexamples"
+  },
+  "forbidden_claims": [
+    "已通过正式业务测试",
+    "已成为accepted技能",
+    "能识别全部诈骗"
+  ]
+}
