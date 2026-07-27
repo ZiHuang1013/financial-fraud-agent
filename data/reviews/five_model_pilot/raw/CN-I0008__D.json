@@ -1,0 +1,20 @@
+{
+  "run_id": "934bca7e-d9b8-4c01-beee-2db33621dcc0",
+  "request_id": "cf6508b10a09f9dca1539c2c",
+  "case_id": "CN-I0008",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:59:00+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0008\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"虚假交易网站\",\n    \"协助处理一笔业务\",\n    \"但没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"文本虽提及虚假网站及业务协助请求，但明确说明关键信息缺失，无具体转账或索密行为，现有信息不足以判定具体诈骗类型。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.6\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 79017,
+  "input_tokens": 535,
+  "output_tokens": 4371,
+  "estimated_cost": 0.014986,
+  "error_type": ""
+}

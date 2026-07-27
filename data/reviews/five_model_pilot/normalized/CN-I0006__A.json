@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-I0006",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "我通过社交软件、虚假投资平台认识了一个人，对方提到可能需要我协助处理一笔业务，但没有说明收款方、金额和具体流程。"
+  ],
+  "reason": "仅提到通过社交软件和虚假投资平台认识他人，并称可能协助处理业务，但缺少具体诱导、转账或索取信息证据，难以判定诈骗。",
+  "quality_flags": [
+    "source_claim_in_text",
+    "ambiguous_context"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.86,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

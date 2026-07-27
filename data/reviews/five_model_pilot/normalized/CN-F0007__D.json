@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-F0007",
+  "binary_label": "fraud",
+  "fraud_type": "ticket_game_virtual_goods",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "虚假中奖信息诱导进入钓鱼网站填写信息",
+    "以保证金、公证费、税费等名义继续收款"
+  ],
+  "reason": "文本明确描述虚假中奖诱导进入钓鱼网站，并以保证金等名义收款，具备典型诈骗特征，风险高。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

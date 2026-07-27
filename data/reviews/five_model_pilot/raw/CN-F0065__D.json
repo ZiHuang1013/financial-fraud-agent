@@ -1,0 +1,20 @@
+{
+  "run_id": "73a86687-6871-4735-a2ab-680e4566a46a",
+  "request_id": "c968169f3471c34947dfe9c2",
+  "case_id": "CN-F0065",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:41+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0065\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"发布虚假演唱会门票信息\",\n    \"实施收款和重复收费\"\n  ],\n  \"reason\": \"文本为用户核验请求，描述疑似诈骗场景但非诈骗消息本身。缺乏原始对话及转账证据，无法确认诈骗事实是否成立，仅凭描述不足以定性。\",\n  \"quality_flags\": [\n    \"ambiguous_context\"\n  ],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.75\n}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 90688,
+  "input_tokens": 547,
+  "output_tokens": 4991,
+  "estimated_cost": 0.017076,
+  "error_type": ""
+}

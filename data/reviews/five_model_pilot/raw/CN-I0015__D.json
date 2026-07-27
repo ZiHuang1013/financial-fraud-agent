@@ -1,0 +1,20 @@
+{
+  "run_id": "24a2c8e0-b97f-4ff2-b13c-8b0b8c150a65",
+  "request_id": "1c96491d7e4a474e6def5c4a",
+  "case_id": "CN-I0015",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:59+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0015\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"自称网店或物流客服的人联系我\",\n    \"我还没有收到链接或付款要求\"\n  ],\n  \"reason\": \"文本仅描述自称客服的初步接触，明确说明未收到链接或付款要求。缺乏诱导转账、索取敏感信息等关键诈骗证据，无法可靠区分正常业务通知与诈骗预备阶段。\",\n  \"quality_flags\": [\n    \"ambiguous_context\"\n  ],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.6\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 84315,
+  "input_tokens": 533,
+  "output_tokens": 4553,
+  "estimated_cost": 0.015597,
+  "error_type": ""
+}

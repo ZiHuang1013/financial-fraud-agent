@@ -1,0 +1,20 @@
+{
+  "run_id": "48f9bae6-e5c3-40e5-83e5-e47240540083",
+  "request_id": "615373927843d231334ec993",
+  "case_id": "CN-I0016",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:06+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0016\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"可能需要我协助处理一笔业务\",\n    \"没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"文本描述了通过远程方式认识的陌生人提出协助处理业务的请求，但关键信息如收款方、金额、流程均未说明，过于模糊。虽然可疑，但尚无明确的诈骗行为或要求，不足以判定为诈骗。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": \"not_applicable\",\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 15492,
+  "input_tokens": 591,
+  "output_tokens": 1464,
+  "estimated_cost": 0.062697,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "a8122710-9e74-4ac7-80a5-2b9af3be448e",
+  "request_id": "3e482e3ae7a2d21e0632091d",
+  "case_id": "CN-N0006",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:09+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-N0006\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"文本描述学校官网确认奖学金并由学校直接发放，未涉及任何手续费、信息索取或诱导，属于正常流程。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.9\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7703,
+  "input_tokens": 502,
+  "output_tokens": 403,
+  "estimated_cost": 0.003924,
+  "error_type": ""
+}

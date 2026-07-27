@@ -1,0 +1,23 @@
+{
+  "case_id": "CN-I0002",
+  "binary_label": "fraud",
+  "fraud_type": "phishing_or_account_takeover",
+  "risk_level": "medium",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "钓鱼网站",
+    "协助处理一笔业务",
+    "没有说明收款方、金额和具体流程"
+  ],
+  "reason": "文本明确提及通过“钓鱼网站”建立联系，且对方提出模糊的“协助处理业务”请求，未说明关键交易信息，符合诈骗引流及诱导特征。",
+  "quality_flags": [
+    "ambiguous_context",
+    "synthetic_style"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.85,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

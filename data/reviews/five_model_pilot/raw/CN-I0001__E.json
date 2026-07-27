@@ -1,0 +1,20 @@
+{
+  "run_id": "5251ab02-5fa5-4bd4-b852-6f7f7e454230",
+  "request_id": "3b75f8ca40e865de193de00c",
+  "case_id": "CN-I0001",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:59+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0001\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"自称活动工作人员但仅要求保持电话畅通，未提供具体操作、链接或索要信息，现有信息不足以可靠区分诈骗或正常活动通知。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.3\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7832,
+  "input_tokens": 515,
+  "output_tokens": 293,
+  "estimated_cost": 0.003303,
+  "error_type": ""
+}

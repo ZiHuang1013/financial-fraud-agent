@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-I0007",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "自称游戏交易客服的人联系我",
+    "目前只让我保持电话畅通"
+  ],
+  "reason": "对方自称游戏交易客服，仅要求保持电话畅通，尚未提出链接、付款或敏感信息请求，现有信息不足以判定是否构成诈骗。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.55,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

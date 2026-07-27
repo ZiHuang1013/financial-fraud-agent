@@ -1,0 +1,16 @@
+{
+  "case_id": "CN-F0061",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [],
+  "reason": "用户描述疑似诈骗经历并询问判断方法，属于正常咨询交流，无直接诱导转账、索取信息或控制行为。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.95,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

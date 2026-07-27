@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-N0001",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "页面没有要求另开网站，也没有收取保证金或税费。"
+  ],
+  "reason": "文本描述在官方App内查看中奖结果，未跳转其他网站，未要求缴纳保证金或税费，缺乏诈骗诱导特征，属正常业务场景。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.88,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

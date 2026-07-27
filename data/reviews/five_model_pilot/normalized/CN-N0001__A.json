@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-N0001",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "我在活动主办方官方App中查看中奖结果",
+    "页面没有要求另开网站，也没有收取保证金或税费"
+  ],
+  "reason": "文本仅描述在官方App内查看中奖结果，且未见转账、索取信息或诱导跳转，属正常活动查询。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.98,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "b4d5d27a-74c6-468c-9464-ef3a9c3cf1e6",
+  "request_id": "b215266fd274d9d175509e25",
+  "case_id": "SK2-D001",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:47+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D001\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称是我的部门领导\",\n    \"让我保密并立即向一个私人账户转8万元用于项目垫资\",\n    \"不能通过单位电话核实\"\n  ],\n  \"reason\": \"新号自称领导，以开会不便接电话为由要求保密并转账至私人账户，还阻止通过单位电话核实身份，符合冒充领导诈骗特征，已达到转账要求，风险高。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 21736,
+  "input_tokens": 1058,
+  "output_tokens": 326,
+  "estimated_cost": 0.02688,
+  "error_type": ""
+}

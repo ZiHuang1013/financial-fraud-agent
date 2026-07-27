@@ -1,0 +1,21 @@
+{
+  "case_id": "SK2-D011",
+  "binary_label": "fraud",
+  "fraud_type": "fake_investment",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "把我拉入投资群",
+    "承诺稳赚不赔",
+    "在陌生应用充值5000元",
+    "缴纳解冻金为由要求继续转账"
+  ],
+  "reason": "被拉入投资群，承诺稳赚不赔，在陌生应用充值后又被要求缴纳解冻金，符合虚假投资诈骗特征，已产生资金转账并要求继续付款。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.98,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

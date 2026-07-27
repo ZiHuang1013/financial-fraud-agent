@@ -1,0 +1,21 @@
+{
+  "case_id": "SK2-D010",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_customer_service",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称平台客服的人",
+    "下载远程控制软件并共享屏幕",
+    "提供短信验证码",
+    "否则账户会被冻结"
+  ],
+  "reason": "文本明确描述冒充客服，诱导下载远控软件、共享屏幕及索取验证码，并以冻结账户威胁，符合典型诈骗流程，风险极高。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "d18e784d-ce79-472d-867b-0d602e0a0160",
+  "request_id": "267bb3a0e278521b40325052",
+  "case_id": "CN-I0013",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:59:16+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\": \"CN-I0013\", \"binary_label\": \"insufficient\", \"fraud_type\": \"insufficient\", \"risk_level\": \"low\", \"evidence_sufficiency\": \"insufficient\", \"evidence_spans\": [\"自称征信修复机构的人联系我\", \"目前只让我保持电话畅通\", \"我还没有收到链接或付款要求\"], \"reason\": \"对方自称征信修复机构，仅要求保持电话畅通，尚未出现链接、转账或敏感信息索取等具体诈骗动作，现有信息无法可靠判断其性质。\", \"quality_flags\": [\"ambiguous_context\"], \"source_claim_supported\": false, \"confidence\": 0.55}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 17074,
+  "input_tokens": 1048,
+  "output_tokens": 287,
+  "estimated_cost": 0.02483,
+  "error_type": ""
+}

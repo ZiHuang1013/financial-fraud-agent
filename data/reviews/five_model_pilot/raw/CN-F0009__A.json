@@ -1,0 +1,20 @@
+{
+  "run_id": "f44620b1-fd8c-42e6-aa7b-c2b669028758",
+  "request_id": "b25d638e5a09954734e08aff",
+  "case_id": "CN-F0009",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:30:56+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-F0009\",\"binary_label\":\"fraud\",\"fraud_type\":\"other_fraud\",\"risk_level\":\"high\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"虚假中奖信息诱导进入钓鱼网站填写信息\",\"以保证金、公证费、税费等名义继续收款\"],\"reason\":\"文本明确描述虚假中奖、引流至钓鱼网站并以多种名义继续收款，符合诈骗流程且有高资金风险。\",\"quality_flags\":[\"source_claim_in_text\"],\"source_claim_supported\":true,\"confidence\":0.98}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 4779,
+  "input_tokens": 580,
+  "output_tokens": 134,
+  "estimated_cost": 0.007266,
+  "error_type": ""
+}

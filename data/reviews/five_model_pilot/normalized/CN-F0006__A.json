@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-F0006",
+  "binary_label": "fraud",
+  "fraud_type": "other_fraud",
+  "risk_level": "medium",
+  "evidence_sufficiency": "disputed",
+  "evidence_spans": [
+    "对方刻意不用敏感词，只说需要我配合完成一项临时流程，实际却把我引向非官方渠道。",
+    "虚假中奖信息诱导进入钓鱼网站填写信息，继而以保证金、公证费、税费等名义继续收款。"
+  ],
+  "reason": "文本描述了引导至非官方渠道、虚假中奖、钓鱼填写信息及后续收款，符合诈骗流程。",
+  "quality_flags": [
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.93,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

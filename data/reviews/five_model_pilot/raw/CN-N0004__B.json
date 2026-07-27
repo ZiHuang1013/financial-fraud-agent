@@ -1,0 +1,20 @@
+{
+  "run_id": "d3aa8e0d-2a0d-4c37-8d56-e394ba67d194",
+  "request_id": "f32fa9c0078d48b7af33b68b",
+  "case_id": "CN-N0004",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:22+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0004\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"phishing_or_account_takeover\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"中奖短信\", \"官方确认并无该活动\"],\n  \"reason\": \"短信为虚假中奖信息并含链接诱导，用户自行核验官网确认无此活动，证实为诈骗短信，但未点击链接，无实际损失或敏感信息泄露风险。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.75\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 26112,
+  "input_tokens": 1034,
+  "output_tokens": 533,
+  "estimated_cost": 0.03699,
+  "error_type": ""
+}

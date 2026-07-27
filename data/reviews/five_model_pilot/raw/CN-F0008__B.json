@@ -1,0 +1,20 @@
+{
+  "run_id": "4948ed20-c988-4e9c-be33-01e32096fb5c",
+  "request_id": "996b998d79a10815bf02d07b",
+  "case_id": "CN-F0008",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:30:38+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0008\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"phishing_or_account_takeover\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"虚假中奖信息诱导进入钓鱼网站填写信息\", \"以保证金、公证费、税费等名义继续收款\"],\n  \"reason\": \"文本描述虚假中奖诱导进入钓鱼网站并填写信息，随后以保证金、公证费、税费等名义分批收款，属于典型钓鱼诱导加分阶段收费诈骗流程，已发生多次实际付款。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.75\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 51133,
+  "input_tokens": 1096,
+  "output_tokens": 629,
+  "estimated_cost": 0.04241,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "7c6e80c0-1999-4c6d-a889-12345f38929c",
+  "request_id": "88ea9a66f6f39adaed70eb81",
+  "case_id": "SK2-D011",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:39+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\": \"SK2-D011\", \"binary_label\": \"fraud\", \"fraud_type\": \"fake_investment\", \"risk_level\": \"high\", \"evidence_sufficiency\": \"sufficient\", \"evidence_spans\": [\"承诺稳赚不赔\", \"陌生应用充值 5000 元\", \"缴纳解冻金为由要求继续转账\"], \"reason\": \"文本明确描述典型投资诈骗流程：拉群承诺稳赚不赔，诱导陌生应用充值，并以解冻金为由要求继续转账。存在明确利益诱导及资金损失风险。\", \"quality_flags\": [], \"source_claim_supported\": false, \"confidence\": 0.95}",
+  "parse_status": "failed",
+  "retry_count": 3,
+  "latency_ms": 42148,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_cost": 0,
+  "error_type": "ValueError:evidence_not_in_text"
+}

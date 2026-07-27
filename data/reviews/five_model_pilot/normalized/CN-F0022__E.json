@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-F0022",
+  "binary_label": "fraud",
+  "fraud_type": "ai_impersonation",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "引流账号：我可以介绍一位专业人员处理这件事。",
+    "背景机制：使用AI拟声冒充亲属制造紧急情境，再安排线下人员上门收取现金"
+  ],
+  "reason": "文本明确描述利用AI拟声冒充亲属制造紧急情境，并安排线下人员上门取现，符合高风险的冒充诈骗流程。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.95,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

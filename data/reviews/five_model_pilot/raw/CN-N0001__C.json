@@ -1,0 +1,20 @@
+{
+  "run_id": "26eaae7a-4793-463d-a938-365a1cbfdb12",
+  "request_id": "b1b3735ef4236645f4b7479c",
+  "case_id": "CN-N0001",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:25+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0001\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"在活动主办方官方App中查看中奖结果\",\n    \"页面没有要求另开网站\",\n    \"也没有收取保证金或税费\"\n  ],\n  \"reason\": \"用户在官方App内进行操作，且文本明确指出没有出现要求跳转外部网站或预缴费用等典型欺诈手段，属于正常业务场景描述。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.98\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 15677,
+  "input_tokens": 584,
+  "output_tokens": 1478,
+  "estimated_cost": 0.063208,
+  "error_type": ""
+}

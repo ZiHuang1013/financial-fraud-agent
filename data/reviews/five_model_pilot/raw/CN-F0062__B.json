@@ -1,0 +1,20 @@
+{
+  "run_id": "ca929051-08bf-4ddb-8cc0-e696ec0d2baa",
+  "request_id": "b29a51cde61b41afeb6cf0b9",
+  "case_id": "CN-F0062",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:39:36+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\"case_id\":\"CN-F0062\",\"binary_label\":\"fraud\",\"fraud_type\":\"ticket_game_virtual_goods\",\"risk_level\":\"medium\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"通过社交或二手平台发布虚假演唱会门票信息，利用求票焦虑实施收款和重复收费\"],\"reason\":\"对方明确提出发布虚假门票信息并利用求票焦虑收款、重复收费，属于典型门票类诈骗操作流程，且截图真实性无法核验。\",\"quality_flags\":[\"source_claim_in_text\",\"ambiguous_context\"],\"source_claim_supported\":false,\"confidence\":0.7}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 20678,
+  "input_tokens": 1081,
+  "output_tokens": 647,
+  "estimated_cost": 0.04316,
+  "error_type": ""
+}

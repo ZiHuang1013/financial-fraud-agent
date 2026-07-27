@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-I0014",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "对方提到可能需要我协助处理一笔业务",
+    "但没有说明收款方、金额和具体流程"
+  ],
+  "reason": "文本描述了与网络陌生人接触的早期阶段。对方提及“协助处理业务”高度可疑，是常见诈骗前奏。然而，文本明确指出对方未提供任何具体信息或提出要求，因此尚无足够证据证实欺诈行为已发生或即将发生。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

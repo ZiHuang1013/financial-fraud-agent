@@ -1,0 +1,20 @@
+{
+  "case_id": "SK2-D014",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "消息里没有平台名称、订单号、链接、付款要求或联系方式"
+  ],
+  "reason": "消息内容模糊，缺乏平台、订单号、链接或付款要求等关键要素，无法判断是否为诈骗或正常通知。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.6,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

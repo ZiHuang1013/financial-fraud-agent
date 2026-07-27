@@ -1,0 +1,20 @@
+{
+  "run_id": "dba8b586-c270-44e3-99ad-09cb0e28b2a8",
+  "request_id": "0578985e57c0061aec7437d1",
+  "case_id": "SK2-D006",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:43+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D006\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称老板的人从新号码联系我\",\n    \"要求把供应商货款改付到个人账户\",\n    \"对方同时要求共享屏幕操作网银\"\n  ],\n  \"reason\": \"新号码自称老板，要求将货款改付个人账户，并要求共享屏幕操作网银，具备冒充领导、转账诱导及远程控制账户特征，风险高。\",\n  \"quality_flags\": [\"source_claim_in_text\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 24918,
+  "input_tokens": 1069,
+  "output_tokens": 679,
+  "estimated_cost": 0.04464,
+  "error_type": ""
+}

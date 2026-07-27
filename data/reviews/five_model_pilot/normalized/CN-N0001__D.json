@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-N0001",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "页面没有要求另开网站",
+    "也没有收取保证金或税费"
+  ],
+  "reason": "文本描述用户在官方 App 查看中奖结果，明确指出未要求跳转外部网站或收取费用，符合正常业务流程，无诈骗诱导或资金风险特征。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

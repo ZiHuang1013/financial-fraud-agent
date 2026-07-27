@@ -1,0 +1,20 @@
+{
+  "run_id": "52e8bfab-7d8e-4c04-936a-7ae725536f94",
+  "request_id": "094c267e0cb1c2f89d768b21",
+  "case_id": "CN-I0012",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:58+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0012\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"文本仅提及可能协助处理业务，但未提供收款方、金额、流程等细节，缺乏足够信息判断是否属于诈骗。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.7\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 8145,
+  "input_tokens": 515,
+  "output_tokens": 278,
+  "estimated_cost": 0.003213,
+  "error_type": ""
+}

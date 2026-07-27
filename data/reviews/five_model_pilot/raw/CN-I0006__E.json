@@ -1,0 +1,20 @@
+{
+  "run_id": "e3c0b39c-8814-4082-a965-d1be211b6a09",
+  "request_id": "a177ea8b5327ab3c8e06ce82",
+  "case_id": "CN-I0006",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:57:15+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0006\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"仅提及通过虚假平台认识并可能协助处理业务，但未描述具体诈骗行为，缺乏足够证据判断。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.8\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 12506,
+  "input_tokens": 515,
+  "output_tokens": 555,
+  "estimated_cost": 0.004875,
+  "error_type": ""
+}

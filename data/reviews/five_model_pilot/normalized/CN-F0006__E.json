@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-F0006",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_customer_service",
+  "risk_level": "medium",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "对方刻意不用敏感词，只说需要我配合完成一项临时流程，实际却把我引向非官方渠道",
+    "虚假中奖信息诱导进入钓鱼网站填写信息，继而以保证金、公证费、税费等名义继续收款"
+  ],
+  "reason": "对方以配合临时流程为名将用户引向非官方渠道，结合背景机制中虚假中奖诱导至钓鱼网站并多次收费的描述，符合冒充客服实施诈骗的特征。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.95,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

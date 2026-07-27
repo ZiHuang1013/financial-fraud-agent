@@ -1,0 +1,20 @@
+{
+  "run_id": "7aa4f5de-c86c-4e4d-8515-0348f09b5c5f",
+  "request_id": "5379b9b8678baee755cb2695",
+  "case_id": "CN-I0004",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:14+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0004\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"other_fraud\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"线下取现认识了一个人\",\n    \"协助处理一笔业务\",\n    \"没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"线下取现结识非正常社交途径，协助处理业务却无具体流程金额，符合洗钱或诈骗招募特征，存在较高资金风险。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.85\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 120392,
+  "input_tokens": 533,
+  "output_tokens": 6838,
+  "estimated_cost": 0.023274,
+  "error_type": ""
+}

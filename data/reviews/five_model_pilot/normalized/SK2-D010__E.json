@@ -1,0 +1,20 @@
+{
+  "case_id": "SK2-D010",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_customer_service",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称平台客服的人说商品退款必须下载远程控制软件并共享屏幕",
+    "让我提供短信验证码",
+    "否则账户会被冻结"
+  ],
+  "reason": "冒充客服以退款为由要求下载远控软件、共享屏幕并提供验证码，典型诈骗，意图控制账户并盗取资金。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.98,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

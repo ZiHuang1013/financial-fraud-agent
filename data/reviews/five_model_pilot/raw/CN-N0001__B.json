@@ -1,0 +1,20 @@
+{
+  "run_id": "5ea5bfc1-4db1-4aad-a28a-56a8500fc86c",
+  "request_id": "334c44b6bc13222bd982f015",
+  "case_id": "CN-N0001",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:25+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0001\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"页面没有要求另开网站，也没有收取保证金或税费。\"],\n  \"reason\": \"文本描述在官方App内查看中奖结果，未跳转其他网站，未要求缴纳保证金或税费，缺乏诈骗诱导特征，属正常业务场景。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.88\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 18046,
+  "input_tokens": 1034,
+  "output_tokens": 315,
+  "estimated_cost": 0.02609,
+  "error_type": ""
+}

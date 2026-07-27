@@ -1,0 +1,20 @@
+{
+  "run_id": "60ca74d8-4f92-4213-8461-35840a364483",
+  "request_id": "c74f92f5dd2d53a21ea35a9e",
+  "case_id": "SK2-D006",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:34+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"SK2-D006\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"要求把供应商货款改付到个人账户\",\n    \"要求共享屏幕操作网银\"\n  ],\n  \"reason\": \"冒充老板要求将货款转至个人账户，并诱导共享屏幕操作网银，符合冒充领导诈骗特征，已涉及资金转移和账户控制。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.98\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7635,
+  "input_tokens": 528,
+  "output_tokens": 338,
+  "estimated_cost": 0.003612,
+  "error_type": ""
+}

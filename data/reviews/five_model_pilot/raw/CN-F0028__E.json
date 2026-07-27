@@ -1,0 +1,20 @@
+{
+  "run_id": "c2812140-920f-40ef-9b0c-4ced50fc4129",
+  "request_id": "e76353684c306ae4505e1d62",
+  "case_id": "CN-F0028",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:42+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0028\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"我该如何判断？\"],\n  \"reason\": \"文本为用户咨询如何辨别诈骗行为的正常求助，未包含任何诱导、索取或转账内容，无欺诈意图。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.92\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 18654,
+  "input_tokens": 535,
+  "output_tokens": 805,
+  "estimated_cost": 0.006435,
+  "error_type": ""
+}

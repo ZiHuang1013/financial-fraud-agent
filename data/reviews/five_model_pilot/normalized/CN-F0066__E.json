@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-F0066",
+  "binary_label": "fraud",
+  "fraud_type": "ticket_game_virtual_goods",
+  "risk_level": "medium",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "请先离开原平台，后续由客服指导。",
+    "其他用户都已经完成，你按我们的流程操作即可。",
+    "背景机制：通过社交或二手平台发布虚假演唱会门票信息，利用求票焦虑实施收款和重复收费"
+  ],
+  "reason": "文本明确描述通过虚假票务诱导离开平台、制造紧迫感并实施收款，符合票务诈骗特征。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.95,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

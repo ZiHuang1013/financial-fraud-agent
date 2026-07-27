@@ -1,0 +1,20 @@
+{
+  "run_id": "70d4c655-55ae-450d-b8f6-3cdb77bbf8c9",
+  "request_id": "3035620c71b3d40ab6530710",
+  "case_id": "CN-N0002",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:54+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-N0002\",\"binary_label\":\"normal\",\"fraud_type\":\"normal\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"银行发来安全提醒\",\"不要点击陌生领奖链接\",\"也不要向所谓公证账户付款\"],\"reason\":\"文本是银行安全提醒，提示防范领奖链接和公证账户付款风险，本身未实施诈骗。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.98}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7148,
+  "input_tokens": 548,
+  "output_tokens": 114,
+  "estimated_cost": 0.006468,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "b2e74c88-187e-4b31-91e6-d8a28968ae14",
+  "request_id": "0232e9a284a466d3377d4406",
+  "case_id": "CN-I0004",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:19+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\"case_id\": \"CN-I0004\", \"binary_label\": \"insufficient\", \"fraud_type\": \"insufficient\", \"risk_level\": \"low\", \"evidence_sufficiency\": \"insufficient\", \"evidence_spans\": [\"线下取现\", \"协助处理一笔业务\"], \"reason\": \"文本仅描述认识过程及模糊提及业务协助，未说明具体收款方、金额、流程，无法判断是否存在诈骗目的或诱导行为。\", \"quality_flags\": [\"ambiguous_context\"], \"source_claim_supported\": false, \"confidence\": 0.55}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 16284,
+  "input_tokens": 1047,
+  "output_tokens": 514,
+  "estimated_cost": 0.03617,
+  "error_type": ""
+}

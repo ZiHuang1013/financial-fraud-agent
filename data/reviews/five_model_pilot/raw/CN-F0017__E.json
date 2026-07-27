@@ -1,0 +1,20 @@
+{
+  "run_id": "d69911e7-2224-4080-bf04-583515c4bc99",
+  "request_id": "e73c7a5add87075aa3105685",
+  "case_id": "CN-F0017",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:36:13+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0017\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"刻意不用敏感词，只说需要我配合完成一项临时流程，实际却把我引向非官方渠道\",\n    \"使用AI拟声冒充亲属制造紧急情境，再安排线下人员上门收取现金\"\n  ],\n  \"reason\": \"文本明确描述冒充亲属、引导非官方渠道、上门收取现金的诈骗手法，符合冒充熟人诈骗特征。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 13503,
+  "input_tokens": 533,
+  "output_tokens": 705,
+  "estimated_cost": 0.005829,
+  "error_type": ""
+}

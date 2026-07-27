@@ -1,0 +1,20 @@
+{
+  "run_id": "70a850b6-769c-4277-916e-78ef690a473e",
+  "request_id": "247f022d548752c3011eee87",
+  "case_id": "CN-F0061",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:39:15+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\": \"CN-F0061\", \"binary_label\": \"normal\", \"fraud_type\": \"normal\", \"risk_level\": \"low\", \"evidence_sufficiency\": \"insufficient\", \"evidence_spans\": [], \"reason\": \"用户描述疑似诈骗经历并询问判断方法，属于正常咨询交流，无直接诱导转账、索取信息或控制行为。\", \"quality_flags\": [], \"source_claim_supported\": false, \"confidence\": 0.95}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 20414,
+  "input_tokens": 536,
+  "output_tokens": 768,
+  "estimated_cost": 0.006216,
+  "error_type": ""
+}

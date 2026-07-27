@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-I0006",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "虚假投资平台"
+  ],
+  "reason": "文本仅描述通过社交软件及自称虚假投资平台认识对方，对方提及可能需协助处理业务，但未说明收款方、金额或具体操作，缺乏可判定诈骗流程的关键信息。",
+  "quality_flags": [
+    "ambiguous_context",
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.55,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

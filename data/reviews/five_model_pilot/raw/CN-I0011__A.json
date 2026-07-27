@@ -1,0 +1,20 @@
+{
+  "run_id": "d1cddd0d-d199-4562-ab58-0365be776a62",
+  "request_id": "dbb88d24068aeac81db2c3e1",
+  "case_id": "CN-I0011",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:32+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-I0011\",\"binary_label\":\"insufficient\",\"fraud_type\":\"insufficient\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"insufficient\",\"evidence_spans\":[\"一个自称票务卖家或内部渠道人员的人联系我\",\"稍后会说明具体操作\",\"目前只让我保持电话畅通\",\"我还没有收到链接或付款要求\"],\"reason\":\"仅有自称票务相关人员联系，尚未出现链接、付款或其他明确诈骗动作，难以区分正常沟通与诈骗。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.92}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 5083,
+  "input_tokens": 562,
+  "output_tokens": 136,
+  "estimated_cost": 0.007235,
+  "error_type": ""
+}

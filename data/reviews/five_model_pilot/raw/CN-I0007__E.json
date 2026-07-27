@@ -1,0 +1,20 @@
+{
+  "run_id": "33fca28c-9b93-4c56-8fbf-f7951adcf2c0",
+  "request_id": "e267afa985ac51d27bf03af1",
+  "case_id": "CN-I0007",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:57:41+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0007\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\"自称游戏交易客服的人联系我\"],\n  \"reason\": \"仅有自称客服联系并要求保持电话畅通，无诱导操作、索要信息或转账行为，不足以判定诈骗。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.4\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 9324,
+  "input_tokens": 515,
+  "output_tokens": 326,
+  "estimated_cost": 0.003501,
+  "error_type": ""
+}

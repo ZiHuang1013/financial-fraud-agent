@@ -1,0 +1,20 @@
+{
+  "run_id": "5ff59803-769e-47d0-85b8-2386afb404fe",
+  "request_id": "6dd3a6d823f0c6f1460f7c4d",
+  "case_id": "CN-I0004",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:29+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0004\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"通过语音电话、线下取现认识了一个人\",\n    \"可能需要我协助处理一笔业务\",\n    \"没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"文本描述了通过“线下取现”等可疑方式认识他人，并被邀请参与一笔未说明具体信息（收款方、金额、流程）的“业务”。这具有诈骗或洗钱等非法活动的初期特征，但因信息不足，无法定性为诈骗。\",\n  \"quality_flags\": [\n    \"ambiguous_context\",\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 21879,
+  "input_tokens": 592,
+  "output_tokens": 2228,
+  "estimated_cost": 0.093264,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "15ff5959-c93f-438d-b042-33d4fbb77771",
+  "request_id": "4035479011b0939e012c77e6",
+  "case_id": "CN-I0001",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:51+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\"case_id\": \"CN-I0001\", \"binary_label\": \"insufficient\", \"fraud_type\": \"insufficient\", \"risk_level\": \"low\", \"evidence_sufficiency\": \"insufficient\", \"evidence_spans\": [\"自称节目活动工作人员的人联系我\", \"目前只让我保持电话畅通\"], \"reason\": \"文本仅显示对方称为活动工作人员并要求保持电话畅通，尚无链接、付款或敏感信息索取，无法判断是否为诈骗前置话术。\", \"quality_flags\": [\"ambiguous_context\"], \"source_claim_supported\": false, \"confidence\": 0.4}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 12562,
+  "input_tokens": 1050,
+  "output_tokens": 372,
+  "estimated_cost": 0.0291,
+  "error_type": ""
+}

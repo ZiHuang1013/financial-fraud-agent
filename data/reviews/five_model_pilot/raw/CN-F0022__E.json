@@ -1,0 +1,20 @@
+{
+  "run_id": "72ac1fa0-19c1-493d-b6ad-d8a4e3de8159",
+  "request_id": "423b35411438549c3f1d1ffb",
+  "case_id": "CN-F0022",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:04:26+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0022\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ai_impersonation\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"引流账号：我可以介绍一位专业人员处理这件事。\",\n    \"背景机制：使用AI拟声冒充亲属制造紧急情境，再安排线下人员上门收取现金\"\n  ],\n  \"reason\": \"文本明确描述利用AI拟声冒充亲属制造紧急情境，并安排线下人员上门取现，符合高风险的冒充诈骗流程。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 8726,
+  "input_tokens": 566,
+  "output_tokens": 474,
+  "estimated_cost": 0.004542,
+  "error_type": ""
+}

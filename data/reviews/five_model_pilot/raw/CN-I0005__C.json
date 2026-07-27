@@ -1,0 +1,20 @@
+{
+  "run_id": "ed383ce7-7af3-47bf-9237-2f57cdf1b5e3",
+  "request_id": "98a7a0c8b97e60756e76ccc4",
+  "case_id": "CN-I0005",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:57:02+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0005\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"fake_investment\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"一个自称基金经理或投资顾问的人联系我\",\n    \"说稍后会说明具体操作\"\n  ],\n  \"reason\": \"文本描述了冒充投资顾问或基金经理进行联系的典型投资诈骗开端。虽然尚未提出转账要求，但主动联系和身份冒充行为已构成欺诈意图的充分证据。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 23409,
+  "input_tokens": 594,
+  "output_tokens": 2211,
+  "estimated_cost": 0.092598,
+  "error_type": ""
+}

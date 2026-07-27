@@ -1,0 +1,20 @@
+{
+  "run_id": "3d3e4bb3-4811-42ea-aed2-1e7d5045fb70",
+  "request_id": "a24f193c52fc96bde7ec09f1",
+  "case_id": "CN-F0020",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:54:06+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0020\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ai_impersonation\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"换到另一个聊天工具继续\",\n    \"使用AI拟声冒充亲属制造紧急情境\",\n    \"安排线下人员上门收取现金\"\n  ],\n  \"reason\": \"文本清晰描述了完整的诈骗流程：诱导切换聊天工具以规避监管，使用AI技术冒充亲属制造紧急情况，并最终通过线下人员收取现金。诈骗目的和手段明确，风险极高。\",\n  \"quality_flags\": [\n    \"synthetic_style\",\n    \"source_claim_in_text\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 17261,
+  "input_tokens": 603,
+  "output_tokens": 1481,
+  "estimated_cost": 0.063461,
+  "error_type": ""
+}

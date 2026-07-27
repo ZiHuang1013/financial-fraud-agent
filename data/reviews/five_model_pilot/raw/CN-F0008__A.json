@@ -1,0 +1,20 @@
+{
+  "run_id": "44fb03fa-9dd1-46c8-9000-cce933c94978",
+  "request_id": "88039830c582fc9eb9dd6797",
+  "case_id": "CN-F0008",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:29:47+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-F0008\",\"binary_label\":\"insufficient\",\"fraud_type\":\"insufficient\",\"risk_level\":\"medium\",\"evidence_sufficiency\":\"insufficient\",\"evidence_spans\":[\"虚假中奖信息诱导进入钓鱼网站填写信息\",\"以保证金、公证费、税费等名义继续收款\",\"连续遇到几个小额要求\"],\"reason\":\"文本在描述一种诈骗套路，但未提供具体发生事实、对象或完整证据链，难以可靠判断为已发生诈骗案例。\",\"quality_flags\":[\"source_claim_in_text\",\"possible_template\",\"ambiguous_context\"],\"source_claim_supported\":true,\"confidence\":0.76}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 8330,
+  "input_tokens": 590,
+  "output_tokens": 145,
+  "estimated_cost": 0.007665,
+  "error_type": ""
+}

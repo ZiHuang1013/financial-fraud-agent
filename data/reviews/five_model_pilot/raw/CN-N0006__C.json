@@ -1,0 +1,20 @@
+{
+  "run_id": "e132e9f3-353b-43b7-8a9d-e19ac21f1146",
+  "request_id": "00acac6ee469fc4cfcae8c20",
+  "case_id": "CN-N0006",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:09+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0006\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"在学校官网确认奖学金名单\",\n    \"款项由学校直接发放\",\n    \"没有要求支付手续费\"\n  ],\n  \"reason\": \"文本描述了通过学校官网确认奖学金的正常流程，明确指出款项由学校直接发放且无任何手续费要求，不具备诈骗特征。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 14625,
+  "input_tokens": 580,
+  "output_tokens": 1395,
+  "estimated_cost": 0.05986,
+  "error_type": ""
+}

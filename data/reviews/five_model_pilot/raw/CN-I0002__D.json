@@ -1,0 +1,20 @@
+{
+  "run_id": "e593eee7-75ac-447c-90bf-dd8f83936eb1",
+  "request_id": "4d11e37ae741894486229da0",
+  "case_id": "CN-I0002",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:54+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-I0002\",\n\"binary_label\": \"fraud\",\n\"fraud_type\": \"phishing_or_account_takeover\",\n\"risk_level\": \"medium\",\n\"evidence_sufficiency\": \"sufficient\",\n\"evidence_spans\": [\n\"钓鱼网站\",\n\"协助处理一笔业务\",\n\"没有说明收款方、金额和具体流程\"\n],\n\"reason\": \"文本明确提及通过“钓鱼网站”建立联系，且对方提出模糊的“协助处理业务”请求，未说明关键交易信息，符合诈骗引流及诱导特征。\",\n\"quality_flags\": [\n\"ambiguous_context\",\n\"synthetic_style\"\n],\n\"source_claim_supported\": false,\n\"confidence\": 0.85\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 76282,
+  "input_tokens": 533,
+  "output_tokens": 4220,
+  "estimated_cost": 0.014478,
+  "error_type": ""
+}

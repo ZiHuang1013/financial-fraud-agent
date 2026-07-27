@@ -1,0 +1,16 @@
+{
+  "case_id": "CN-N0006",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [],
+  "reason": "文本描述学校官网确认奖学金并由学校直接发放，未涉及任何手续费、信息索取或诱导，属于正常流程。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.9,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "ba0dc7e4-ffad-4d88-8c2b-b4fa7b07bcf9",
+  "request_id": "3cf183f68f838fe7bf755a3c",
+  "case_id": "SK2-D005",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:46+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"SK2-D005\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"微信新号自称我的导师\",\n    \"准确说出我的姓名和课题组\",\n    \"要求我先替他购买 20 张购物卡并把卡密发过去\"\n  ],\n  \"reason\": \"新号冒充导师，利用个人信息建立信任，直接要求购买购物卡并发送卡密，属于典型的冒充熟人/领导诈骗，且涉及资金转移风险。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.95\n}",
+  "parse_status": "failed",
+  "retry_count": 3,
+  "latency_ms": 57451,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_cost": 0,
+  "error_type": "ValueError:evidence_not_in_text"
+}

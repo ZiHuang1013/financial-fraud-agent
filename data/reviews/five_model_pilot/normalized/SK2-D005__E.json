@@ -1,0 +1,21 @@
+{
+  "case_id": "SK2-D005",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "微信新号自称我的导师",
+    "准确说出我的姓名和课题组",
+    "要求我先替他购买20张购物卡并把卡密发过去",
+    "导师本人目前还没有接通电话"
+  ],
+  "reason": "冒充导师身份，精准个人信息建立信任，要求购买购物卡并索要卡密，符合冒充熟人诈骗特征，直接涉及资金损失风险。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.98,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

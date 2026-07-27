@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-F0006",
+  "binary_label": "fraud",
+  "fraud_type": "phishing_or_account_takeover",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "实际却把我引向非官方渠道",
+    "虚假中奖信息诱导进入钓鱼网站填写信息",
+    "以保证金、公证费、税费等名义继续收款"
+  ],
+  "reason": "文本明确描述对方诱导至非官方渠道，涉及虚假中奖及钓鱼网站填写信息，并以各类费用名义收款，具备明确诈骗流程与获利目的。虽以问句结尾，但案情特征显著，风险极高。",
+  "quality_flags": [
+    "possible_template"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.85,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

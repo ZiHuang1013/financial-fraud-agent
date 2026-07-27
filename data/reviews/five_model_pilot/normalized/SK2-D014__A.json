@@ -1,0 +1,18 @@
+{
+  "case_id": "SK2-D014",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [],
+  "reason": "仅描述收到一条不明订单消息，缺少平台、订单、链接、付款或联系方式等关键信息，无法判断为诈骗或正常通知。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.93,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

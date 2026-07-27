@@ -1,0 +1,20 @@
+{
+  "run_id": "8bf4142b-c628-4254-91a8-373466282520",
+  "request_id": "b55a2b8c97272e5ca46ae30c",
+  "case_id": "CN-N0003",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:38+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-N0003\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"公司年会抽奖后，奖品由行政部门当面发放，没有要求员工先交任何费用。\"],\n  \"reason\": \"文本描述公司年会正常发放奖品，无任何诈骗特征，属正常内部活动。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 1.0\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 9620,
+  "input_tokens": 504,
+  "output_tokens": 233,
+  "estimated_cost": 0.00291,
+  "error_type": ""
+}

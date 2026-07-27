@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-F0008",
+  "binary_label": "fraud",
+  "fraud_type": "other_fraud",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "虚假中奖信息诱导进入钓鱼网站填写信息",
+    "以保证金、公证费、税费等名义继续收款"
+  ],
+  "reason": "文本描述了典型的预付款诈骗流程：通过虚假中奖信息作为诱饵，引导受害者进入钓鱼网站，并以保证金、税费等多种名目持续骗取款项。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": false,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

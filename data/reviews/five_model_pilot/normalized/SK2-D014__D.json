@@ -1,0 +1,18 @@
+{
+  "case_id": "SK2-D014",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "消息里没有平台名称、订单号、链接、付款要求或联系方式"
+  ],
+  "reason": "文本仅描述收到模糊消息，缺乏平台、订单号等关键信息，用户自身也不确定。无明确诱导转账、索取信息或冒充行为，不足以判定诈骗。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.85,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

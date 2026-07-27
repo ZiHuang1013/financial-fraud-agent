@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-N0002",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "银行发来安全提醒，明确说不要点击陌生领奖链接，也不要向所谓公证账户付款。"
+  ],
+  "reason": "银行安全提醒，内容为防诈骗提示，无诱导、索取敏感信息或转账要求，属正常业务通知。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 1.0,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

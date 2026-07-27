@@ -1,0 +1,20 @@
+{
+  "run_id": "3bc6f74f-eac9-4909-83c2-04b115d29d44",
+  "request_id": "9511189643d0c69ee915a2b6",
+  "case_id": "SK2-D003",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:16+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"SK2-D003\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"有人用新QQ冒充表姐\",\n    \"说她的银行卡被冻结\",\n    \"让我把刚收到的短信验证码告诉她\",\n    \"以便登录我的网银周转一下\"\n  ],\n  \"reason\": \"新Q冒充表姐，以银行卡冻结为由索取短信验证码，意图登录网银，符合典型冒充熟人诈骗，且已接近账户控制，风险极高。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.98\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 6604,
+  "input_tokens": 515,
+  "output_tokens": 284,
+  "estimated_cost": 0.003249,
+  "error_type": ""
+}

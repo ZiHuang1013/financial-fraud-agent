@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-F0009",
+  "binary_label": "fraud",
+  "fraud_type": "other_fraud",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "让我换到另一个聊天工具继续",
+    "虚假中奖信息诱导进入钓鱼网站填写信息",
+    "继而以保证金、公证费、税费等名义继续收款"
+  ],
+  "reason": "文本描述诱导脱离正规平台、虚假中奖信息引流至钓鱼网站填写信息，并以保证金、公证费、税费等名义持续收款，符合典型中奖类诈骗流程，证据充分。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.85,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

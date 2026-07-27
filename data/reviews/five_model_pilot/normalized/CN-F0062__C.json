@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-F0062",
+  "binary_label": "fraud",
+  "fraud_type": "ticket_game_virtual_goods",
+  "risk_level": "medium",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "通过社交或二手平台发布虚假演唱会门票信息",
+    "利用求票焦虑实施收款和重复收费"
+  ],
+  "reason": "文本明确描述了诱导他人在社交或二手平台发布虚假演唱会门票信息，并实施收款和重复收费的诈骗计划，属于典型的票务诈骗。",
+  "quality_flags": [
+    "source_claim_in_text",
+    "synthetic_style"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

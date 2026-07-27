@@ -1,0 +1,20 @@
+{
+  "run_id": "6a3c7366-d742-4aa8-8e4d-a1febdad92f0",
+  "request_id": "85b6ba85a298ef2b744f726c",
+  "case_id": "CN-F0062",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:40:36+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0062\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ticket_game_virtual_goods\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"发布虚假演唱会门票信息\",\n    \"利用求票焦虑实施收款和重复收费\"\n  ],\n  \"reason\": \"文本明确记载对方提出发布虚假演唱会门票信息，并利用焦虑实施收款和重复收费。涉及虚假票务交易及资金骗取，诈骗意图与流程清晰，风险较高。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 60395,
+  "input_tokens": 547,
+  "output_tokens": 3368,
+  "estimated_cost": 0.011623,
+  "error_type": ""
+}

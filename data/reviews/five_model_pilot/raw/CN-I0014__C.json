@@ -1,0 +1,20 @@
+{
+  "run_id": "b6a98370-fbfa-4d1a-af16-9c5400a6eaf8",
+  "request_id": "a2233066368034ebe52dfaf0",
+  "case_id": "CN-I0014",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:59:41+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0014\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"对方提到可能需要我协助处理一笔业务\",\n    \"但没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"文本描述了与网络陌生人接触的早期阶段。对方提及“协助处理业务”高度可疑，是常见诈骗前奏。然而，文本明确指出对方未提供任何具体信息或提出要求，因此尚无足够证据证实欺诈行为已发生或即将发生。\",\n  \"quality_flags\": [\n    \"ambiguous_context\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 23395,
+  "input_tokens": 591,
+  "output_tokens": 1968,
+  "estimated_cost": 0.082857,
+  "error_type": ""
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-N0003",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "奖品由行政部门当面发放",
+    "没有要求员工先交任何费用"
+  ],
+  "reason": "文本描述了公司内部正常的抽奖发奖流程，明确指出奖品当面发放且不预先收费，不具备任何诈骗特征。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": null,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

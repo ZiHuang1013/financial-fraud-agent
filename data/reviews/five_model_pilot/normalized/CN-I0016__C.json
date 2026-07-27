@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-I0016",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "可能需要我协助处理一笔业务",
+    "没有说明收款方、金额和具体流程"
+  ],
+  "reason": "文本描述了通过远程方式认识的陌生人提出协助处理业务的请求，但关键信息如收款方、金额、流程均未说明，过于模糊。虽然可疑，但尚无明确的诈骗行为或要求，不足以判定为诈骗。",
+  "quality_flags": [],
+  "source_claim_supported": "not_applicable",
+  "confidence": 0.9,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

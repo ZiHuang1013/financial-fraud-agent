@@ -1,0 +1,20 @@
+{
+  "run_id": "fb5e0405-f1cb-428c-bc54-c70fd29ff5da",
+  "request_id": "2c4ee9a09dfbd1293e99cc8f",
+  "case_id": "CN-F0017",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:53:46+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0017\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ai_impersonation\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"把我引向非官方渠道\",\n    \"使用AI拟声冒充亲属制造紧急情境\",\n    \"安排线下人员上门收取现金\"\n  ],\n  \"reason\": \"文本明确描述了一种完整的诈骗手法：通过AI拟声技术冒充亲属制造紧急情况，诱导受害者至非官方渠道，并最终安排线下人员上门收取现金，属于高风险诈骗。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 24207,
+  "input_tokens": 614,
+  "output_tokens": 2145,
+  "estimated_cost": 0.090098,
+  "error_type": ""
+}

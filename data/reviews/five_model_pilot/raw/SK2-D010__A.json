@@ -1,0 +1,20 @@
+{
+  "run_id": "ee0c57db-4516-424c-a8aa-4b688c76cc15",
+  "request_id": "8a9e556cc17e313a44d485ac",
+  "case_id": "SK2-D010",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:45+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"SK2-D010\",\"binary_label\":\"fraud\",\"fraud_type\":\"impersonated_customer_service\",\"risk_level\":\"high\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"自称平台客服的人\",\"商品退款必须下载远程控制软件并共享屏幕\",\"还让我提供短信验证码\",\"否则账户会被冻结\"],\"reason\":\"冒充平台客服，以退款为由诱导下载远控软件、共享屏幕并索取短信验证码，具备典型诈骗流程。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.99}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7304,
+  "input_tokens": 553,
+  "output_tokens": 129,
+  "estimated_cost": 0.006967,
+  "error_type": ""
+}

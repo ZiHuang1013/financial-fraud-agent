@@ -1,0 +1,20 @@
+{
+  "run_id": "b191c67c-3d77-4cc8-bc7a-f01ea23e1512",
+  "request_id": "aa474bf0731d8a5786b0a409",
+  "case_id": "CN-F0017",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:35:23+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0017\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ai_impersonation\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"使用AI拟声冒充亲属制造紧急情境\", \"再安排线下人员上门收取现金\", \"实际却把我引向非官方渠道\"],\n  \"reason\": \"文本明确说明使用AI拟声冒充亲属制造紧急情境，并安排线下人员上门收取现金，且引导至非官方渠道，属于典型AI冒充诈骗流程，证据充分。\",\n  \"quality_flags\": [\"synthetic_style\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.78\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 20105,
+  "input_tokens": 1088,
+  "output_tokens": 474,
+  "estimated_cost": 0.03458,
+  "error_type": ""
+}

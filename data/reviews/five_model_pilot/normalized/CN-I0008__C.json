@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-I0008",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "可能需要我协助处理一笔业务",
+    "没有说明收款方、金额和具体流程"
+  ],
+  "reason": "文本描述了通过高风险渠道（游戏、QQ群、虚假交易网站）的接触，以及一个模糊的“协助业务”请求。然而，文本明确指出对方未提供任何具体信息，如金额或流程。这属于诈骗的早期试探，核心诈骗行为尚未展开，因此现有信息不足以构成诈骗判断。",
+  "quality_flags": [
+    "ambiguous_context",
+    "synthetic_style"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

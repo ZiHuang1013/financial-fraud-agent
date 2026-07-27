@@ -1,0 +1,20 @@
+{
+  "run_id": "ba67d7c3-a930-4bc8-9d6c-532c9fa0450c",
+  "request_id": "9a44261335eefa4a219ad545",
+  "case_id": "CN-F0010",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:32:46+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0010\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"disputed\",\n  \"evidence_spans\": [\"消息里没有出现诈骗、保证金等明显词语\", \"继而以保证金、公证费、税费等名义继续收款\"],\n  \"reason\": \"文本为对某案例的元描述及核验请求，非实际诈骗对话内容。且自称无明显词语却又列出保证金等词，前后矛盾，无法据此可靠判定为真实诈骗互动。\",\n  \"quality_flags\": [\"label_type_conflict\", \"ambiguous_context\", \"possible_template\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.5\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 36933,
+  "input_tokens": 1086,
+  "output_tokens": 643,
+  "estimated_cost": 0.04301,
+  "error_type": ""
+}

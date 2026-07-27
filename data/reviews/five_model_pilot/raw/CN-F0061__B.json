@@ -1,0 +1,20 @@
+{
+  "run_id": "7e162f2f-ca3d-40d0-865e-bce5a7923a9d",
+  "request_id": "316178bc6488ba0f14d46557",
+  "case_id": "CN-F0061",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:38:55+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0061\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\"把我引向非官方渠道\", \"利用求票焦虑实施收款和重复收费\"],\n  \"reason\": \"文本混合个人描述与抽象诈骗机制说明，缺乏具体转账要求、金额或链接等直接证据，更像对票务诈骗手法的概述而非实际案发过程，无法确证诈骗发生。\",\n  \"quality_flags\": [\"synthetic_style\", \"possible_template\", \"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.4\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 28042,
+  "input_tokens": 1094,
+  "output_tokens": 521,
+  "estimated_cost": 0.03699,
+  "error_type": ""
+}

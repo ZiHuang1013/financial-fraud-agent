@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-I0004",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "线下取现",
+    "协助处理一笔业务"
+  ],
+  "reason": "文本仅描述认识过程及模糊提及业务协助，未说明具体收款方、金额、流程，无法判断是否存在诈骗目的或诱导行为。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.55,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

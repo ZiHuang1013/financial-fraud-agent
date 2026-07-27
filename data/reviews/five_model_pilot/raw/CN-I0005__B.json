@@ -1,0 +1,20 @@
+{
+  "run_id": "d1ee6faf-acbb-425f-a776-f5e3eca8a229",
+  "request_id": "1929983e606ed3c6bcb46f12",
+  "case_id": "CN-I0005",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:53+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0005\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\"自称基金经理或投资顾问的人联系我\", \"目前只让我保持电话畅通\", \"还没有收到链接或付款要求\"],\n  \"reason\": \"对方自称基金经理并要求保持电话畅通，但尚无具体操作指示、链接或付款要求，无法确认是否已构成诈骗流程。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.55\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 15907,
+  "input_tokens": 1053,
+  "output_tokens": 310,
+  "estimated_cost": 0.02603,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "dddef764-fbd8-4d2e-8899-c9712813752e",
+  "request_id": "2e91e49f548bebe3faaea074",
+  "case_id": "CN-I0008",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:57:54+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\"case_id\": \"CN-I0008\", \"binary_label\": \"insufficient\", \"fraud_type\": \"insufficient\", \"risk_level\": \"low\", \"evidence_sufficiency\": \"insufficient\", \"evidence_spans\": [\"对方提到可能需要我协助处理一笔业务，但没有说明收款方、金额和具体流程。\"], \"reason\": \"文本仅提及认识渠道及模糊的'业务协助'请求，缺乏具体金额、收款方或操作细节，无法判断是否构成诈骗。\", \"quality_flags\": [\"ambiguous_context\"], \"source_claim_supported\": false, \"confidence\": 0.55}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 14476,
+  "input_tokens": 1055,
+  "output_tokens": 399,
+  "estimated_cost": 0.0305,
+  "error_type": ""
+}

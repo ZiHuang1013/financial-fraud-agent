@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-N0007",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "正规彩票兑奖点核验票面后按公开规定办理，没有让中奖者向私人账户转账。"
+  ],
+  "reason": "文本明确说明正规彩票兑奖流程，不涉及任何诈骗元素，属于正常业务说明。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 1.0,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

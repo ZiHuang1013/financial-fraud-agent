@@ -1,0 +1,23 @@
+{
+  "case_id": "CN-F0010",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "disputed",
+  "evidence_spans": [
+    "消息里没有出现诈骗、保证金等明显词语",
+    "继而以保证金、公证费、税费等名义继续收款"
+  ],
+  "reason": "文本为对某案例的元描述及核验请求，非实际诈骗对话内容。且自称无明显词语却又列出保证金等词，前后矛盾，无法据此可靠判定为真实诈骗互动。",
+  "quality_flags": [
+    "label_type_conflict",
+    "ambiguous_context",
+    "possible_template"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.5,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

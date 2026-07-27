@@ -1,0 +1,20 @@
+{
+  "run_id": "fc494e8f-1625-4c21-9f26-b38ba4641297",
+  "request_id": "3acf076c12b3e362d8133947",
+  "case_id": "CN-I0006",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:06+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-I0006\",\n\"binary_label\": \"fraud\",\n\"fraud_type\": \"fake_investment\",\n\"risk_level\": \"medium\",\n\"evidence_sufficiency\": \"sufficient\",\n\"evidence_spans\": [\n\"虚假投资平台\",\n\"没有说明收款方、金额和具体流程\"\n],\n\"reason\": \"文本明确提及“虚假投资平台”，且对方提出模糊的业务协助请求，未说明收款方及金额，符合投资诈骗早期特征，存在明显欺诈风险。\",\n\"quality_flags\": [],\n\"source_claim_supported\": true,\n\"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 68738,
+  "input_tokens": 533,
+  "output_tokens": 3527,
+  "estimated_cost": 0.012149,
+  "error_type": ""
+}

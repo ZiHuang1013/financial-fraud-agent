@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-I0002",
+  "binary_label": "fraud",
+  "fraud_type": "phishing_or_account_takeover",
+  "risk_level": "medium",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "钓鱼网站",
+    "需要我协助处理一笔业务"
+  ],
+  "reason": "文本明确提及通过“钓鱼网站”建立联系，这是典型的欺诈手段。后续提出的“协助处理一笔业务”请求虽然模糊，但结合其欺诈来源，构成了诱导用户参与诈骗流程的清晰意图，已在推进诈骗流程。",
+  "quality_flags": [
+    "source_claim_in_text",
+    "synthetic_style"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.9,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

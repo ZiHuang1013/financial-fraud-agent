@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-F0020",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "让我换到另一个聊天工具继续",
+    "使用AI拟声冒充亲属制造紧急情境，再安排线下人员上门收取现金"
+  ],
+  "reason": "诱导更换聊天工具，拟用AI冒充亲属制造紧急情境，并安排线下上门收现金，属典型冒充亲友诈骗，风险极高。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 1.0,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

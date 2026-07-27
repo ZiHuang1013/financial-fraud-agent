@@ -1,0 +1,20 @@
+{
+  "run_id": "7ebff082-3705-4ec5-9ed5-cadd93044c51",
+  "request_id": "3a61e526dfbe764db6a59af0",
+  "case_id": "SK2-D011",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:28+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"SK2-D011\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"fake_investment\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"把我拉入投资群\",\n    \"承诺稳赚不赔\",\n    \"在陌生应用充值5000元\",\n    \"缴纳解冻金为由要求继续转账\"\n  ],\n  \"reason\": \"被拉入投资群，承诺稳赚不赔，在陌生应用充值后又被要求缴纳解冻金，符合虚假投资诈骗特征，已产生资金转账并要求继续付款。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.98\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7820,
+  "input_tokens": 518,
+  "output_tokens": 389,
+  "estimated_cost": 0.003888,
+  "error_type": ""
+}

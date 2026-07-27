@@ -1,0 +1,20 @@
+{
+  "run_id": "1a80be9a-c934-46c9-9435-5f46c3a2b221",
+  "request_id": "d25ca4d8019ce419f7c77242",
+  "case_id": "CN-N0003",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:37+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0003\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"奖品由行政部门当面发放\",\n    \"没有要求员工先交任何费用\"\n  ],\n  \"reason\": \"文本描述了公司内部正常的抽奖发奖流程，明确指出奖品当面发放且不预先收费，不具备任何诈骗特征。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 14594,
+  "input_tokens": 581,
+  "output_tokens": 1248,
+  "estimated_cost": 0.053987,
+  "error_type": ""
+}

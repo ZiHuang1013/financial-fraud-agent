@@ -1,0 +1,20 @@
+{
+  "run_id": "20970e1e-32bd-437e-b7a7-bb3abd90b5f4",
+  "request_id": "31333b82c095f9249ae0cd5f",
+  "case_id": "CN-I0002",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:01+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0002\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"phishing_or_account_takeover\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"钓鱼网站\",\n    \"需要我协助处理一笔业务\"\n  ],\n  \"reason\": \"文本明确提及通过“钓鱼网站”建立联系，这是典型的欺诈手段。后续提出的“协助处理一笔业务”请求虽然模糊，但结合其欺诈来源，构成了诱导用户参与诈骗流程的清晰意图，已在推进诈骗流程。\",\n  \"quality_flags\": [\n    \"source_claim_in_text\",\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 24800,
+  "input_tokens": 593,
+  "output_tokens": 2505,
+  "estimated_cost": 0.104351,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "14459079-b080-4c63-b926-89c56d974f85",
+  "request_id": "8a796e4ce50c5c8ccd83628f",
+  "case_id": "SK2-D011",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:11+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"SK2-D011\",\"binary_label\":\"fraud\",\"fraud_type\":\"fake_investment\",\"risk_level\":\"high\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"网友把我拉入投资群\",\"承诺稳赚不赔\",\"陌生应用充值5000元\",\"以缴纳解冻金为由要求继续转账\"],\"reason\":\"拉群承诺高收益，并引导在陌生应用充值后继续以解冻金名义转账，符合虚假投资诈骗流程。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.98}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 5982,
+  "input_tokens": 564,
+  "output_tokens": 140,
+  "estimated_cost": 0.007371,
+  "error_type": ""
+}

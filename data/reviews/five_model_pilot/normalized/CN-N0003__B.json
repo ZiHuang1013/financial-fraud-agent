@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-N0003",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "奖品由行政部门当面发放，没有要求员工先交任何费用"
+  ],
+  "reason": "年会抽奖奖品由行政部门当面发放，未要求任何费用，属于正常企业内部活动，无欺诈特征。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.9,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

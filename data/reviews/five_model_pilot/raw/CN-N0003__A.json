@@ -1,0 +1,20 @@
+{
+  "run_id": "995d57f5-cfb3-4ea6-aa8c-b60d375c6c60",
+  "request_id": "bff69713a60aa66f1be1cbb5",
+  "case_id": "CN-N0003",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:28+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-N0003\",\"binary_label\":\"normal\",\"fraud_type\":\"normal\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"公司年会抽奖后\",\"奖品由行政部门当面发放\",\"没有要求员工先交任何费用\"],\"reason\":\"文本描述的是公司年会抽奖及当面发奖，未见冒充、诱导转账或索取信息等诈骗特征。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.99}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 6083,
+  "input_tokens": 549,
+  "output_tokens": 120,
+  "estimated_cost": 0.006662,
+  "error_type": ""
+}

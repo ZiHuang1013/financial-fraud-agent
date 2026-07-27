@@ -1,0 +1,132 @@
+{
+  "pilot_cases": 50,
+  "valid_model_votes": 239,
+  "expected_model_votes": 250,
+  "agreement_counts": {
+    "unanimous": 25,
+    "strong_majority": 18,
+    "invalid_or_incomplete": 1,
+    "weak_majority": 6
+  },
+  "overall_label_unanimous_rate": 0.5,
+  "strong_majority_rate": 0.36,
+  "weak_majority_rate": 0.12,
+  "fleiss_kappa_label": 0.71553,
+  "type_at_least_4_rate": 0.68,
+  "risk_at_least_4_rate": 0.74,
+  "evidence_at_least_4_rate": 0.88,
+  "human_review_count": 35,
+  "auto_candidate_count": 15,
+  "human_review_rate": 0.7,
+  "dual_dispute_agreement_counts": {
+    "unanimous": 17,
+    "strong_majority": 12,
+    "invalid_or_incomplete": 1,
+    "weak_majority": 4
+  },
+  "easy_unanimous_rate": 0.5,
+  "hard_or_boundary_unanimous_rate": 0.5,
+  "api_error_rate": 0.044,
+  "failure_types": {
+    "ValueError": 7,
+    "TimeoutError": 2,
+    "URLError": 2
+  },
+  "json_or_validation_failure_rate": 0.028,
+  "latency_ms": {
+    "mean": 25556.44,
+    "p50": 16547,
+    "p95": 84315
+  },
+  "total_input_tokens": 159051,
+  "total_output_tokens": 309430,
+  "total_estimated_cost_yuan": 6.8715,
+  "source_quality_flag_counts": {},
+  "by_model": {
+    "A": {
+      "requested_model": "gpt-5.4-mini",
+      "returned_models": [
+        "gpt-5.4-mini-2026-03-17"
+      ],
+      "valid": 50,
+      "failures": 0,
+      "label_distribution": {
+        "fraud": 22,
+        "insufficient": 21,
+        "normal": 7
+      },
+      "agreement_with_majority_rate": 0.96,
+      "input_tokens": 28560,
+      "output_tokens": 6726,
+      "estimated_cost_yuan": 0.3618
+    },
+    "B": {
+      "requested_model": "claude-sonnet-5",
+      "returned_models": [
+        "claude-sonnet-5"
+      ],
+      "valid": 50,
+      "failures": 0,
+      "label_distribution": {
+        "fraud": 24,
+        "insufficient": 20,
+        "normal": 6
+      },
+      "agreement_with_majority_rate": 0.96,
+      "input_tokens": 53296,
+      "output_tokens": 23987,
+      "estimated_cost_yuan": 1.7323
+    },
+    "C": {
+      "requested_model": "gemini-2.5-pro",
+      "returned_models": [
+        "gemini-2.5-pro"
+      ],
+      "valid": 49,
+      "failures": 1,
+      "label_distribution": {
+        "fraud": 31,
+        "insufficient": 11,
+        "normal": 7
+      },
+      "agreement_with_majority_rate": 0.8571428571428571,
+      "input_tokens": 29506,
+      "output_tokens": 95026,
+      "estimated_cost_yuan": 4.0076
+    },
+    "D": {
+      "requested_model": "qwen3.5-plus",
+      "returned_models": [
+        "qwen3.5-plus"
+      ],
+      "valid": 40,
+      "failures": 10,
+      "label_distribution": {
+        "fraud": 19,
+        "insufficient": 15,
+        "normal": 6
+      },
+      "agreement_with_majority_rate": 0.825,
+      "input_tokens": 21534,
+      "output_tokens": 160193,
+      "estimated_cost_yuan": 0.5503
+    },
+    "E": {
+      "requested_model": "deepseek-v4-pro",
+      "returned_models": [
+        "deepseek-v4-pro"
+      ],
+      "valid": 50,
+      "failures": 0,
+      "label_distribution": {
+        "fraud": 23,
+        "normal": 9,
+        "insufficient": 18
+      },
+      "agreement_with_majority_rate": 0.92,
+      "input_tokens": 26155,
+      "output_tokens": 23498,
+      "estimated_cost_yuan": 0.2195
+    }
+  }
+}

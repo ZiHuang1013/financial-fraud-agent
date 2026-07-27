@@ -1,0 +1,20 @@
+{
+  "run_id": "281fbf3c-03ae-4d3c-b5d5-4f75806ce589",
+  "request_id": "8ddf367be86c686b2ebdb193",
+  "case_id": "SK2-D013",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:57+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D013\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"一个新号码说是我以前的同学\",\n    \"有件事想请你帮忙\"\n  ],\n  \"reason\": \"文本描述了冒充熟人诈骗的常见开端，但仅有一句模糊的求助，未提及转账、索要信息等具体诈骗行为。现有信息不足以确认诈骗意图，仅为可疑阶段。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 22889,
+  "input_tokens": 597,
+  "output_tokens": 2217,
+  "estimated_cost": 0.092859,
+  "error_type": ""
+}

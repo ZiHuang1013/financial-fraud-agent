@@ -1,0 +1,22 @@
+{
+  "case_id": "SK2-D011",
+  "binary_label": "fraud",
+  "fraud_type": "fake_investment",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "承诺稳赚不赔",
+    "在陌生应用充值5000元",
+    "以缴纳解冻金为由要求继续转账"
+  ],
+  "reason": "文本描述了典型的投资诈骗流程：以“稳赚不赔”为诱饵，诱导在陌生应用投资，再以“解冻金”等虚构名目要求继续转账，诈骗特征明显。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": null,
+  "confidence": 0.99,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

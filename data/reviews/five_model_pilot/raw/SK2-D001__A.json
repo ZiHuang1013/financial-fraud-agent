@@ -1,0 +1,20 @@
+{
+  "run_id": "c78ad2d6-6e77-449d-be74-cf66c7f75d91",
+  "request_id": "1ceee39065668c4a19989d6d",
+  "case_id": "SK2-D001",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:38+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"SK2-D001\",\"binary_label\":\"fraud\",\"fraud_type\":\"impersonated_acquaintance_or_leader\",\"risk_level\":\"high\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"新微信自称是我的部门领导\",\"让我保密\",\"立即向一个私人账户转8万元\",\"不能通过单位电话核实\"],\"reason\":\"冒充部门领导，要求保密并向私人账户转账，且阻止核实，符合典型冒充熟人/领导诈骗。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.99}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 9114,
+  "input_tokens": 569,
+  "output_tokens": 134,
+  "estimated_cost": 0.007208,
+  "error_type": ""
+}

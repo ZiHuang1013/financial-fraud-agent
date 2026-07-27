@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-N0005",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "平台在站内信通知积分兑换",
+    "不要求输入银行卡密码或短信验证码"
+  ],
+  "reason": "文本描述了平台内正常的积分兑换通知，且明确指出不涉及银行卡密码或短信验证码等敏感信息，属于正常的低风险业务场景。",
+  "quality_flags": [
+    "source_claim_in_text",
+    "synthetic_style"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.99,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

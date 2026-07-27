@@ -1,0 +1,20 @@
+{
+  "run_id": "b5504e04-8d47-4138-8157-9dc85e398cbe",
+  "request_id": "7cbe736cc55b2370770c6696",
+  "case_id": "CN-F0011",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:53:43+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0011\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"phishing_or_account_takeover\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"请先离开原平台\",\n    \"无法通过官方渠道核验\",\n    \"虚假中奖信息诱导进入钓鱼网站填写信息\",\n    \"以保证金、公证费、税费等名义继续收款\"\n  ],\n  \"reason\": \"文本明确描述了以虚假中奖为诱饵，诱导用户脱离官方平台进入钓鱼网站，并以保证金、税费等名义要求转账的完整诈骗流程。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": \"not_applicable\",\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 21666,
+  "input_tokens": 653,
+  "output_tokens": 1853,
+  "estimated_cost": 0.078691,
+  "error_type": ""
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-F0006",
+  "binary_label": "fraud",
+  "fraud_type": "phishing_or_account_takeover",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "把我引向非官方渠道",
+    "虚假中奖信息诱导进入钓鱼网站填写信息",
+    "以保证金、公证费、税费等名义继续收款"
+  ],
+  "reason": "文本清晰描述了以虚假中奖为诱饵，诱导用户进入钓鱼网站填写信息，并后续以保证金、税费等名义要求转账的完整诈骗流程，属于典型的钓鱼及预付款诈骗。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

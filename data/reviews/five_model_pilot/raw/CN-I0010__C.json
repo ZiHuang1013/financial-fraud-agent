@@ -1,0 +1,20 @@
+{
+  "run_id": "724e0348-c480-4765-ac85-210dae045f9e",
+  "request_id": "42bd98d21fe2e73ab7b02f50",
+  "case_id": "CN-I0010",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:38+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0010\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"通过短视频平台、二手平台、非官方交易平台认识了一个人\",\n    \"对方提到可能需要我协助处理一笔业务，但没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"文本描述了与陌生人的可疑接触，对方提出协助处理一笔细节不明的业务。这虽是诈骗的常见前奏，但文本本身未包含明确的诈骗行为或要求，现有信息不足以确证诈骗。\",\n  \"quality_flags\": [\n    \"ambiguous_context\",\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 21928,
+  "input_tokens": 597,
+  "output_tokens": 1713,
+  "estimated_cost": 0.072699,
+  "error_type": ""
+}

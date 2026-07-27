@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-N0007",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "没有让中奖者向私人账户转账"
+  ],
+  "reason": "文本描述彩票兑奖按公开规定核验，明确未要求向私人账户转账，无诱导或索取敏感信息行为，符合正常业务流程。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.75,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

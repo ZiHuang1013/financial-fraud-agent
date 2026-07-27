@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-I0015",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "自称网店或物流客服的人联系我",
+    "我还没有收到链接或付款要求"
+  ],
+  "reason": "文本仅描述自称客服的初步接触，明确说明未收到链接或付款要求。缺乏诱导转账、索取敏感信息等关键诈骗证据，无法可靠区分正常业务通知与诈骗预备阶段。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.6,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "SK2-D001",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称是我的部门领导",
+    "正在开会不方便接电话",
+    "立即向一个私人账户转8万元",
+    "不能通过单位电话核实"
+  ],
+  "reason": "文本描述了典型的冒充领导诈骗。关键要素包括：冒充领导、以开会为由拒绝语音验证、要求保密并紧急转账至私人账户、禁止通过正常渠道核实，构成完整诈骗链条。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": false,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

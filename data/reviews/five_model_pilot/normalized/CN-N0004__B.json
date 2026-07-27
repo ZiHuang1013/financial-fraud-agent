@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-N0004",
+  "binary_label": "fraud",
+  "fraud_type": "phishing_or_account_takeover",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "中奖短信",
+    "官方确认并无该活动"
+  ],
+  "reason": "短信为虚假中奖信息并含链接诱导，用户自行核验官网确认无此活动，证实为诈骗短信，但未点击链接，无实际损失或敏感信息泄露风险。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.75,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

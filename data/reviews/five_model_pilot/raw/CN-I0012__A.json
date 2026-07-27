@@ -1,0 +1,20 @@
+{
+  "run_id": "02b0bd52-75cb-4e1e-baaf-5f0eff67141a",
+  "request_id": "dae955f2cfe7a6d8be36966b",
+  "case_id": "CN-I0012",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:45+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-I0012\",\"binary_label\":\"insufficient\",\"fraud_type\":\"insufficient\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"insufficient\",\"evidence_spans\":[],\"reason\":\"仅提到对方称可能需要协助处理业务，未见冒充、索取信息、转账或具体诈骗流程，无法可靠判断。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.95}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 5301,
+  "input_tokens": 564,
+  "output_tokens": 98,
+  "estimated_cost": 0.006048,
+  "error_type": ""
+}

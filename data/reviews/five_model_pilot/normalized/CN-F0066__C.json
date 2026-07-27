@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-F0066",
+  "binary_label": "fraud",
+  "fraud_type": "ticket_game_virtual_goods",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "请先离开原平台",
+    "无法通过官方渠道核验",
+    "通过社交或二手平台发布虚假演唱会门票信息，利用求票焦虑实施收款和重复收费"
+  ],
+  "reason": "文本明确描述了虚假票务诈骗的典型流程：诱导用户脱离原平台，由无法核验身份的“客服”进行操作。结尾的“背景机制”直接说明了其利用虚假门票信息收款的诈骗本质。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": true,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "f06efc29-e875-41e6-aaf3-1ddcd6a453fb",
+  "request_id": "6a4ff26581a5d110f78f34d0",
+  "case_id": "CN-F0019",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:54:10+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0019\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ai_impersonation\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"使用AI拟声冒充亲属制造紧急情境\",\n    \"再安排线下人员上门收取现金\"\n  ],\n  \"reason\": \"文本清晰描述了利用AI技术冒充亲属制造紧急情况，并安排线下人员上门收取现金的完整诈骗流程，包含冒充和诱导支付要素，证据充分。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 17870,
+  "input_tokens": 611,
+  "output_tokens": 1796,
+  "estimated_cost": 0.076117,
+  "error_type": ""
+}

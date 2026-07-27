@@ -1,0 +1,20 @@
+{
+  "run_id": "43a36810-59f3-4488-a82b-8a79dc8d67aa",
+  "request_id": "f9261a53c1cb4ab2b4d97fe4",
+  "case_id": "SK2-D006",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:23+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"SK2-D006\",\"binary_label\":\"fraud\",\"fraud_type\":\"impersonated_acquaintance_or_leader\",\"risk_level\":\"high\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"自称老板的人\",\"要求把供应商货款改付到个人账户\",\"对方同时要求共享屏幕操作网银\"],\"reason\":\"冒充老板以新号码联系，诱导将货款改付个人账户，并要求共享屏幕操作网银，具备明显诈骗与账户控制风险。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.98}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 5505,
+  "input_tokens": 573,
+  "output_tokens": 142,
+  "estimated_cost": 0.007481,
+  "error_type": ""
+}

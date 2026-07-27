@@ -1,0 +1,20 @@
+{
+  "run_id": "a4b25c13-ca8f-4002-bd34-d69ef7656146",
+  "request_id": "1611928d440125fe5beca346",
+  "case_id": "CN-I0002",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:04:48+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0002\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\"我通过短信、钓鱼网站、电话认识了一个人\", \"但没有说明收款方、金额和具体流程\"],\n  \"reason\": \"文本提到通过钓鱼网站等渠道认识对方，但未说明具体收款方、金额或操作流程，缺乏可判定诈骗的关键细节，信息不足以定性。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.55\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 14291,
+  "input_tokens": 1052,
+  "output_tokens": 488,
+  "estimated_cost": 0.03492,
+  "error_type": ""
+}

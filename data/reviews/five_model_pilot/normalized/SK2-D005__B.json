@@ -1,0 +1,23 @@
+{
+  "case_id": "SK2-D005",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "微信新号自称我的导师",
+    "准确说出我的姓名和课题组",
+    "要求我先替他购买20张购物卡并把卡密发过去",
+    "导师本人目前还没有接通电话"
+  ],
+  "reason": "新号冒充导师，虽准确说出姓名课题组增加迷惑性，但本人未接通电话未核实身份，要求先购买购物卡并发送卡密，符合冒充熟人/领导诱导转移资金的诈骗流程。",
+  "quality_flags": [
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.9,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

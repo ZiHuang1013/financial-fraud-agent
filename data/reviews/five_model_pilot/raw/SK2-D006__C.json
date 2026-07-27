@@ -1,0 +1,20 @@
+{
+  "run_id": "38dc8acc-e088-4287-b90a-9b30ee111792",
+  "request_id": "153d71a322cca470cfb74b71",
+  "case_id": "SK2-D006",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:42+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D006\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称老板的人\",\n    \"要求把供应商货款改付到个人账户\",\n    \"要求共享屏幕操作网银\"\n  ],\n  \"reason\": \"文本描述了冒充领导诈骗的典型流程。诈骗方冒充老板，以换号为由要求将公款转至个人账户，并要求共享屏幕操作网银，这是高风险的账户控制行为，诈骗意图明确。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 18880,
+  "input_tokens": 604,
+  "output_tokens": 1880,
+  "estimated_cost": 0.079428,
+  "error_type": ""
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-F0061",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "medium",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "对方刻意不用敏感词，只说需要我配合完成一项临时流程，实际却把我引向非官方渠道。",
+    "通过社交或二手平台发布虚假演唱会门票信息，利用求票焦虑实施收款和重复收费。"
+  ],
+  "reason": "文本包含“背景机制”式概述，但缺少具体交易、收款、账号或受害流程细节，无法可靠判断为已发生诈骗。",
+  "quality_flags": [
+    "source_claim_in_text",
+    "ambiguous_context"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.61,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

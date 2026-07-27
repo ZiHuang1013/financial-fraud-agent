@@ -1,0 +1,20 @@
+{
+  "run_id": "3fcfb28d-7399-46d1-8489-2e64a2b416fb",
+  "request_id": "86492dbee93983a1362ecf0e",
+  "case_id": "CN-I0011",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:59+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0011\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"一个自称票务卖家或内部渠道人员的人联系我\",\n    \"稍后会说明具体操作，目前只让我保持电话畅通\"\n  ],\n  \"reason\": \"文本描述了自称票务内部人员的可疑接触，这是票务诈骗的常见前奏。但因未提及具体欺诈行为如索要钱款或发送链接，现有信息不足以判定为确切诈骗。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": \"not_applicable\",\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 26920,
+  "input_tokens": 596,
+  "output_tokens": 2415,
+  "estimated_cost": 0.100772,
+  "error_type": ""
+}

@@ -1,0 +1,16 @@
+{
+  "case_id": "CN-I0012",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [],
+  "reason": "文本仅提及可能协助处理业务，但未提供收款方、金额、流程等细节，缺乏足够信息判断是否属于诈骗。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.7,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

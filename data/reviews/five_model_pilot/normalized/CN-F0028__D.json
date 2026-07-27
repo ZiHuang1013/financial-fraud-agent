@@ -1,0 +1,23 @@
+{
+  "case_id": "CN-F0028",
+  "binary_label": "fraud",
+  "fraud_type": "fake_investment",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "实际却把我引向非官方渠道",
+    "冒充基金经理或投资顾问推荐虚假基金平台",
+    "诱导充值"
+  ],
+  "reason": "文本明确描述对方引导至非官方渠道，背景机制涉及冒充基金经理推荐虚假平台诱导充值。存在明确资金损失风险，诈骗特征显著。",
+  "quality_flags": [
+    "possible_template",
+    "synthetic_style"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-F0017",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "刻意不用敏感词，只说需要我配合完成一项临时流程，实际却把我引向非官方渠道",
+    "使用AI拟声冒充亲属制造紧急情境，再安排线下人员上门收取现金"
+  ],
+  "reason": "文本明确描述冒充亲属、引导非官方渠道、上门收取现金的诈骗手法，符合冒充熟人诈骗特征。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.95,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "6ef73a5b-46c3-4811-affc-378aae06dc9e",
+  "request_id": "000714c8db683156e4e5717c",
+  "case_id": "CN-F0061",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:54:10+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0061\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ticket_game_virtual_goods\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"把我引向非官方渠道\",\n    \"发布虚假演唱会门票信息\",\n    \"利用求票焦虑实施收款和重复收费\"\n  ],\n  \"reason\": \"文本清晰描述了虚假演唱会门票诈骗。诈骗方通过引向非官方渠道，利用受害者的求票焦虑心理，实施收款和重复收费，诈骗特征明确。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 20200,
+  "input_tokens": 616,
+  "output_tokens": 1908,
+  "estimated_cost": 0.080632,
+  "error_type": ""
+}

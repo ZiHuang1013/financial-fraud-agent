@@ -1,0 +1,20 @@
+{
+  "run_id": "1b2b2e2e-728d-4b93-9ca5-81efa438532f",
+  "request_id": "a80a935be6392d89b375b13d",
+  "case_id": "SK2-D013",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:48+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D013\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\"一个新号码说是我以前的同学\", \"有件事想请你帮忙\"],\n  \"reason\": \"陌生号码自称老同学并求助，属常见冒充熟人诈骗前兆，但尚未提出转账、验证码或链接等具体诈骗行为，信息不足以判定。\",\n  \"quality_flags\": [\"ambiguous_context\", \"source_claim_in_text\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.4\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 13484,
+  "input_tokens": 1049,
+  "output_tokens": 320,
+  "estimated_cost": 0.02649,
+  "error_type": ""
+}

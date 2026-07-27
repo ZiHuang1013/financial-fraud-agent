@@ -1,0 +1,20 @@
+{
+  "run_id": "36f66f96-8742-40aa-8272-c66190f97635",
+  "request_id": "8032c912d4feb9d06f5ebd8c",
+  "case_id": "CN-F0009",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:34:40+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0009\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"phishing_or_account_takeover\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"让我换到另一个聊天工具继续\",\n    \"虚假中奖信息诱导进入钓鱼网站填写信息\",\n    \"以保证金、公证费、税费等名义继续收款\"\n  ],\n  \"reason\": \"文本明确描述诈骗流程：诱导更换聊天工具规避监管，利用虚假中奖诱导进入钓鱼网站窃取信息，并以保证金等名义收款，具备典型诈骗特征。\",\n  \"quality_flags\": [\n    \"possible_template\"\n  ],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 75267,
+  "input_tokens": 545,
+  "output_tokens": 3660,
+  "estimated_cost": 0.012603,
+  "error_type": ""
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-I0016",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [],
+  "reason": "仅描述通过电话和远程会议软件认识对方，对方提及可能需要协助处理业务，但未涉及金额、收款方或具体操作，无法判断是否为诈骗。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.6,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

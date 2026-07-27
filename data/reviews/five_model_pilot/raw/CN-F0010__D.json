@@ -1,0 +1,20 @@
+{
+  "run_id": "11e3e2de-051a-4066-86ec-825c8363ea42",
+  "request_id": "90d8a34b7d3fc0ad920cd0c4",
+  "case_id": "CN-F0010",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:38:18+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0010\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"phishing_or_account_takeover\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"虚假中奖信息诱导进入钓鱼网站填写信息\",\n    \"以保证金、公证费、税费等名义继续收款\"\n  ],\n  \"reason\": \"文本清晰描述了虚假中奖诱导钓鱼网站填信息及后续收费的典型诈骗流程，虽用户暂未操作，但风险特征明确，符合诈骗判定。\",\n  \"quality_flags\": [\n    \"source_claim_in_text\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.85\n}",
+  "parse_status": "valid",
+  "retry_count": 2,
+  "latency_ms": 103781,
+  "input_tokens": 549,
+  "output_tokens": 5770,
+  "estimated_cost": 0.019695,
+  "error_type": ""
+}

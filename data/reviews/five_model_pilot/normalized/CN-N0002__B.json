@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-N0002",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "银行发来安全提醒",
+    "不要点击陌生领奖链接",
+    "不要向所谓公证账户付款"
+  ],
+  "reason": "文本为银行发出的反诈安全提醒，提示用户不要点击陌生链接、不要向所谓公证账户付款，属于正常风险防范通知，无诈骗行为特征。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.85,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

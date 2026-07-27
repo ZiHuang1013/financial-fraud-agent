@@ -1,0 +1,20 @@
+{
+  "run_id": "c97652bb-d186-4067-86e8-0444d7135476",
+  "request_id": "9bcf1d33c27168c41eda3756",
+  "case_id": "SK2-D010",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:50+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D010\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_customer_service\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称平台客服的人说商品退款必须下载远程控制软件并共享屏幕\",\n    \"还让我提供短信验证码\",\n    \"否则账户会被冻结\"\n  ],\n  \"reason\": \"冒充平台客服，以退款为由诱导下载远程控制软件、共享屏幕并索取短信验证码，并以冻结账户施压，属于典型客服诈骗流程，已涉及账户控制与敏感信息风险。\",\n  \"quality_flags\": [\"source_claim_in_text\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.92\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 12825,
+  "input_tokens": 1046,
+  "output_tokens": 355,
+  "estimated_cost": 0.02821,
+  "error_type": ""
+}

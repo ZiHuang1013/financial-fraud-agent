@@ -1,0 +1,47 @@
+{
+  "cases": 50,
+  "requests": 250,
+  "by_model": [
+    {
+      "reviewer_id": "A",
+      "model": "gpt-5.4-mini",
+      "requests": 50,
+      "estimated_input_tokens": 34547,
+      "budgeted_output_tokens": 22500,
+      "estimated_cost_yuan": 0.8901
+    },
+    {
+      "reviewer_id": "B",
+      "model": "claude-sonnet-5",
+      "requests": 50,
+      "estimated_input_tokens": 34547,
+      "budgeted_output_tokens": 22500,
+      "estimated_cost_yuan": 1.4705
+    },
+    {
+      "reviewer_id": "C",
+      "model": "gemini-2.5-pro",
+      "requests": 50,
+      "estimated_input_tokens": 34547,
+      "budgeted_output_tokens": 22500,
+      "estimated_cost_yuan": 1.1418
+    },
+    {
+      "reviewer_id": "D",
+      "model": "qwen3.5-plus",
+      "requests": 50,
+      "estimated_input_tokens": 34547,
+      "budgeted_output_tokens": 22500,
+      "estimated_cost_yuan": 0.0949
+    },
+    {
+      "reviewer_id": "E",
+      "model": "deepseek-v4-pro",
+      "requests": 50,
+      "estimated_input_tokens": 34547,
+      "budgeted_output_tokens": 22500,
+      "estimated_cost_yuan": 0.2386
+    }
+  ],
+  "total_estimated_cost_yuan": 3.8359
+}

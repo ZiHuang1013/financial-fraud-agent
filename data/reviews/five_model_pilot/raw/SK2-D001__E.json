@@ -1,0 +1,20 @@
+{
+  "run_id": "c2b85c2d-c75b-4a08-8dd0-963661e27841",
+  "request_id": "6445318f0908c6768025d10a",
+  "case_id": "SK2-D001",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:52+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"SK2-D001\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称是我的部门领导\",\n    \"让我保密并立即向一个私人账户转8万元\",\n    \"不能通过单位电话核实\"\n  ],\n  \"reason\": \"冒充领导要求向私人账户垫资转账，并以开会为由要求保密、禁止核实，符合典型冒充熟人诈骗特征。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.99\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7824,
+  "input_tokens": 521,
+  "output_tokens": 333,
+  "estimated_cost": 0.003561,
+  "error_type": ""
+}

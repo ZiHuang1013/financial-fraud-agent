@@ -1,0 +1,20 @@
+{
+  "run_id": "2e79cfe8-cd68-444a-bc6f-3ca5445c1a44",
+  "request_id": "c0f48453d5494c523a578652",
+  "case_id": "CN-I0009",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:29+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0009\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ticket_game_virtual_goods\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"一个自称游戏装备买家及平台客服的人联系我\"\n  ],\n  \"reason\": \"文本描述了典型的游戏交易诈骗场景。行为人同时冒充“买家”和“平台客服”是此类诈骗的明确特征。尽管诈骗尚处早期阶段，未提出具体要求，但其冒充行为和意图已足以构成欺诈判断。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 29125,
+  "input_tokens": 596,
+  "output_tokens": 2837,
+  "estimated_cost": 0.117652,
+  "error_type": ""
+}

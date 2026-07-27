@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-I0012",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "medium",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "对方提到可能需要我协助处理一笔业务",
+    "但没有说明收款方、金额和具体流程"
+  ],
+  "reason": "陌生人社交平台联系请求协助业务，关键信息缺失。虽符合洗钱或诈骗招募特征，但无具体转账、索密或诱导行为，现有文本不足以确认为诈骗。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.65,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

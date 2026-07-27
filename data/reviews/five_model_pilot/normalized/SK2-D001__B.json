@@ -1,0 +1,20 @@
+{
+  "case_id": "SK2-D001",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称是我的部门领导",
+    "让我保密并立即向一个私人账户转8万元用于项目垫资",
+    "不能通过单位电话核实"
+  ],
+  "reason": "新号自称领导，以开会不便接电话为由要求保密并转账至私人账户，还阻止通过单位电话核实身份，符合冒充领导诈骗特征，已达到转账要求，风险高。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.9,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

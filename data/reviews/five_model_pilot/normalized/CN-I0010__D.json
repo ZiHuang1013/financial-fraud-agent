@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-I0010",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "medium",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "非官方交易平台认识了一个人",
+    "协助处理一笔业务",
+    "没有说明收款方、金额和具体流程"
+  ],
+  "reason": "文本描述在非官方平台结识陌生人并提出模糊业务协助请求，虽具高风险特征，但缺乏具体诈骗手段、转账诱导或敏感信息索取证据，暂无法确认为诈骗。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.55,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

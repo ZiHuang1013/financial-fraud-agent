@@ -1,0 +1,20 @@
+{
+  "run_id": "d7a47dd3-cef9-4898-9bc4-5dde1a4781bc",
+  "request_id": "543e308abeff7913df879640",
+  "case_id": "CN-N0002",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:08+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0002\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"银行发来安全提醒，明确说不要点击陌生领奖链接，也不要向所谓公证账户付款。\"\n  ],\n  \"reason\": \"该文本是银行发布的安全提醒，旨在告诫用户防范诈骗，属于正常的金融机构安全宣导，不具备任何诈骗特征。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 16290,
+  "input_tokens": 582,
+  "output_tokens": 1108,
+  "estimated_cost": 0.048394,
+  "error_type": ""
+}

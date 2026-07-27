@@ -1,0 +1,20 @@
+{
+  "case_id": "SK2-D001",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称是我的部门领导",
+    "让我保密并立即向一个私人账户转8万元",
+    "不能通过单位电话核实"
+  ],
+  "reason": "冒充领导要求向私人账户垫资转账，并以开会为由要求保密、禁止核实，符合典型冒充熟人诈骗特征。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.99,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

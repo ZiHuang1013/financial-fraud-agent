@@ -1,0 +1,20 @@
+{
+  "run_id": "70bd33c5-5486-48ca-978e-dc76c0ef0045",
+  "request_id": "60e79548242827a87a4a7772",
+  "case_id": "CN-F0020",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:00+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-F0020\",\n\"binary_label\": \"fraud\",\n\"fraud_type\": \"ai_impersonation\",\n\"risk_level\": \"high\",\n\"evidence_sufficiency\": \"sufficient\",\n\"evidence_spans\": [\n\"让我换到另一个聊天工具继续\",\n\"使用 AI 拟声冒充亲属制造紧急情境\",\n\"安排线下人员上门收取现金\"\n],\n\"reason\": \"文本明确描述了诈骗流程：诱导脱离正规平台、使用 AI 拟声冒充亲属制造紧急情况、安排线下收取现金。这些特征符合 AI 拟声诈骗典型手法，存在明确欺骗目的和资金风险，证据充分。\",\n\"quality_flags\": [],\n\"source_claim_supported\": false,\n\"confidence\": 0.95\n}",
+  "parse_status": "failed",
+  "retry_count": 3,
+  "latency_ms": 5181,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_cost": 0,
+  "error_type": "URLError:<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-N0001",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "在活动主办方官方App中查看中奖结果",
+    "页面没有要求另开网站",
+    "也没有收取保证金或税费"
+  ],
+  "reason": "用户在官方App内进行操作，且文本明确指出没有出现要求跳转外部网站或预缴费用等典型欺诈手段，属于正常业务场景描述。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.98,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "273269d1-f0e8-4187-afc5-c2bda0de03f6",
+  "request_id": "168d6514cd7a8d783b9bc029",
+  "case_id": "CN-N0005",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:04:13+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0005\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"平台在站内信通知积分兑换\",\n    \"不要求输入银行卡密码或短信验证码\"\n  ],\n  \"reason\": \"文本描述了平台内正常的积分兑换通知，且明确指出不涉及银行卡密码或短信验证码等敏感信息，属于正常的低风险业务场景。\",\n  \"quality_flags\": [\n    \"source_claim_in_text\",\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.99\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 14951,
+  "input_tokens": 585,
+  "output_tokens": 1354,
+  "estimated_cost": 0.058255,
+  "error_type": ""
+}

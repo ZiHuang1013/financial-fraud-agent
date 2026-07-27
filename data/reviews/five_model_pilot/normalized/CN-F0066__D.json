@@ -1,0 +1,23 @@
+{
+  "case_id": "CN-F0066",
+  "binary_label": "fraud",
+  "fraud_type": "ticket_game_virtual_goods",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "请先离开原平台",
+    "无法通过官方渠道核验",
+    "发布虚假演唱会门票信息",
+    "实施收款和重复收费"
+  ],
+  "reason": "文本明确描述虚假演唱会门票诈骗机制，涉及诱导离开原平台、无法官方核验及收款收费行为。对话中客服引导操作且用户无法验证，符合诈骗特征，存在直接资金损失风险。",
+  "quality_flags": [
+    "possible_template"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

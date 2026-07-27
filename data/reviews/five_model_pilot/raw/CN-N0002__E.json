@@ -1,0 +1,20 @@
+{
+  "run_id": "6d214ea3-9a10-4f39-aefe-551fbee94667",
+  "request_id": "56241d2d741a7aab7ab69f5b",
+  "case_id": "CN-N0002",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:04+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-N0002\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"银行发来安全提醒，明确说不要点击陌生领奖链接，也不要向所谓公证账户付款。\"],\n  \"reason\": \"银行安全提醒，内容为防诈骗提示，无诱导、索取敏感信息或转账要求，属正常业务通知。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 1.0\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 9620,
+  "input_tokens": 506,
+  "output_tokens": 333,
+  "estimated_cost": 0.003516,
+  "error_type": ""
+}

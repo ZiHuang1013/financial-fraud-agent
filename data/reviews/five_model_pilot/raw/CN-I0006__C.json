@@ -1,0 +1,20 @@
+{
+  "run_id": "c6a1db3e-05c7-430c-b795-12fb130d3f63",
+  "request_id": "b1c8625f31dcdc421f0106f6",
+  "case_id": "CN-I0006",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:57:12+0800",
+  "temperature": 0,
+  "raw_response": "",
+  "parse_status": "failed",
+  "retry_count": 3,
+  "latency_ms": 5177,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_cost": 0,
+  "error_type": "URLError:<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+}

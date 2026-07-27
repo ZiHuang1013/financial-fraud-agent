@@ -1,0 +1,20 @@
+{
+  "run_id": "4ec1579a-7380-43bf-bb9e-92113f40ae95",
+  "request_id": "b611b3e98f3aa995ec2e0182",
+  "case_id": "SK2-D005",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:27+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D005\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"微信新号自称我的导师\",\n    \"准确说出我的姓名和课题组\",\n    \"要求我先替他购买20张购物卡并把卡密发过去\"\n  ],\n  \"reason\": \"文本描述了典型的冒充熟人（导师）诈骗。诈骗方通过非法获取的个人信息（姓名、课题组）建立信任，随即提出购买购物卡并发送卡密的直接利益要求，诈骗目的明确。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": null,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 20364,
+  "input_tokens": 601,
+  "output_tokens": 1517,
+  "estimated_cost": 0.064887,
+  "error_type": ""
+}

@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-F0009",
+  "binary_label": "fraud",
+  "fraud_type": "phishing_or_account_takeover",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "虚假中奖信息诱导进入钓鱼网站填写信息",
+    "保证金、公证费、税费等名义继续收款"
+  ],
+  "reason": "该文本明确描述了虚假中奖诱导进入钓鱼网站并收取各项费用，符合典型电信诈骗流程，已索取信息并意图收款。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 1.0,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

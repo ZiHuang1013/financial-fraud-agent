@@ -1,0 +1,20 @@
+{
+  "run_id": "a1516925-a96b-4ddf-bc0c-3b75a3209bfc",
+  "request_id": "d0bcf46fdf84d9eba0f45d72",
+  "case_id": "CN-F0018",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:57:34+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0018\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ai_impersonation\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"使用 AI 拟声冒充亲属制造紧急情境\",\n    \"安排线下人员上门收取现金\"\n  ],\n  \"reason\": \"文本明确记载对方提议利用 AI 拟声冒充亲属并上门收现，具备明确诈骗意图与高危资金风险，符合 AI impersonation 诈骗特征。虽对方直述手法略显突兀，但资金索取行为确凿。\",\n  \"quality_flags\": [\n    \"synthetic_style\",\n    \"ambiguous_context\"\n  ],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.85\n}",
+  "parse_status": "failed",
+  "retry_count": 3,
+  "latency_ms": 77565,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_cost": 0,
+  "error_type": "ValueError:evidence_not_in_text"
+}

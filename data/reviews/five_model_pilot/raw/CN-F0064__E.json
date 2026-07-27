@@ -1,0 +1,20 @@
+{
+  "run_id": "a8f1ccd1-660d-4d15-ac7b-6fe863c5643e",
+  "request_id": "a4cf433a42871ddc9ada2fd7",
+  "case_id": "CN-F0064",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:54:32+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0064\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ticket_game_virtual_goods\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"通过社交或二手平台发布虚假演唱会门票信息\",\n    \"利用求票焦虑实施收款和重复收费\"\n  ],\n  \"reason\": \"文本明确指示通过社交平台发布虚假演唱会门票，利用购票焦虑骗取收款和重复收费，符合票务诈骗特征。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.98\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 9006,
+  "input_tokens": 526,
+  "output_tokens": 392,
+  "estimated_cost": 0.00393,
+  "error_type": ""
+}

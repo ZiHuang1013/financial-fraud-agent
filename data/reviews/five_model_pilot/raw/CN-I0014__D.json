@@ -1,0 +1,20 @@
+{
+  "run_id": "3cacd040-22ed-4f2d-b4ce-237b21f60c21",
+  "request_id": "7a86dc47b0b4ecfc30492a2b",
+  "case_id": "CN-I0014",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:54+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0014\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"通过网络广告、社交软件认识了一个人\",\n    \"对方提到可能需要我协助处理一笔业务\",\n    \"但没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"文本描述陌生人通过网络联系并提及协助业务，但未说明具体流程及金额。虽具诈骗常见特征，但缺乏明确转账、索密或诱导操作证据，暂无法确认为诈骗。\",\n  \"quality_flags\": [\n    \"ambiguous_context\"\n  ],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.85\n}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 92922,
+  "input_tokens": 531,
+  "output_tokens": 5206,
+  "estimated_cost": 0.01779,
+  "error_type": ""
+}

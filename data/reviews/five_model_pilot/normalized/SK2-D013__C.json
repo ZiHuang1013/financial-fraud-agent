@@ -1,0 +1,21 @@
+{
+  "case_id": "SK2-D013",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "一个新号码说是我以前的同学",
+    "有件事想请你帮忙"
+  ],
+  "reason": "文本描述了冒充熟人诈骗的常见开端，但仅有一句模糊的求助，未提及转账、索要信息等具体诈骗行为。现有信息不足以确认诈骗意图，仅为可疑阶段。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": null,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

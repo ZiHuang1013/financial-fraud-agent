@@ -1,0 +1,20 @@
+{
+  "run_id": "b3d9ff97-0c13-468b-8be4-0e8b25d846bf",
+  "request_id": "f9302ee18cfffa8c9169387c",
+  "case_id": "CN-N0005",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:04:07+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0005\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"兑换只扣积分，不要求输入银行卡密码或短信验证码\"],\n  \"reason\": \"文本为站内信积分兑换通知，明确说明不索取银行卡密码或验证码，无诱导转账、冒充或敏感信息索取等诈骗特征，属正常业务通知。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.85\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 10168,
+  "input_tokens": 1036,
+  "output_tokens": 271,
+  "estimated_cost": 0.02391,
+  "error_type": ""
+}

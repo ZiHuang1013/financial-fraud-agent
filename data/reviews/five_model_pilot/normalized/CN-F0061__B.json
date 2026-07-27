@@ -1,0 +1,23 @@
+{
+  "case_id": "CN-F0061",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "把我引向非官方渠道",
+    "利用求票焦虑实施收款和重复收费"
+  ],
+  "reason": "文本混合个人描述与抽象诈骗机制说明，缺乏具体转账要求、金额或链接等直接证据，更像对票务诈骗手法的概述而非实际案发过程，无法确证诈骗发生。",
+  "quality_flags": [
+    "synthetic_style",
+    "possible_template",
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.4,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

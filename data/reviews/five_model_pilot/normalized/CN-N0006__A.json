@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-N0006",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "我在学校官网确认奖学金名单",
+    "款项由学校直接发放，没有要求支付手续费"
+  ],
+  "reason": "文本描述的是学校官网确认奖学金发放，且未要求支付手续费，属于正常通知或核实信息，没有诈骗要素。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.98,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

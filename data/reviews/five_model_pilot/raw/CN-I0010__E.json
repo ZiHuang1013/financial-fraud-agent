@@ -1,0 +1,20 @@
+{
+  "run_id": "9a8e09bc-0aba-4c07-a1a3-6c7c57a7ab70",
+  "request_id": "650dad77f0ebc77ef1566efc",
+  "case_id": "CN-I0010",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:36+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0010\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"对方提到可能需要我协助处理一笔业务，但没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"通过非官方平台认识陌生人且对方提出协助处理业务，但无具体收款方、金额等细节，信息不足以判断是否构成诈骗，需更多上下文。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.55\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 11799,
+  "input_tokens": 519,
+  "output_tokens": 401,
+  "estimated_cost": 0.003963,
+  "error_type": ""
+}

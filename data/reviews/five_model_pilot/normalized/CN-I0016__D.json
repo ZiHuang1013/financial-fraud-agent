@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-I0016",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "没有说明收款方、金额和具体流程"
+  ],
+  "reason": "文本描述陌生人通过远程软件提出模糊业务协助，但明确说明未告知收款方、金额及流程。缺乏转账诱导、敏感信息索取等关键诈骗证据，现有信息不足以可靠区分正常业务与诈骗铺垫。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.85,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

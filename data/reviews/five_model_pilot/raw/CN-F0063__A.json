@@ -1,0 +1,20 @@
+{
+  "run_id": "9e5034e1-2653-4f27-b6c6-b4f840ef832f",
+  "request_id": "ffc743197b57707cb5b0c812",
+  "case_id": "CN-F0063",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:40:02+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-F0063\",\"binary_label\":\"insufficient\",\"fraud_type\":\"insufficient\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"insufficient\",\"evidence_spans\":[\"通过社交或二手平台发布虚假演唱会门票信息，利用求票焦虑实施收款和重复收费\"],\"reason\":\"文本是对一种作案方式的概述与提问，没有具体案件事实、对象、交易或可核实行为，难以单独判定。\",\"quality_flags\":[\"source_claim_in_text\",\"ambiguous_context\"],\"source_claim_supported\":true,\"confidence\":0.78}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 8991,
+  "input_tokens": 587,
+  "output_tokens": 137,
+  "estimated_cost": 0.007397,
+  "error_type": ""
+}

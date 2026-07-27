@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-I0008",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "medium",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "虚假交易网站",
+    "协助处理一笔业务",
+    "但没有说明收款方、金额和具体流程"
+  ],
+  "reason": "文本虽提及虚假网站及业务协助请求，但明确说明关键信息缺失，无具体转账或索密行为，现有信息不足以判定具体诈骗类型。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.6,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

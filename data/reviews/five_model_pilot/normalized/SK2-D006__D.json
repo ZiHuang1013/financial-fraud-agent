@@ -1,0 +1,20 @@
+{
+  "case_id": "SK2-D006",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称老板的人从新号码联系我",
+    "要求把供应商货款改付到个人账户",
+    "对方同时要求共享屏幕操作网银"
+  ],
+  "reason": "文本明确显示冒充老板要求变更收款账户至个人账户，且要求共享屏幕操作网银，符合冒充领导诈骗特征，风险极高。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

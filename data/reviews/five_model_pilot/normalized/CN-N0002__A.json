@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-N0002",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "银行发来安全提醒",
+    "不要点击陌生领奖链接",
+    "也不要向所谓公证账户付款"
+  ],
+  "reason": "文本是银行安全提醒，提示防范领奖链接和公证账户付款风险，本身未实施诈骗。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.98,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

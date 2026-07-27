@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-I0016",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "我通过电话、远程会议软件认识了一个人",
+    "对方提到可能需要我协助处理一笔业务，但没有说明收款方、金额和具体流程"
+  ],
+  "reason": "仅描述通过电话和远程会议软件认识对方，并提及协助处理业务，但缺少具体诈骗诱导、转账或索取信息证据，无法可靠判断。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.93,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

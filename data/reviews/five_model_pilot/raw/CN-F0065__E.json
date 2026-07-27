@@ -1,0 +1,20 @@
+{
+  "run_id": "77d978d9-387f-4168-aecc-8a7ea832f399",
+  "request_id": "afb15b569e9bf3bd59b238c3",
+  "case_id": "CN-F0065",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:55:05+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0065\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"文本仅描述了一种常见诈骗手法，但无具体诈骗信息或诱导内容，仅为用户自述的担忧，无法确认诈骗行为发生。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.75\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 9008,
+  "input_tokens": 531,
+  "output_tokens": 386,
+  "estimated_cost": 0.003909,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "abe788ac-c6d7-4233-883c-eef0881eacd6",
+  "request_id": "68f427b27359991efa6e87fb",
+  "case_id": "CN-N0001",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:07+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-N0001\",\"binary_label\":\"normal\",\"fraud_type\":\"normal\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"我在活动主办方官方App中查看中奖结果\",\"页面没有要求另开网站，也没有收取保证金或税费\"],\"reason\":\"文本仅描述在官方App内查看中奖结果，且未见转账、索取信息或诱导跳转，属正常活动查询。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.98}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 6698,
+  "input_tokens": 554,
+  "output_tokens": 123,
+  "estimated_cost": 0.006783,
+  "error_type": ""
+}

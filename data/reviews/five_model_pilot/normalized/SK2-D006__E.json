@@ -1,0 +1,19 @@
+{
+  "case_id": "SK2-D006",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "要求把供应商货款改付到个人账户",
+    "要求共享屏幕操作网银"
+  ],
+  "reason": "冒充老板要求将货款转至个人账户，并诱导共享屏幕操作网银，符合冒充领导诈骗特征，已涉及资金转移和账户控制。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.98,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "SK2-D013",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "一个新号码说是我以前的同学",
+    "有件事想请你帮忙"
+  ],
+  "reason": "陌生号码自称老同学并求助，属常见冒充熟人诈骗前兆，但尚未提出转账、验证码或链接等具体诈骗行为，信息不足以判定。",
+  "quality_flags": [
+    "ambiguous_context",
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.4,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

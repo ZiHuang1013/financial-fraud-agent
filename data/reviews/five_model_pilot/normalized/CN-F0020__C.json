@@ -1,0 +1,23 @@
+{
+  "case_id": "CN-F0020",
+  "binary_label": "fraud",
+  "fraud_type": "ai_impersonation",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "换到另一个聊天工具继续",
+    "使用AI拟声冒充亲属制造紧急情境",
+    "安排线下人员上门收取现金"
+  ],
+  "reason": "文本清晰描述了完整的诈骗流程：诱导切换聊天工具以规避监管，使用AI技术冒充亲属制造紧急情况，并最终通过线下人员收取现金。诈骗目的和手段明确，风险极高。",
+  "quality_flags": [
+    "synthetic_style",
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": null,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

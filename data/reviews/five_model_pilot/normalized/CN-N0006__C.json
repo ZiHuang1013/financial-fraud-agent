@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-N0006",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "在学校官网确认奖学金名单",
+    "款项由学校直接发放",
+    "没有要求支付手续费"
+  ],
+  "reason": "文本描述了通过学校官网确认奖学金的正常流程，明确指出款项由学校直接发放且无任何手续费要求，不具备诈骗特征。",
+  "quality_flags": [],
+  "source_claim_supported": null,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

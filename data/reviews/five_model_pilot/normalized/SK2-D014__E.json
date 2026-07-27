@@ -1,0 +1,18 @@
+{
+  "case_id": "SK2-D014",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [],
+  "reason": "用户仅描述收到一条模糊的订单处理消息，缺乏平台、订单号、诱导操作等关键信息，无法可靠区分诈骗或正常业务。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.8,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

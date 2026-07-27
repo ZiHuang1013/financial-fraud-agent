@@ -1,0 +1,20 @@
+{
+  "case_id": "SK2-D005",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "微信新号自称我的导师",
+    "准确说出我的姓名和课题组",
+    "要求我先替他购买20张购物卡并把卡密发过去"
+  ],
+  "reason": "文本描述了典型的冒充熟人（导师）诈骗。诈骗方通过非法获取的个人信息（姓名、课题组）建立信任，随即提出购买购物卡并发送卡密的直接利益要求，诈骗目的明确。",
+  "quality_flags": [],
+  "source_claim_supported": null,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

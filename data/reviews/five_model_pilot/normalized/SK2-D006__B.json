@@ -1,0 +1,22 @@
+{
+  "case_id": "SK2-D006",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称老板的人从新号码联系我",
+    "要求把供应商货款改付到个人账户",
+    "对方同时要求共享屏幕操作网银"
+  ],
+  "reason": "新号码自称老板，要求将货款改付个人账户，并要求共享屏幕操作网银，具备冒充领导、转账诱导及远程控制账户特征，风险高。",
+  "quality_flags": [
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.9,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

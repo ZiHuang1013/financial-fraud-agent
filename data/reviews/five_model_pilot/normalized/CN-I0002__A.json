@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-I0002",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "通过短信、钓鱼网站、电话认识了一个人",
+    "可能需要我协助处理一笔业务",
+    "没有说明收款方、金额和具体流程"
+  ],
+  "reason": "仅提到经短信、钓鱼网站、电话结识及可能协助业务，但无明确诈骗话术、转账、索取信息或具体操作，无法可靠定性。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.9,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-N0006",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "我在学校官网确认奖学金名单",
+    "款项由学校直接发放",
+    "没有要求支付手续费"
+  ],
+  "reason": "款项来源经官网核实，学校直接发放且未涉及收费，无诈骗诱导特征，属正常业务通知。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.9,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

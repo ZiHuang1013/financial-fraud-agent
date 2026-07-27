@@ -1,0 +1,20 @@
+{
+  "run_id": "34cc325b-3d1e-43b9-9984-c15a47c3f72e",
+  "request_id": "5f04636cb2168ba3d156d1e0",
+  "case_id": "CN-I0013",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:59:18+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0013\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"自称征信修复机构，但未展开具体操作，仅要求保持电话畅通，尚无诱导或诈骗证据。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.6\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 10514,
+  "input_tokens": 515,
+  "output_tokens": 538,
+  "estimated_cost": 0.004773,
+  "error_type": ""
+}

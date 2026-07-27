@@ -1,0 +1,20 @@
+{
+  "run_id": "05d7d957-e29a-4144-8cec-27b37e7521d8",
+  "request_id": "1209c4e7d572ca049777ad94",
+  "case_id": "CN-F0018",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:53:59+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0018\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ai_impersonation\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"使用AI拟声冒充亲属制造紧急情境\",\n    \"安排线下人员上门收取现金\"\n  ],\n  \"reason\": \"文本明确描述了完整的诈骗计划：使用AI拟声冒充亲属制造紧急情境，并安排线下人员上门收取现金。该计划具有明确的欺骗意图和高风险的收款环节，属于AI冒充诈骗。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.98\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 17442,
+  "input_tokens": 607,
+  "output_tokens": 1768,
+  "estimated_cost": 0.074969,
+  "error_type": ""
+}

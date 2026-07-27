@@ -1,0 +1,20 @@
+{
+  "run_id": "dc1dfb2e-baac-43c6-987e-49e65a3f14d9",
+  "request_id": "6a778dbd27ede54b2bfc02a5",
+  "case_id": "SK2-D010",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:57+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"SK2-D010\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_customer_service\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称平台客服的人说商品退款必须下载远程控制软件并共享屏幕\",\n    \"让我提供短信验证码\",\n    \"否则账户会被冻结\"\n  ],\n  \"reason\": \"冒充客服以退款为由要求下载远控软件、共享屏幕并提供验证码，典型诈骗，意图控制账户并盗取资金。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.98\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 6172,
+  "input_tokens": 512,
+  "output_tokens": 307,
+  "estimated_cost": 0.003378,
+  "error_type": ""
+}

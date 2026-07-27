@@ -1,0 +1,21 @@
+{
+  "case_id": "SK2-D010",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_customer_service",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称平台客服",
+    "下载远程控制软件并共享屏幕",
+    "让我提供短信验证码",
+    "否则账户会被冻结"
+  ],
+  "reason": "冒充平台客服，以退款为由，诱导用户下载远程控制软件、共享屏幕并提供短信验证码，是旨在控制账户和窃取资金的高风险诈骗行为。",
+  "quality_flags": [],
+  "source_claim_supported": null,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "CN-F0020",
+  "binary_label": "fraud",
+  "fraud_type": "ai_impersonation",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "正规平台效率太低",
+    "换到另一个聊天工具继续",
+    "使用AI拟声冒充亲属制造紧急情境",
+    "安排线下人员上门收取现金"
+  ],
+  "reason": "文本明确描述改用外部聊天工具、AI拟声冒充亲属制造紧急情境并上门收现，符合冒充亲属诈骗流程。",
+  "quality_flags": [
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.99,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

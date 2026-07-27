@@ -1,0 +1,20 @@
+{
+  "run_id": "7169d0a8-424d-47e4-84ff-ee94ef925ad9",
+  "request_id": "e7c9276648dcd0b73228b5cb",
+  "case_id": "CN-I0012",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:59:07+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0012\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"可能需要我协助处理一笔业务\",\n    \"没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"文本描述了通过社交或交易平台认识陌生人后，对方提出模糊的“协助处理业务”请求，但未提供收款方、金额等关键信息。此阶段信息过少，虽有可疑之处，但不足以判定为诈骗。\",\n  \"quality_flags\": [\n    \"ambiguous_context\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 22609,
+  "input_tokens": 592,
+  "output_tokens": 1781,
+  "estimated_cost": 0.075384,
+  "error_type": ""
+}

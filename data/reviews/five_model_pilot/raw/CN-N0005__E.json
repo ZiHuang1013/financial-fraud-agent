@@ -1,0 +1,20 @@
+{
+  "run_id": "1bcb1a0f-048a-4f03-90a9-1969fb98bf89",
+  "request_id": "951acbbb2904ae0406699d69",
+  "case_id": "CN-N0005",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:04:12+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-N0005\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"不要求输入银行卡密码或短信验证码\"],\n  \"reason\": \"文本明确说明积分兑换仅扣除积分，不索要银行卡密码或验证码，属于正常的安全提示，无任何诈骗特征。\",\n  \"quality_flags\": [\"source_claim_in_text\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.92\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7939,
+  "input_tokens": 508,
+  "output_tokens": 406,
+  "estimated_cost": 0.00396,
+  "error_type": ""
+}

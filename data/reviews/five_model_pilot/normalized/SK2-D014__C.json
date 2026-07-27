@@ -1,0 +1,23 @@
+{
+  "case_id": "SK2-D014",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "消息里没有平台名称、订单号、链接、付款要求或联系方式",
+    "我也不确定是不是自己最近的订单"
+  ],
+  "reason": "文本描述了一条关于“订单需要处理”的可疑消息，但由于消息本身缺少平台名称、订单号、链接或任何具体指令等关键信息，无法判断其真实意图。现有信息不足以确认诈骗行为。",
+  "quality_flags": [
+    "ambiguous_context",
+    "synthetic_style",
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": null,
+  "confidence": 0.9,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

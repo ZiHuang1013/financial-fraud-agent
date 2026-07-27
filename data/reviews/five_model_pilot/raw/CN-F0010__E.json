@@ -1,0 +1,20 @@
+{
+  "run_id": "738922de-f9b7-40ee-8e32-17a5e1273c22",
+  "request_id": "a8f042fe08de4477dabf1377",
+  "case_id": "CN-F0010",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:34:06+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0010\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"phishing_or_account_takeover\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"虚假中奖信息诱导进入钓鱼网站填写信息，继而以保证金、公证费、税费等名义继续收款\"\n  ],\n  \"reason\": \"明确描述了虚假中奖诱导进入钓鱼网站、收取保证金等典型诈骗流程，虽尚在操作前，但骗局本质清晰。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 2,
+  "latency_ms": 15122,
+  "input_tokens": 534,
+  "output_tokens": 568,
+  "estimated_cost": 0.00501,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "32384e2d-c5a4-452d-88e5-7556b6037398",
+  "request_id": "379d5f5847f1b92dd5d57741",
+  "case_id": "CN-F0028",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:40+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0028\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"fake_investment\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"对方刻意不用敏感词，只说需要我配合完成一项临时流程，实际却把我引向非官方渠道\",\n    \"冒充基金经理或投资顾问推荐虚假基金平台，通过虚假盈利截图和后台操控诱导充值\"\n  ],\n  \"reason\": \"文本明确描述冒充基金经理/投资顾问、虚假投资平台、伪造盈利截图及后台操控诱导充值等典型虚假投资诈骗要素，构成诈骗判断依据，但暂未见实际转账或损失确认，风险中等。\",\n  \"quality_flags\": [\"synthetic_style\", \"possible_template\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.7\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 34327,
+  "input_tokens": 1100,
+  "output_tokens": 900,
+  "estimated_cost": 0.056,
+  "error_type": ""
+}

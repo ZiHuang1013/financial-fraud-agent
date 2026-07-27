@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-I0009",
+  "binary_label": "fraud",
+  "fraud_type": "ticket_game_virtual_goods",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "一个自称游戏装备买家及平台客服的人联系我"
+  ],
+  "reason": "文本描述了典型的游戏交易诈骗场景。行为人同时冒充“买家”和“平台客服”是此类诈骗的明确特征。尽管诈骗尚处早期阶段，未提出具体要求，但其冒充行为和意图已足以构成欺诈判断。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.9,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

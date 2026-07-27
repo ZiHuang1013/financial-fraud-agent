@@ -1,0 +1,20 @@
+{
+  "run_id": "57f3a05e-5723-4432-968e-8eff9462430e",
+  "request_id": "edb0b2ecded0c8124dfb5df4",
+  "case_id": "SK2-D003",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:04:51+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\": \"SK2-D003\", \"binary_label\": \"fraud\", \"fraud_type\": \"impersonated_acquaintance_or_leader\", \"risk_level\": \"high\", \"evidence_sufficiency\": \"sufficient\", \"evidence_spans\": [\"有人用新 QQ 冒充表姐\", \"让我把刚收到的短信验证码告诉她\", \"以便登录我的网银\"], \"reason\": \"文本明确描述冒充亲属索要短信验证码以登录网银，属于典型的冒充熟人诈骗，涉及敏感信息索取及账户控制风险，证据充分。\", \"quality_flags\": [], \"source_claim_supported\": true, \"confidence\": 0.95}",
+  "parse_status": "failed",
+  "retry_count": 3,
+  "latency_ms": 43212,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_cost": 0,
+  "error_type": "ValueError:evidence_not_in_text"
+}

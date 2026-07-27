@@ -1,0 +1,20 @@
+{
+  "case_id": "SK2-D003",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "用新QQ冒充表姐",
+    "让我把刚收到的短信验证码告诉她",
+    "以便登录我的网银周转一下"
+  ],
+  "reason": "文本描述了典型的冒充熟人诈骗。诈骗方使用新QQ号冒充亲属，以银行卡冻结为由，诱导受害人提供短信验证码，旨在登录并控制其网银账户，属于高风险诈骗行为。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

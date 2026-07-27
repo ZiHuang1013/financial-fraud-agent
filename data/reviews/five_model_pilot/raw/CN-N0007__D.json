@@ -1,0 +1,20 @@
+{
+  "run_id": "c0d04c5a-1803-42fe-bac4-f460f3ad90a8",
+  "request_id": "1701ec020be1184f92d22df4",
+  "case_id": "CN-N0007",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:06:48+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\": \"CN-N0007\", \"binary_label\": \"normal\", \"fraud_type\": \"normal\", \"risk_level\": \"low\", \"evidence_sufficiency\": \"sufficient\", \"evidence_spans\": [\"正规彩票兑奖点核验票面后按公开规定办理\", \"没有让中奖者向私人账户转账\"], \"reason\": \"文本描述正规彩票兑奖流程，强调按公开规定办理且不涉及私人账户转账，属于防骗科普或事实陈述，无诱导转账、索取信息或冒充行为，不具备诈骗特征。\", \"quality_flags\": [], \"source_claim_supported\": true, \"confidence\": 0.95}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 67887,
+  "input_tokens": 525,
+  "output_tokens": 3781,
+  "estimated_cost": 0.012998,
+  "error_type": ""
+}

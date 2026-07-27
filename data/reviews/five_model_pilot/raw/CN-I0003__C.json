@@ -1,0 +1,20 @@
+{
+  "run_id": "0fc0e540-8dda-44b9-babf-a67fb9ae2606",
+  "request_id": "59655227262fbf07156e0ed1",
+  "case_id": "CN-I0003",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:14+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0003\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"一个自称亲属的人联系我\",\n    \"说稍后会说明具体操作\",\n    \"目前只让我保持电话畅通\"\n  ],\n  \"reason\": \"文本描述了冒充亲属诈骗的典型初期阶段。行为人通过冒充身份建立联系，并要求受害人等待后续指示，是为后续索要钱款等诈骗行为做铺垫的常见手法。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 26713,
+  "input_tokens": 591,
+  "output_tokens": 2220,
+  "estimated_cost": 0.092937,
+  "error_type": ""
+}

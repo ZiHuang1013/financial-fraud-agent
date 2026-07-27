@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-N0003",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "公司年会抽奖后",
+    "奖品由行政部门当面发放",
+    "没有要求员工先交任何费用"
+  ],
+  "reason": "文本描述的是公司年会抽奖及当面发奖，未见冒充、诱导转账或索取信息等诈骗特征。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.99,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

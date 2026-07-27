@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-N0005",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "不要求输入银行卡密码或短信验证码"
+  ],
+  "reason": "文本明确说明积分兑换仅扣除积分，不索要银行卡密码或验证码，属于正常的安全提示，无任何诈骗特征。",
+  "quality_flags": [
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.92,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

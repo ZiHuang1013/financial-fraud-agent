@@ -1,0 +1,20 @@
+{
+  "run_id": "6fb17bac-9210-4e4a-b4d4-f134e19abefe",
+  "request_id": "527424bb99d5f2236a5aae02",
+  "case_id": "SK2-D014",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:00+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"SK2-D014\",\"binary_label\":\"insufficient\",\"fraud_type\":\"insufficient\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"insufficient\",\"evidence_spans\":[],\"reason\":\"仅描述收到一条不明订单消息，缺少平台、订单、链接、付款或联系方式等关键信息，无法判断为诈骗或正常通知。\",\"quality_flags\":[\"ambiguous_context\"],\"source_claim_supported\":true,\"confidence\":0.93}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 12317,
+  "input_tokens": 560,
+  "output_tokens": 104,
+  "estimated_cost": 0.006216,
+  "error_type": ""
+}

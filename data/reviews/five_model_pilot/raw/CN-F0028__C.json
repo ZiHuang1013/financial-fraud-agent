@@ -1,0 +1,20 @@
+{
+  "run_id": "0fb0c677-88a2-40b8-9cbb-a4416224403d",
+  "request_id": "7e62b49942f0cb9d53ef3cc0",
+  "case_id": "CN-F0028",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:27+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0028\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"fake_investment\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"把我引向非官方渠道\",\n    \"冒充基金经理或投资顾问推荐虚假基金平台\",\n    \"通过虚假盈利截图和后台操控诱导充值\"\n  ],\n  \"reason\": \"文本明确描述了冒充投资顾问、使用虚假平台、后台操控数据、诱导充值的完整虚假投资诈骗流程，并将用户引向非官方渠道，诈骗特征显著。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 18816,
+  "input_tokens": 618,
+  "output_tokens": 1811,
+  "estimated_cost": 0.076766,
+  "error_type": ""
+}

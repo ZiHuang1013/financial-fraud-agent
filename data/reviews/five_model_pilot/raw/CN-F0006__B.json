@@ -1,0 +1,20 @@
+{
+  "run_id": "a2f087be-bec6-4e59-b8df-85bc792047f3",
+  "request_id": "ae73669d4437ed40d7c1add5",
+  "case_id": "CN-F0006",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:29:39+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-F0006\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"phishing_or_account_takeover\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"实际却把我引向非官方渠道\",\n    \"虚假中奖信息诱导进入钓鱼网站填写信息，继而以保证金、公证费、税费等名义继续收款\"\n  ],\n  \"reason\": \"对方刻意规避敏感词并引导至非官方渠道，配合虚假中奖诱导进入钓鱼网站填写信息，后续以多种费用名义收款，符合钓鱼诈骗及后续收费诱导流程。\",\n  \"quality_flags\": [\"ambiguous_context\", \"synthetic_style\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.62\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 38508,
+  "input_tokens": 1099,
+  "output_tokens": 618,
+  "estimated_cost": 0.04189,
+  "error_type": ""
+}

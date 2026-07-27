@@ -1,0 +1,24 @@
+{
+  "case_id": "CN-F0022",
+  "binary_label": "fraud",
+  "fraud_type": "ai_impersonation",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "请先离开原平台，后续由客服指导。",
+    "其他用户都已经完成，你按我们的流程操作即可。",
+    "使用AI拟声冒充亲属制造紧急情境，再安排线下人员上门收取现金"
+  ],
+  "reason": "文本明确说明诱导脱离平台、虚假客服话术，且背景机制直接指出使用AI拟声冒充亲属制造紧急情境并安排线下收现金，属于典型AI冒充诈骗且已进入资金收取阶段。",
+  "quality_flags": [
+    "synthetic_style",
+    "possible_template",
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.9,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

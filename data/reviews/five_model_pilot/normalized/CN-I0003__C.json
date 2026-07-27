@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-I0003",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "一个自称亲属的人联系我",
+    "说稍后会说明具体操作",
+    "目前只让我保持电话畅通"
+  ],
+  "reason": "文本描述了冒充亲属诈骗的典型初期阶段。行为人通过冒充身份建立联系，并要求受害人等待后续指示，是为后续索要钱款等诈骗行为做铺垫的常见手法。",
+  "quality_flags": [],
+  "source_claim_supported": null,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

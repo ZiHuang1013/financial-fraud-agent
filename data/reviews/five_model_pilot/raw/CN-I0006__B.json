@@ -1,0 +1,20 @@
+{
+  "run_id": "26913ea5-3cdd-412b-83f8-47f262355f59",
+  "request_id": "3582da38019abf7809dab075",
+  "case_id": "CN-I0006",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:57:14+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0006\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\"虚假投资平台\"],\n  \"reason\": \"文本仅描述通过社交软件及自称虚假投资平台认识对方，对方提及可能需协助处理业务，但未说明收款方、金额或具体操作，缺乏可判定诈骗流程的关键信息。\",\n  \"quality_flags\": [\"ambiguous_context\", \"source_claim_in_text\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.55\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 24256,
+  "input_tokens": 1051,
+  "output_tokens": 579,
+  "estimated_cost": 0.03946,
+  "error_type": ""
+}

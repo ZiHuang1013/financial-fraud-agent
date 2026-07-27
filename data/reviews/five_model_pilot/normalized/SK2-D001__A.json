@@ -1,0 +1,21 @@
+{
+  "case_id": "SK2-D001",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "新微信自称是我的部门领导",
+    "让我保密",
+    "立即向一个私人账户转8万元",
+    "不能通过单位电话核实"
+  ],
+  "reason": "冒充部门领导，要求保密并向私人账户转账，且阻止核实，符合典型冒充熟人/领导诈骗。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.99,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

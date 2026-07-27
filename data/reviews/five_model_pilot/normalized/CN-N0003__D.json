@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-N0003",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "奖品由行政部门当面发放",
+    "没有要求员工先交任何费用"
+  ],
+  "reason": "文本描述公司年会奖品发放流程，明确说明当面发放且不收取费用，符合正常行政通知特征，无诈骗诱导或资金风险。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

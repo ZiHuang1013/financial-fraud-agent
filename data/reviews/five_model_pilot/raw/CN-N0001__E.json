@@ -1,0 +1,20 @@
+{
+  "run_id": "19f654dd-65fb-4ac8-b823-d1428beaeca0",
+  "request_id": "ea8142cadae7ba118efecc76",
+  "case_id": "CN-N0001",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:29+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-N0001\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"没有要求另开网站\",\n    \"也没有收取保证金或税费\"\n  ],\n  \"reason\": \"用户在官方App查看中奖结果，明确未要求另开网站或收费，无诱导、转账或敏感信息索取，属于正常活动流程。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 1.0\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 12730,
+  "input_tokens": 509,
+  "output_tokens": 351,
+  "estimated_cost": 0.003633,
+  "error_type": ""
+}

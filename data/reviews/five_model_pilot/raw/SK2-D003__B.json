@@ -1,0 +1,20 @@
+{
+  "run_id": "92ae3ed7-94ec-4fff-9614-1de685bc09e1",
+  "request_id": "bda8d77de379fe62ee916e3a",
+  "case_id": "SK2-D003",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:23+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D003\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"有人用新QQ冒充表姐\", \"银行卡被冻结\", \"把刚收到的短信验证码告诉她\"],\n  \"reason\": \"冒充表姐身份，虚构银行卡冻结理由，诱导索要短信验证码以操控网银，符合冒充熟人诈骗典型手法，证据充分。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 19420,
+  "input_tokens": 1053,
+  "output_tokens": 488,
+  "estimated_cost": 0.03493,
+  "error_type": ""
+}

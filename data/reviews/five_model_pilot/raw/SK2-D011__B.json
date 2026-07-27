@@ -1,0 +1,20 @@
+{
+  "run_id": "d822bd6a-77cb-4014-9d6d-3c514cd16108",
+  "request_id": "9a6f3e2876ae2fa71e3f1a85",
+  "case_id": "SK2-D011",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:33+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\"case_id\": \"SK2-D011\", \"binary_label\": \"fraud\", \"fraud_type\": \"fake_investment\", \"risk_level\": \"high\", \"evidence_sufficiency\": \"sufficient\", \"evidence_spans\": [\"承诺稳赚不赔\", \"充值5000元\", \"以缴纳解冻金为由要求继续转账\"], \"reason\": \"网友拉群承诺稳赚不赔诱导充值，后以解冻金为由继续索要转账，符合虚假投资理财诈骗典型流程，已有实际资金损失并持续诱导。\", \"quality_flags\": [], \"source_claim_supported\": false, \"confidence\": 0.92}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 22191,
+  "input_tokens": 1057,
+  "output_tokens": 487,
+  "estimated_cost": 0.03492,
+  "error_type": ""
+}

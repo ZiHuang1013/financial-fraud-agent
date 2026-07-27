@@ -1,0 +1,16 @@
+{
+  "case_id": "CN-I0005",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [],
+  "reason": "仅有自称基金经理的来电并要求保持电话畅通，未出现任何诱导操作、链接、转账或敏感信息索取，不足以确认诈骗。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.3,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

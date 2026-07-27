@@ -1,0 +1,20 @@
+{
+  "run_id": "8117faba-0082-48d0-ba2d-6a75fc4a98e3",
+  "request_id": "c36c5c8319a3e10161db8469",
+  "case_id": "CN-F0018",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:36:11+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-F0018\",\"binary_label\":\"fraud\",\"fraud_type\":\"ai_impersonation\",\"risk_level\":\"high\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"使用AI拟声冒充亲属制造紧急情境\",\"安排线下人员上门收取现金\"],\"reason\":\"文本明确描述以AI拟声冒充亲属制造紧急情境，并安排上门收取现金，已构成典型诈骗流程。\",\"quality_flags\":[\"source_claim_in_text\"],\"source_claim_supported\":true,\"confidence\":0.98}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7501,
+  "input_tokens": 581,
+  "output_tokens": 128,
+  "estimated_cost": 0.007082,
+  "error_type": ""
+}

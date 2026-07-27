@@ -1,0 +1,20 @@
+{
+  "run_id": "bbbd5a06-3e1e-45ae-8e88-eb5eab789b01",
+  "request_id": "69b028f9b8337f487fc1dd19",
+  "case_id": "SK2-D005",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:27+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D005\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"微信新号自称我的导师\",\n    \"准确说出我的姓名和课题组\",\n    \"要求我先替他购买20张购物卡并把卡密发过去\",\n    \"导师本人目前还没有接通电话\"\n  ],\n  \"reason\": \"新号冒充导师，虽准确说出姓名课题组增加迷惑性，但本人未接通电话未核实身份，要求先购买购物卡并发送卡密，符合冒充熟人/领导诱导转移资金的诈骗流程。\",\n  \"quality_flags\": [\"source_claim_in_text\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.9\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 21915,
+  "input_tokens": 1056,
+  "output_tokens": 653,
+  "estimated_cost": 0.04321,
+  "error_type": ""
+}

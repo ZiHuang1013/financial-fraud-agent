@@ -1,0 +1,20 @@
+{
+  "run_id": "fd201d81-ac87-44dd-8a69-c74c0e8f4058",
+  "request_id": "13d2fe9079a8968426326b8e",
+  "case_id": "SK2-D001",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:23+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\": \"SK2-D001\", \"binary_label\": \"fraud\", \"fraud_type\": \"impersonated_acquaintance_or_leader\", \"risk_level\": \"high\", \"evidence_sufficiency\": \"sufficient\", \"evidence_spans\": [\"一个新微信自称是我的部门领导\", \"让我保密并立即向一个私人账户转 8 万元\", \"还说不能通过单位电话核实\"], \"reason\": \"冒充领导通过新微信联系，借口开会不便电话，要求保密并向私人账户转账垫资，且阻止通过单位电话核实，符合冒充领导诈骗典型特征，资金风险高。\", \"quality_flags\": [], \"source_claim_supported\": true, \"confidence\": 0.98}",
+  "parse_status": "failed",
+  "retry_count": 3,
+  "latency_ms": 57916,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_cost": 0,
+  "error_type": "ValueError:evidence_not_in_text"
+}

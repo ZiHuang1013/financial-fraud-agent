@@ -1,0 +1,21 @@
+{
+  "case_id": "SK2-D013",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "一个新号码说是我以前的同学，只发了一句“有件事想请你帮忙”",
+    "目前没有提出转账、代付、验证码、链接或保密要求"
+  ],
+  "reason": "仅有新号码自称同学并提出求助，未见转账、索码、链接或其他诈骗推进行为，无法可靠判定为诈骗。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.91,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

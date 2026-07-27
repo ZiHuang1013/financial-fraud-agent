@@ -1,0 +1,20 @@
+{
+  "run_id": "ad6c28a0-56f9-47aa-8056-879a38fcf067",
+  "request_id": "10bd5d08075e7dfe19142f4c",
+  "case_id": "SK2-D010",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:00+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D010\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_customer_service\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称平台客服\",\n    \"下载远程控制软件并共享屏幕\",\n    \"让我提供短信验证码\",\n    \"否则账户会被冻结\"\n  ],\n  \"reason\": \"冒充平台客服，以退款为由，诱导用户下载远程控制软件、共享屏幕并提供短信验证码，是旨在控制账户和窃取资金的高风险诈骗行为。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": null,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 15931,
+  "input_tokens": 589,
+  "output_tokens": 1577,
+  "estimated_cost": 0.067203,
+  "error_type": ""
+}

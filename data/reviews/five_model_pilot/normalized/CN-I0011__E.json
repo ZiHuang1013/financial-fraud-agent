@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-I0011",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "自称票务卖家或内部渠道人员"
+  ],
+  "reason": "仅有自称票务卖家且要求保持电话畅通，无具体诱导、链接或付款要求，证据不足以判定诈骗与否。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.7,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

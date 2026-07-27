@@ -1,0 +1,20 @@
+{
+  "run_id": "159bbf77-1b25-4f50-a14d-6892ce2caf2a",
+  "request_id": "833bd8c4be2588632ec1642a",
+  "case_id": "CN-N0007",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:55+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0007\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"正规彩票兑奖点核验票面后按公开规定办理，没有让中奖者向私人账户转账。\"\n  ],\n  \"reason\": \"文本描述了正规彩票兑奖的流程，明确指出不会要求向私人账户转账，属于正常的业务说明或风险提示，不具备诈骗要素。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 15836,
+  "input_tokens": 586,
+  "output_tokens": 1426,
+  "estimated_cost": 0.061142,
+  "error_type": ""
+}

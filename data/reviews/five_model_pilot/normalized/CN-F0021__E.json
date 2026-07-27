@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-F0021",
+  "binary_label": "fraud",
+  "fraud_type": "ai_impersonation",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "使用AI拟声冒充亲属制造紧急情境，再安排线下人员上门收取现金。"
+  ],
+  "reason": "利用AI拟声冒充亲属制造紧急情境，并安排线下人员收取现金，为典型AI冒充熟人诈骗，意图骗取财物。",
+  "quality_flags": [
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

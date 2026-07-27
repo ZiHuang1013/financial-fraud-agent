@@ -1,0 +1,20 @@
+{
+  "run_id": "01c92e0a-8b63-4784-bdd1-a23ac8850f4e",
+  "request_id": "95097a60c70b831aa0c773e8",
+  "case_id": "CN-I0013",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:59:19+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0013\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"loan_or_credit\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称征信修复机构\"\n  ],\n  \"reason\": \"文本描述了来自“征信修复机构”的联系，这是典型的信贷类诈骗前奏。尽管诈骗处于早期阶段，未提出具体要求，但其冒用身份和欺诈意图已十分明显。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 18977,
+  "input_tokens": 593,
+  "output_tokens": 1821,
+  "estimated_cost": 0.076991,
+  "error_type": ""
+}

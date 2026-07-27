@@ -1,0 +1,20 @@
+{
+  "run_id": "6ebeda21-8967-44cf-ab88-1615f374f37d",
+  "request_id": "ee7e04436e95ab7c3bf8737d",
+  "case_id": "CN-I0005",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:49+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0005\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"仅有自称基金经理的来电并要求保持电话畅通，未出现任何诱导操作、链接、转账或敏感信息索取，不足以确认诈骗。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.3\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7425,
+  "input_tokens": 516,
+  "output_tokens": 297,
+  "estimated_cost": 0.00333,
+  "error_type": ""
+}

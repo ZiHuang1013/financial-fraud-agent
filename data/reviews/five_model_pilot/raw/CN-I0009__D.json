@@ -1,0 +1,20 @@
+{
+  "run_id": "07a8e2b3-558c-4534-9e8b-3d6f3a783ca8",
+  "request_id": "0680b82e68c5c8ba506b3da3",
+  "case_id": "CN-I0009",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:59:35+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-I0009\",\n\"binary_label\": \"fraud\",\n\"fraud_type\": \"ticket_game_virtual_goods\",\n\"risk_level\": \"low\",\n\"evidence_sufficiency\": \"sufficient\",\n\"evidence_spans\": [\n\"自称游戏装备买家及平台客服\",\n\"说稍后会说明具体操作\",\n\"目前只让我保持电话畅通\"\n],\n\"reason\": \"自称买家兼客服属典型游戏交易诈骗话术，虽未索要钱财，但冒充身份已构成欺骗意图，存在后续诈骗流程风险。\",\n\"quality_flags\": [],\n\"source_claim_supported\": true,\n\"confidence\": 0.85\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 89267,
+  "input_tokens": 535,
+  "output_tokens": 4869,
+  "estimated_cost": 0.016659,
+  "error_type": ""
+}

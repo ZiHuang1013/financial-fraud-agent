@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-F0028",
+  "binary_label": "fraud",
+  "fraud_type": "fake_investment",
+  "risk_level": "medium",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "对方刻意不用敏感词，只说需要我配合完成一项临时流程，实际却把我引向非官方渠道",
+    "冒充基金经理或投资顾问推荐虚假基金平台，通过虚假盈利截图和后台操控诱导充值"
+  ],
+  "reason": "文本明确描述冒充基金经理/投资顾问、虚假投资平台、伪造盈利截图及后台操控诱导充值等典型虚假投资诈骗要素，构成诈骗判断依据，但暂未见实际转账或损失确认，风险中等。",
+  "quality_flags": [
+    "synthetic_style",
+    "possible_template"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.7,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "5fc58345-10a0-4ca7-8c2c-d5c08bc20d33",
+  "request_id": "bd8a30b7f54c14973360d522",
+  "case_id": "CN-N0004",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:04:17+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-N0004\",\n\"binary_label\": \"fraud\",\n\"fraud_type\": \"ticket_game_virtual_goods\",\n\"risk_level\": \"low\",\n\"evidence_sufficiency\": \"sufficient\",\n\"evidence_spans\": [\n\"中奖短信\",\n\"官方确认并无该活动\"\n],\n\"reason\": \"用户收到中奖短信，经官网核验确认为虚假活动。虽未受损，但事件本质为诈骗尝试，证据充分。\",\n\"quality_flags\": [\n\"source_claim_in_text\"\n],\n\"source_claim_supported\": true,\n\"confidence\": 0.9\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 77137,
+  "input_tokens": 525,
+  "output_tokens": 4374,
+  "estimated_cost": 0.014991,
+  "error_type": ""
+}

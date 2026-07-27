@@ -1,0 +1,24 @@
+{
+  "case_id": "CN-F0008",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "medium",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "虚假中奖信息诱导进入钓鱼网站填写信息",
+    "以保证金、公证费、税费等名义继续收款",
+    "连续遇到几个小额要求"
+  ],
+  "reason": "文本在描述一种诈骗套路，但未提供具体发生事实、对象或完整证据链，难以可靠判断为已发生诈骗案例。",
+  "quality_flags": [
+    "source_claim_in_text",
+    "possible_template",
+    "ambiguous_context"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.76,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

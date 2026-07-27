@@ -1,4 +1,4 @@
-__pycache__/
+﻿__pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
@@ -14,4 +14,8 @@ references/
 source_plan.docx
 project_tasks.docx
 *.db
+
+
+*.log
+*.pid
 

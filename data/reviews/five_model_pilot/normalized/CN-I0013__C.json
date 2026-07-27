@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-I0013",
+  "binary_label": "fraud",
+  "fraud_type": "loan_or_credit",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称征信修复机构"
+  ],
+  "reason": "文本描述了来自“征信修复机构”的联系，这是典型的信贷类诈骗前奏。尽管诈骗处于早期阶段，未提出具体要求，但其冒用身份和欺诈意图已十分明显。",
+  "quality_flags": [],
+  "source_claim_supported": null,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "3e8c6e12-3b81-4b5d-88a2-e59049977472",
+  "request_id": "110fe49370609c48f3d24ee3",
+  "case_id": "CN-I0013",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:17+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-I0013\",\n\"binary_label\": \"insufficient\",\n\"fraud_type\": \"insufficient\",\n\"risk_level\": \"low\",\n\"evidence_sufficiency\": \"insufficient\",\n\"evidence_spans\": [\n\"自称征信修复机构的人联系我\"\n],\n\"reason\": \"文本仅记录初步接触，对方自称征信修复机构但未实施具体诈骗行为。用户明确说明未收到链接或付款要求，缺乏转账诱导或敏感信息索取等关键证据，暂无法确认为诈骗。\",\n\"quality_flags\": [],\n\"source_claim_supported\": false,\n\"confidence\": 0.65\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 72761,
+  "input_tokens": 532,
+  "output_tokens": 3787,
+  "estimated_cost": 0.013022,
+  "error_type": ""
+}

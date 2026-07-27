@@ -1,0 +1,22 @@
+{
+  "case_id": "SK2-D006",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_acquaintance_or_leader",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称老板的人",
+    "要求把供应商货款改付到个人账户",
+    "要求共享屏幕操作网银"
+  ],
+  "reason": "文本描述了冒充领导诈骗的典型流程。诈骗方冒充老板，以换号为由要求将公款转至个人账户，并要求共享屏幕操作网银，这是高风险的账户控制行为，诈骗意图明确。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": null,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

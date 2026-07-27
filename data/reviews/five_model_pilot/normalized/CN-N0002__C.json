@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-N0002",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "银行发来安全提醒，明确说不要点击陌生领奖链接，也不要向所谓公证账户付款。"
+  ],
+  "reason": "该文本是银行发布的安全提醒，旨在告诫用户防范诈骗，属于正常的金融机构安全宣导，不具备任何诈骗特征。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

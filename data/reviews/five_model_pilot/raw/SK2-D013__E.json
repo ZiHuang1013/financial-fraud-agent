@@ -1,0 +1,20 @@
+{
+  "run_id": "531bcf87-8a99-4328-89ee-4e4761e5d48a",
+  "request_id": "b196611d1b9c25d0597ec308",
+  "case_id": "SK2-D013",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:56+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"SK2-D013\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"仅一句模糊的求助，未涉及具体诈骗行为，信息不足以判断。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.4\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 12851,
+  "input_tokens": 517,
+  "output_tokens": 497,
+  "estimated_cost": 0.004533,
+  "error_type": ""
+}

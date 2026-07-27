@@ -1,0 +1,20 @@
+{
+  "run_id": "d86c2965-f13e-42ca-899c-738c0fd8dfe8",
+  "request_id": "e8105289a8c74c32c938829a",
+  "case_id": "CN-F0028",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:06:25+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0028\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"fake_investment\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"实际却把我引向非官方渠道\",\n    \"冒充基金经理或投资顾问推荐虚假基金平台\",\n    \"诱导充值\"\n  ],\n  \"reason\": \"文本明确描述对方引导至非官方渠道，背景机制涉及冒充基金经理推荐虚假平台诱导充值。存在明确资金损失风险，诈骗特征显著。\",\n  \"quality_flags\": [\n    \"possible_template\",\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 76177,
+  "input_tokens": 554,
+  "output_tokens": 4317,
+  "estimated_cost": 0.014815,
+  "error_type": ""
+}

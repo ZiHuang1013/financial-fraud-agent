@@ -1,0 +1,20 @@
+{
+  "run_id": "0456e48f-6df6-4d71-a4a0-140482a03edc",
+  "request_id": "00990dc55ec5aff4fc58f69b",
+  "case_id": "CN-I0008",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:40+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-I0008\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"可能需要我协助处理一笔业务\",\n    \"没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"文本描述了通过高风险渠道（游戏、QQ群、虚假交易网站）的接触，以及一个模糊的“协助业务”请求。然而，文本明确指出对方未提供任何具体信息，如金额或流程。这属于诈骗的早期试探，核心诈骗行为尚未展开，因此现有信息不足以构成诈骗判断。\",\n  \"quality_flags\": [\n    \"ambiguous_context\",\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 26171,
+  "input_tokens": 595,
+  "output_tokens": 2454,
+  "estimated_cost": 0.102325,
+  "error_type": ""
+}

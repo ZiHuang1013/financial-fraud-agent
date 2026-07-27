@@ -1,0 +1,20 @@
+{
+  "run_id": "5baf23fe-bbe9-47df-8c66-15f01cdcc778",
+  "request_id": "395fb27ab0432c3f78aa362b",
+  "case_id": "CN-N0003",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:28+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\"case_id\": \"CN-N0003\", \"binary_label\": \"normal\", \"fraud_type\": \"normal\", \"risk_level\": \"low\", \"evidence_sufficiency\": \"sufficient\", \"evidence_spans\": [\"奖品由行政部门当面发放，没有要求员工先交任何费用\"], \"reason\": \"年会抽奖奖品由行政部门当面发放，未要求任何费用，属于正常企业内部活动，无欺诈特征。\", \"quality_flags\": [], \"source_claim_supported\": true, \"confidence\": 0.9}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 8811,
+  "input_tokens": 1030,
+  "output_tokens": 249,
+  "estimated_cost": 0.02275,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "77795d18-3532-4a1d-a72f-76eef41c6623",
+  "request_id": "e422af1092b7cbd6f5fa6f97",
+  "case_id": "CN-F0019",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:57+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-F0019\",\n\"binary_label\": \"fraud\",\n\"fraud_type\": \"ai_impersonation\",\n\"risk_level\": \"high\",\n\"evidence_sufficiency\": \"sufficient\",\n\"evidence_spans\": [\n\"连续遇到几个小额要求\",\n\"使用 AI 拟声冒充亲属制造紧急情境\",\n\"再安排线下人员上门收取现金\"\n],\n\"reason\": \"文本明确描述利用 AI 拟声冒充亲属制造紧急情境，并安排线下人员收取现金，涉及小额多次转账诱导，符合 AI impersonation 诈骗特征，风险高。\",\n\"quality_flags\": [\n\"synthetic_style\"\n],\n\"source_claim_supported\": true,\n\"confidence\": 0.95\n}",
+  "parse_status": "failed",
+  "retry_count": 3,
+  "latency_ms": 123479,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_cost": 0,
+  "error_type": "TimeoutError:The read operation timed out"
+}

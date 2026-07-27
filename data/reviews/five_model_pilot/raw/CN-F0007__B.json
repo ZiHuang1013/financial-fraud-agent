@@ -1,0 +1,20 @@
+{
+  "run_id": "8f1ae8e6-7ec3-43bd-a98a-6ce697a70a5c",
+  "request_id": "6e6357d719cc5c2180d0ed46",
+  "case_id": "CN-F0007",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:29:30+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\"case_id\":\"CN-F0007\",\"binary_label\":\"fraud\",\"fraud_type\":\"other_fraud\",\"risk_level\":\"high\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"虚假中奖信息诱导进入钓鱼网站填写信息\",\"继而以保证金、公证费、税费等名义继续收款\"],\"reason\":\"以虚假中奖诱导进入钓鱼网站填信息，再以保证金、公证费、税费等名义反复收款，符合典型预付费诈骗流程，已发生实际收款风险。\",\"quality_flags\":[\"source_claim_in_text\"],\"source_claim_supported\":false,\"confidence\":0.85}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 19023,
+  "input_tokens": 1086,
+  "output_tokens": 409,
+  "estimated_cost": 0.03131,
+  "error_type": ""
+}

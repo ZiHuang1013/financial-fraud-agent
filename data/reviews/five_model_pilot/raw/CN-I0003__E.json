@@ -1,0 +1,20 @@
+{
+  "run_id": "aeb88bf9-5c82-4231-bb9b-c63ccdeac8a4",
+  "request_id": "81f2105c03b76b7ca69dea84",
+  "case_id": "CN-I0003",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:03+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0003\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称亲属的人联系我\",\n    \"说稍后会说明具体操作，目前只让我保持电话畅通\"\n  ],\n  \"reason\": \"冒充亲属身份，要求保持电话畅通等待后续指令，典型冒充熟人诈骗前期剧本。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.85\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 8687,
+  "input_tokens": 513,
+  "output_tokens": 349,
+  "estimated_cost": 0.003633,
+  "error_type": ""
+}

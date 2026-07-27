@@ -1,0 +1,20 @@
+{
+  "run_id": "04580744-8a88-4dd9-9847-c481d2a2dbb5",
+  "request_id": "d35180ea21b8f8f54b492003",
+  "case_id": "CN-F0007",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:50+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-F0007\",\n\"binary_label\": \"fraud\",\n\"fraud_type\": \"ticket_game_virtual_goods\",\n\"risk_level\": \"high\",\n\"evidence_sufficiency\": \"sufficient\",\n\"evidence_spans\": [\n\"虚假中奖信息诱导进入钓鱼网站填写信息\",\n\"以保证金、公证费、税费等名义继续收款\"\n],\n\"reason\": \"文本明确描述虚假中奖诱导进入钓鱼网站，并以保证金等名义收款，具备典型诈骗特征，风险高。\",\n\"quality_flags\": [],\n\"source_claim_supported\": true,\n\"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 82801,
+  "input_tokens": 549,
+  "output_tokens": 4661,
+  "estimated_cost": 0.015968,
+  "error_type": ""
+}

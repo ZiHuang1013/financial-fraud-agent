@@ -1,0 +1,20 @@
+{
+  "run_id": "ccc57964-aced-4dcf-977e-7a98ae39fc26",
+  "request_id": "cc69607ed9b5ea10153cc594",
+  "case_id": "CN-F0028",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:06+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-F0028\",\"binary_label\":\"fraud\",\"fraud_type\":\"fake_investment\",\"risk_level\":\"high\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"冒充基金经理或投资顾问推荐虚假基金平台\",\"通过虚假盈利截图和后台操控诱导充值\"],\"reason\":\"文本明确描述冒充投资顾问推荐虚假基金平台，并用虚假盈利截图诱导充值，符合投资诈骗特征。\",\"quality_flags\":[\"source_claim_in_text\"],\"source_claim_supported\":true,\"confidence\":0.97}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 4684,
+  "input_tokens": 589,
+  "output_tokens": 128,
+  "estimated_cost": 0.007124,
+  "error_type": ""
+}

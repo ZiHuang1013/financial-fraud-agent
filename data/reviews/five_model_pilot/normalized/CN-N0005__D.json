@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-N0005",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "兑换只扣积分，不要求输入银行卡密码或短信验证码"
+  ],
+  "reason": "文本明确说明积分兑换仅扣除积分，无需提供银行卡密码或验证码，属于正常业务通知及安全提示，无诈骗诱导或敏感信息索取特征。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

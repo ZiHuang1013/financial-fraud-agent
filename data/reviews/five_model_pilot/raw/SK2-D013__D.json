@@ -1,0 +1,20 @@
+{
+  "run_id": "afbd2af9-17af-4a7d-a8b3-6b71c9f45537",
+  "request_id": "115ac9df8d39d69bfaf78789",
+  "case_id": "SK2-D013",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:54+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"SK2-D013\",\n\"binary_label\": \"insufficient\",\n\"fraud_type\": \"insufficient\",\n\"risk_level\": \"low\",\n\"evidence_sufficiency\": \"insufficient\",\n\"evidence_spans\": [\n\"一个新号码说是我以前的同学\",\n\"目前没有提出转账、代付、验证码、链接或保密要求\"\n],\n\"reason\": \"新号码冒充同学属高风险诈骗铺垫，但文本明确说明暂无转账、验证码等关键诈骗行为，当前意图不明，无法可靠区分正常求助与诈骗前置。\",\n\"quality_flags\": [],\n\"source_claim_supported\": false,\n\"confidence\": 0.85\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 72480,
+  "input_tokens": 533,
+  "output_tokens": 3805,
+  "estimated_cost": 0.013083,
+  "error_type": ""
+}

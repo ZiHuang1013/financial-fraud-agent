@@ -1,0 +1,20 @@
+{
+  "run_id": "0b37b35a-df58-4d59-b75d-a37642e12c6a",
+  "request_id": "3a066e1f104dd9fc48d032a5",
+  "case_id": "SK2-D001",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:51+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D001\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"自称是我的部门领导\",\n    \"正在开会不方便接电话\",\n    \"立即向一个私人账户转8万元\",\n    \"不能通过单位电话核实\"\n  ],\n  \"reason\": \"文本描述了典型的冒充领导诈骗。关键要素包括：冒充领导、以开会为由拒绝语音验证、要求保密并紧急转账至私人账户、禁止通过正常渠道核实，构成完整诈骗链条。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": false,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 26161,
+  "input_tokens": 603,
+  "output_tokens": 2350,
+  "estimated_cost": 0.098221,
+  "error_type": ""
+}

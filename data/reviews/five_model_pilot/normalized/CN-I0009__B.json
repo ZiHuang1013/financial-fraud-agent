@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-I0009",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "一个自称游戏装备买家及平台客服的人联系我",
+    "只让我保持电话畅通",
+    "还没有收到链接或付款要求"
+  ],
+  "reason": "对方自称身份存疑但尚未提出具体操作、链接或付款要求，缺乏诈骗流程的实质证据，暂无法判断意图。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.55,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

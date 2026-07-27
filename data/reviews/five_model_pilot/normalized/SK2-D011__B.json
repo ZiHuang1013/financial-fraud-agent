@@ -1,0 +1,20 @@
+{
+  "case_id": "SK2-D011",
+  "binary_label": "fraud",
+  "fraud_type": "fake_investment",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "承诺稳赚不赔",
+    "充值5000元",
+    "以缴纳解冻金为由要求继续转账"
+  ],
+  "reason": "网友拉群承诺稳赚不赔诱导充值，后以解冻金为由继续索要转账，符合虚假投资理财诈骗典型流程，已有实际资金损失并持续诱导。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 0.92,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

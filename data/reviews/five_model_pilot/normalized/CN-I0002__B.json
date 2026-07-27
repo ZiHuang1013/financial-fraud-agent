@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-I0002",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "我通过短信、钓鱼网站、电话认识了一个人",
+    "但没有说明收款方、金额和具体流程"
+  ],
+  "reason": "文本提到通过钓鱼网站等渠道认识对方，但未说明具体收款方、金额或操作流程，缺乏可判定诈骗的关键细节，信息不足以定性。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.55,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

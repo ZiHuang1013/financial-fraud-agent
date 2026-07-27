@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-I0005",
+  "binary_label": "fraud",
+  "fraud_type": "fake_investment",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "一个自称基金经理或投资顾问的人联系我",
+    "说稍后会说明具体操作"
+  ],
+  "reason": "文本描述了冒充投资顾问或基金经理进行联系的典型投资诈骗开端。虽然尚未提出转账要求，但主动联系和身份冒充行为已构成欺诈意图的充分证据。",
+  "quality_flags": [],
+  "source_claim_supported": null,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

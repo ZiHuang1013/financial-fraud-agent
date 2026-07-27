@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-N0004",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "我收到一条中奖短信后没有点链接",
+    "自己打开品牌官网核验",
+    "官方确认并无该活动"
+  ],
+  "reason": "文本显示收到了中奖短信，但未点击链接，并自行官网核验后证实无活动，属于正常识别可疑信息的过程，未见诈骗实施。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.98,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

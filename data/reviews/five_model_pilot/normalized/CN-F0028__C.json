@@ -1,0 +1,22 @@
+{
+  "case_id": "CN-F0028",
+  "binary_label": "fraud",
+  "fraud_type": "fake_investment",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "把我引向非官方渠道",
+    "冒充基金经理或投资顾问推荐虚假基金平台",
+    "通过虚假盈利截图和后台操控诱导充值"
+  ],
+  "reason": "文本明确描述了冒充投资顾问、使用虚假平台、后台操控数据、诱导充值的完整虚假投资诈骗流程，并将用户引向非官方渠道，诈骗特征显著。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": null,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

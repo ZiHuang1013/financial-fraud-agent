@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-I0006",
+  "binary_label": "fraud",
+  "fraud_type": "fake_investment",
+  "risk_level": "medium",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "虚假投资平台",
+    "没有说明收款方、金额和具体流程"
+  ],
+  "reason": "文本明确提及“虚假投资平台”，且对方提出模糊的业务协助请求，未说明收款方及金额，符合投资诈骗早期特征，存在明显欺诈风险。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-N0004",
+  "binary_label": "fraud",
+  "fraud_type": "ticket_game_virtual_goods",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "中奖短信",
+    "官方确认并无该活动"
+  ],
+  "reason": "用户收到中奖短信，经官网核验确认为虚假活动。虽未受损，但事件本质为诈骗尝试，证据充分。",
+  "quality_flags": [
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.9,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

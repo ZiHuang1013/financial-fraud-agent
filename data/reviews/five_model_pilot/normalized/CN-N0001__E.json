@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-N0001",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "没有要求另开网站",
+    "也没有收取保证金或税费"
+  ],
+  "reason": "用户在官方App查看中奖结果，明确未要求另开网站或收费，无诱导、转账或敏感信息索取，属于正常活动流程。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 1.0,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

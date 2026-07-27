@@ -1,0 +1,20 @@
+{
+  "run_id": "55c2a089-360f-4e91-8dcc-12b0cfec74b6",
+  "request_id": "8dddb62ea6b765b27ab0e51f",
+  "case_id": "CN-N0002",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:09+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0002\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"银行发来安全提醒\", \"不要点击陌生领奖链接\", \"不要向所谓公证账户付款\"],\n  \"reason\": \"文本为银行发出的反诈安全提醒，提示用户不要点击陌生链接、不要向所谓公证账户付款，属于正常风险防范通知，无诈骗行为特征。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.85\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 11573,
+  "input_tokens": 1035,
+  "output_tokens": 283,
+  "estimated_cost": 0.0245,
+  "error_type": ""
+}

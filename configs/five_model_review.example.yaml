@@ -1,0 +1,81 @@
+﻿{
+    "prompt_version":  "five-model-review-v1",
+    "global_concurrency":  10,
+    "models":  [
+                   {
+                       "reviewer_id":  "A",
+                       "provider":  "openai",
+                       "model":  "gpt-5.4-mini",
+                       "base_url_env":  "CHATANYWHERE_BASE_URL",
+                       "api_key_env":  "CHATANYWHERE_API_KEY",
+                       "enabled":  true,
+                       "temperature":  0,
+                       "max_tokens":  900,
+                       "timeout":  120,
+                       "concurrency":  2,
+                       "retry_count":  3,
+                       "input_price_yuan_per_1k":  0.00525,
+                       "output_price_yuan_per_1k":  0.0315
+                   },
+                   {
+                       "reviewer_id":  "B",
+                       "provider":  "anthropic",
+                       "model":  "claude-sonnet-5",
+                       "base_url_env":  "CHATANYWHERE_BASE_URL",
+                       "api_key_env":  "CHATANYWHERE_API_KEY",
+                       "enabled":  true,
+                       "temperature":  0,
+                       "max_tokens":  900,
+                       "timeout":  120,
+                       "concurrency":  2,
+                       "retry_count":  3,
+                       "input_price_yuan_per_1k":  0.01,
+                       "output_price_yuan_per_1k":  0.05
+                   },
+                   {
+                       "reviewer_id":  "C",
+                       "provider":  "google",
+                       "model":  "gemini-2.5-pro",
+                       "base_url_env":  "CHATANYWHERE_BASE_URL",
+                       "api_key_env":  "CHATANYWHERE_API_KEY",
+                       "enabled":  true,
+                       "temperature":  0,
+                       "max_tokens":  3000,
+                       "timeout":  120,
+                       "concurrency":  2,
+                       "retry_count":  3,
+                       "input_price_yuan_per_1k":  0.007,
+                       "output_price_yuan_per_1k":  0.04
+                   },
+                   {
+                       "reviewer_id":  "D",
+                       "provider":  "alibaba",
+                       "model":  "qwen3.5-plus",
+                       "base_url_env":  "CHATANYWHERE_BASE_URL",
+                       "api_key_env":  "CHATANYWHERE_API_KEY",
+                       "enabled":  true,
+                       "temperature":  0,
+                       "max_tokens":  900,
+                       "timeout":  120,
+                       "concurrency":  2,
+                       "retry_count":  3,
+                       "input_price_yuan_per_1k":  0.00056,
+                       "output_price_yuan_per_1k":  0.00336
+                   },
+                   {
+                       "reviewer_id":  "E",
+                       "provider":  "deepseek",
+                       "model":  "deepseek-v4-pro",
+                       "base_url_env":  "CHATANYWHERE_BASE_URL",
+                       "api_key_env":  "CHATANYWHERE_API_KEY",
+                       "enabled":  true,
+                       "temperature":  0,
+                       "max_tokens":  900,
+                       "timeout":  120,
+                       "concurrency":  2,
+                       "retry_count":  3,
+                       "input_price_yuan_per_1k":  0.003,
+                       "output_price_yuan_per_1k":  0.006
+                   }
+               ]
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "d2081e4b-2393-4150-934d-56859858a082",
+  "request_id": "1fc685a0b11bc058e8348d1d",
+  "case_id": "CN-I0005",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:05+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-I0005\",\n\"binary_label\": \"insufficient\",\n\"fraud_type\": \"insufficient\",\n\"risk_level\": \"low\",\n\"evidence_sufficiency\": \"insufficient\",\n\"evidence_spans\": [],\n\"reason\": \"文本仅描述陌生投资联系，用户明确表示未收到链接或付款要求，缺乏诈骗实锤证据，可疑但不等于诈骗。目前无资金或信息风险。\",\n\"quality_flags\": [],\n\"source_claim_supported\": false,\n\"confidence\": 0.65\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 84773,
+  "input_tokens": 533,
+  "output_tokens": 4663,
+  "estimated_cost": 0.015966,
+  "error_type": ""
+}

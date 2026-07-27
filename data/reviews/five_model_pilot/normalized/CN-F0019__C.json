@@ -1,0 +1,21 @@
+{
+  "case_id": "CN-F0019",
+  "binary_label": "fraud",
+  "fraud_type": "ai_impersonation",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "使用AI拟声冒充亲属制造紧急情境",
+    "再安排线下人员上门收取现金"
+  ],
+  "reason": "文本清晰描述了利用AI技术冒充亲属制造紧急情况，并安排线下人员上门收取现金的完整诈骗流程，包含冒充和诱导支付要素，证据充分。",
+  "quality_flags": [
+    "synthetic_style"
+  ],
+  "source_claim_supported": null,
+  "confidence": 1.0,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

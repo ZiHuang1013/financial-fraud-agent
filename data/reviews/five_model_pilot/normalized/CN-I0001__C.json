@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-I0001",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "一个自称节目活动工作人员的人联系我",
+    "稍后会说明具体操作",
+    "我还没有收到链接或付款要求"
+  ],
+  "reason": "文本描述了可疑的接触，是任务返利等诈骗的常见前奏。但尚未给出点击链接、付款等具体诈骗指令，现有信息不足以在当前阶段确认欺诈。",
+  "quality_flags": [],
+  "source_claim_supported": null,
+  "confidence": 0.9,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

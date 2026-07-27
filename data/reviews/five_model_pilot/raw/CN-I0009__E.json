@@ -1,0 +1,20 @@
+{
+  "run_id": "2b2561f3-33a4-4345-a1a0-5e77c583a89c",
+  "request_id": "808b07b3fb1fe71770731ff4",
+  "case_id": "CN-I0009",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:24+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0009\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"medium\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"一个自称游戏装备买家及平台客服的人联系我，说稍后会说明具体操作，目前只让我保持电话畅通。我还没有收到链接或付款要求。\"\n  ],\n  \"reason\": \"自称买家及客服但未说明具体操作，仅要求保持电话畅通，无利益诱导、转账、链接或敏感信息索取，证据不足以判定诈骗。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.6\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 18240,
+  "input_tokens": 518,
+  "output_tokens": 744,
+  "estimated_cost": 0.006018,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "92f98da8-1992-4956-945b-c67686d419e6",
+  "request_id": "c5aee671598f21b514a8c7f7",
+  "case_id": "CN-I0016",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:00:57+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0016\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"没有说明收款方、金额和具体流程\"\n  ],\n  \"reason\": \"文本描述陌生人通过远程软件提出模糊业务协助，但明确说明未告知收款方、金额及流程。缺乏转账诱导、敏感信息索取等关键诈骗证据，现有信息不足以可靠区分正常业务与诈骗铺垫。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.85\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 56136,
+  "input_tokens": 531,
+  "output_tokens": 2907,
+  "estimated_cost": 0.010065,
+  "error_type": ""
+}

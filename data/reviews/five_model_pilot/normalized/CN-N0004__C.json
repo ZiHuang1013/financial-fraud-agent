@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-N0004",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "我收到一条中奖短信后没有点链接，而是自己打开品牌官网核验，官方确认并无该活动。"
+  ],
+  "reason": "该文本是用户的第一人称叙述，描述了其收到疑似诈骗短信后，通过官方渠道核实并确认其为虚假活动的经历。文本本身是正常的个人陈述，不包含任何诈骗要素。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "cfc89631-88a0-4160-87f2-d8272fcda2db",
+  "request_id": "000a315d3142a96e51e255bc",
+  "case_id": "CN-N0005",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:06:29+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-N0005\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"兑换只扣积分，不要求输入银行卡密码或短信验证码\"\n  ],\n  \"reason\": \"文本明确说明积分兑换仅扣除积分，无需提供银行卡密码或验证码，属于正常业务通知及安全提示，无诈骗诱导或敏感信息索取特征。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 28365,
+  "input_tokens": 524,
+  "output_tokens": 1492,
+  "estimated_cost": 0.005307,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "19d25fa3-2ca9-47fd-867b-6ed4e2477564",
+  "request_id": "cf3ade81237660bae31b5be2",
+  "case_id": "CN-I0015",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:59:51+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0015\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"仅称有人自称客服联系并要求保持电话畅通，未涉及具体操作、链接或付款要求，现有信息不足以判断是否为诈骗。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.6\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 9436,
+  "input_tokens": 517,
+  "output_tokens": 370,
+  "estimated_cost": 0.003771,
+  "error_type": ""
+}

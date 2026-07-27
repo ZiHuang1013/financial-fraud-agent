@@ -1,0 +1,20 @@
+{
+  "run_id": "a5ed945a-d147-4431-b8f6-9a9bba823f90",
+  "request_id": "d56567cdf2f60dd37fb7367a",
+  "case_id": "CN-I0008",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:00+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0008\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"文本仅提及陌生人以未说明业务请求协助，缺乏冒充、诱导转账或敏感信息索取等典型诈骗要素，信息不足以可靠区分诈骗与正常交流。\",\n  \"quality_flags\": [\"ambiguous_context\"],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.3\n}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 11542,
+  "input_tokens": 517,
+  "output_tokens": 268,
+  "estimated_cost": 0.003159,
+  "error_type": ""
+}

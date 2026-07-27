@@ -1,0 +1,20 @@
+{
+  "run_id": "560b3bbf-5fdb-4a05-ba99-58ffe959e4b3",
+  "request_id": "94d63a64ae0a3adafb7bfb1e",
+  "case_id": "CN-N0007",
+  "reviewer_id": "B",
+  "provider": "anthropic",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:05:53+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\"case_id\":\"CN-N0007\",\"binary_label\":\"normal\",\"fraud_type\":\"normal\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"没有让中奖者向私人账户转账\"],\"reason\":\"文本描述彩票兑奖按公开规定核验，明确未要求向私人账户转账，无诱导或索取敏感信息行为，符合正常业务流程。\",\"quality_flags\":[\"synthetic_style\"],\"source_claim_supported\":true,\"confidence\":0.75}\n```",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 12128,
+  "input_tokens": 1033,
+  "output_tokens": 202,
+  "estimated_cost": 0.02043,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "31435f2e-ee03-44c7-b3c9-4872fa39fba9",
+  "request_id": "7f458cb5b7b4b3bab39b7758",
+  "case_id": "CN-I0003",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:55:47+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-I0003\",\"binary_label\":\"insufficient\",\"fraud_type\":\"insufficient\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"insufficient\",\"evidence_spans\":[\"一个自称亲属的人联系我\",\"目前只让我保持电话畅通\",\"我还没有收到链接或付款要求\"],\"reason\":\"仅有自称亲属联系和保持电话畅通，未见索取钱款、验证码、链接或账户操作指令，无法确认诈骗。\",\"quality_flags\":[\"ambiguous_context\"],\"source_claim_supported\":true,\"confidence\":0.84}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7393,
+  "input_tokens": 556,
+  "output_tokens": 128,
+  "estimated_cost": 0.006951,
+  "error_type": ""
+}

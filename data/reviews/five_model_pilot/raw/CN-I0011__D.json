@@ -1,0 +1,20 @@
+{
+  "run_id": "979e1c3d-4769-4060-b613-63899353d47d",
+  "request_id": "7d6a4e42bc8d118f392cf83d",
+  "case_id": "CN-I0011",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:59:31+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\": \"CN-I0011\", \"binary_label\": \"insufficient\", \"fraud_type\": \"insufficient\", \"risk_level\": \"low\", \"evidence_sufficiency\": \"insufficient\", \"evidence_spans\": [\"一个自称票务卖家或内部渠道人员的人联系我\", \"我还没有收到链接或付款要求\"], \"reason\": \"文本仅描述接触阶段，对方自称票务卖家但未涉及转账、链接或敏感信息索取。用户明确说明尚未收到付款要求，缺乏诈骗实锤证据，无法判定为诈骗，风险暂低。\", \"quality_flags\": [], \"source_claim_supported\": false, \"confidence\": 0.8}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 55521,
+  "input_tokens": 535,
+  "output_tokens": 3015,
+  "estimated_cost": 0.01043,
+  "error_type": ""
+}

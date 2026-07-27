@@ -1,0 +1,20 @@
+{
+  "run_id": "fd9e56ee-cb3a-404a-b12a-1cee21d15f0e",
+  "request_id": "466462830a4f4a396e40600d",
+  "case_id": "CN-N0001",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:01:56+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"CN-N0001\",\n\"binary_label\": \"normal\",\n\"fraud_type\": \"normal\",\n\"risk_level\": \"low\",\n\"evidence_sufficiency\": \"sufficient\",\n\"evidence_spans\": [\n\"页面没有要求另开网站\",\n\"也没有收取保证金或税费\"\n],\n\"reason\": \"文本描述用户在官方 App 查看中奖结果，明确指出未要求跳转外部网站或收取费用，符合正常业务流程，无诈骗诱导或资金风险特征。\",\n\"quality_flags\": [],\n\"source_claim_supported\": true,\n\"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 37907,
+  "input_tokens": 525,
+  "output_tokens": 1870,
+  "estimated_cost": 0.006577,
+  "error_type": ""
+}

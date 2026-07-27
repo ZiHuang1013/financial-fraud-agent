@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-F0022",
+  "binary_label": "fraud",
+  "fraud_type": "ai_impersonation",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "使用AI拟声冒充亲属制造紧急情境，再安排线下人员上门收取现金",
+    "请先离开原平台，后续由客服指导",
+    "其他用户都已经完成，你按我们的流程操作即可"
+  ],
+  "reason": "文本直接描述用AI拟声冒充亲属制造紧急情境，并诱导离开原平台、按流程操作，属于明确诈骗流程，且伴随上门收现金网风险。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.98,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

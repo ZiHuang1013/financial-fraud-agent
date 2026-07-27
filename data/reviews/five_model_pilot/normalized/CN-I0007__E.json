@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-I0007",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "自称游戏交易客服的人联系我"
+  ],
+  "reason": "仅有自称客服联系并要求保持电话畅通，无诱导操作、索要信息或转账行为，不足以判定诈骗。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.4,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

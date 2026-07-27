@@ -1,0 +1,23 @@
+{
+  "case_id": "CN-F0064",
+  "binary_label": "fraud",
+  "fraud_type": "ticket_game_virtual_goods",
+  "risk_level": "high",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "对方说正规平台效率太低，让我换到另一个聊天工具继续",
+    "发布虚假演唱会门票信息",
+    "利用求票焦虑实施收款和重复收费"
+  ],
+  "reason": "文本清晰描述了虚假票务诈骗的完整流程，包括诱导脱离正规平台、发布虚假信息、利用受害者心理实施收款和重复收费，诈骗目的明确。",
+  "quality_flags": [
+    "synthetic_style",
+    "source_claim_in_text"
+  ],
+  "source_claim_supported": null,
+  "confidence": 0.95,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

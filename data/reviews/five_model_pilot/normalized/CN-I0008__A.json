@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-I0008",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "我通过游戏、QQ群、虚假交易网站认识了一个人，对方提到可能需要我协助处理一笔业务，但没有说明收款方、金额和具体流程。"
+  ],
+  "reason": "仅提到通过多渠道认识及对方含糊提出协助业务，未见转账、索要信息或具体诈骗流程，难以判断为诈骗。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": true,
+  "confidence": 0.86,
+  "reviewer_id": "A",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "source_quality_flags": []
+}

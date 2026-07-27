@@ -1,0 +1,20 @@
+{
+  "run_id": "9a5d7584-ec48-4fea-b4a7-7418c1ef0b34",
+  "request_id": "816b7bd444a96bef4fc979f0",
+  "case_id": "CN-I0011",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:58:46+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-I0011\",\n  \"binary_label\": \"insufficient\",\n  \"fraud_type\": \"insufficient\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [\n    \"自称票务卖家或内部渠道人员\"\n  ],\n  \"reason\": \"仅有自称票务卖家且要求保持电话畅通，无具体诱导、链接或付款要求，证据不足以判定诈骗与否。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.7\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 8291,
+  "input_tokens": 519,
+  "output_tokens": 304,
+  "estimated_cost": 0.003381,
+  "error_type": ""
+}

@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-I0012",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [
+    "对方提到可能需要我协助处理一笔业务，但没有说明收款方、金额和具体流程。"
+  ],
+  "reason": "仅提及认识网友并可能协助处理业务，未说明具体金额、收款方或操作流程，无法判断是否存在诈骗意图，证据不足。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.55,
+  "reviewer_id": "B",
+  "requested_model": "claude-sonnet-5",
+  "returned_model": "claude-sonnet-5",
+  "source_quality_flags": []
+}

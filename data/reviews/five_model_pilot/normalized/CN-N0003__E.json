@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-N0003",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "公司年会抽奖后，奖品由行政部门当面发放，没有要求员工先交任何费用。"
+  ],
+  "reason": "文本描述公司年会正常发放奖品，无任何诈骗特征，属正常内部活动。",
+  "quality_flags": [],
+  "source_claim_supported": false,
+  "confidence": 1.0,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "5f3a6d4a-4c1c-4746-b8bd-f6c883464398",
+  "request_id": "b5b8843c4623337adf211750",
+  "case_id": "SK2-D003",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:19+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D003\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"impersonated_acquaintance_or_leader\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"用新QQ冒充表姐\",\n    \"让我把刚收到的短信验证码告诉她\",\n    \"以便登录我的网银周转一下\"\n  ],\n  \"reason\": \"文本描述了典型的冒充熟人诈骗。诈骗方使用新QQ号冒充亲属，以银行卡冻结为由，诱导受害人提供短信验证码，旨在登录并控制其网银账户，属于高风险诈骗行为。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 1.0\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 15045,
+  "input_tokens": 595,
+  "output_tokens": 1477,
+  "estimated_cost": 0.063245,
+  "error_type": ""
+}

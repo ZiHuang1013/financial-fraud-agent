@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-I0009",
+  "binary_label": "fraud",
+  "fraud_type": "ticket_game_virtual_goods",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "自称游戏装备买家及平台客服",
+    "说稍后会说明具体操作",
+    "目前只让我保持电话畅通"
+  ],
+  "reason": "自称买家兼客服属典型游戏交易诈骗话术，虽未索要钱财，但冒充身份已构成欺骗意图，存在后续诈骗流程风险。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.85,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

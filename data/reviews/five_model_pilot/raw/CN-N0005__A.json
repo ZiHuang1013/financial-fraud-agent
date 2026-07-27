@@ -1,0 +1,20 @@
+{
+  "run_id": "2ed9ffeb-05a1-4cf9-bc43-1d32585d8da0",
+  "request_id": "a2f36b9f375e595625a0615c",
+  "case_id": "CN-N0005",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:59+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-N0005\",\"binary_label\":\"normal\",\"fraud_type\":\"normal\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"平台在站内信通知积分兑换\",\"兑换只扣积分，不要求输入银行卡密码或短信验证码\"],\"reason\":\"文本仅描述平台正常的站内信积分兑换流程，且明确不索取银行卡密码或短信验证码，不具备诈骗特征。\",\"quality_flags\":[],\"source_claim_supported\":true,\"confidence\":0.98}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 5559,
+  "input_tokens": 547,
+  "output_tokens": 115,
+  "estimated_cost": 0.006494,
+  "error_type": ""
+}

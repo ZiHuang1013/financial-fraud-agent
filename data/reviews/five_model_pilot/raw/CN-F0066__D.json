@@ -1,0 +1,20 @@
+{
+  "run_id": "431ce08f-1a7d-43cd-bf41-095cd41d7601",
+  "request_id": "f5645281bfb77fc6bc9d4bc0",
+  "case_id": "CN-F0066",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:56:42+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-F0066\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"ticket_game_virtual_goods\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"请先离开原平台\",\n    \"无法通过官方渠道核验\",\n    \"发布虚假演唱会门票信息\",\n    \"实施收款和重复收费\"\n  ],\n  \"reason\": \"文本明确描述虚假演唱会门票诈骗机制，涉及诱导离开原平台、无法官方核验及收款收费行为。对话中客服引导操作且用户无法验证，符合诈骗特征，存在直接资金损失风险。\",\n  \"quality_flags\": [\n    \"possible_template\"\n  ],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 76677,
+  "input_tokens": 581,
+  "output_tokens": 4189,
+  "estimated_cost": 0.0144,
+  "error_type": ""
+}

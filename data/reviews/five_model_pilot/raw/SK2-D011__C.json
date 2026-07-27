@@ -1,0 +1,20 @@
+{
+  "run_id": "90e50dd3-5985-4aba-abf4-90c6622976b1",
+  "request_id": "8428ed0380d7c5e19f7a2e5d",
+  "case_id": "SK2-D011",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:28+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"SK2-D011\",\n  \"binary_label\": \"fraud\",\n  \"fraud_type\": \"fake_investment\",\n  \"risk_level\": \"high\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"承诺稳赚不赔\",\n    \"在陌生应用充值5000元\",\n    \"以缴纳解冻金为由要求继续转账\"\n  ],\n  \"reason\": \"文本描述了典型的投资诈骗流程：以“稳赚不赔”为诱饵，诱导在陌生应用投资，再以“解冻金”等虚构名目要求继续转账，诈骗特征明显。\",\n  \"quality_flags\": [\n    \"synthetic_style\"\n  ],\n  \"source_claim_supported\": null,\n  \"confidence\": 0.99\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 16547,
+  "input_tokens": 597,
+  "output_tokens": 1430,
+  "estimated_cost": 0.061379,
+  "error_type": ""
+}

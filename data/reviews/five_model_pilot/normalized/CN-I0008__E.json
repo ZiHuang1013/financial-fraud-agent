@@ -1,0 +1,18 @@
+{
+  "case_id": "CN-I0008",
+  "binary_label": "insufficient",
+  "fraud_type": "insufficient",
+  "risk_level": "low",
+  "evidence_sufficiency": "insufficient",
+  "evidence_spans": [],
+  "reason": "文本仅提及陌生人以未说明业务请求协助，缺乏冒充、诱导转账或敏感信息索取等典型诈骗要素，信息不足以可靠区分诈骗与正常交流。",
+  "quality_flags": [
+    "ambiguous_context"
+  ],
+  "source_claim_supported": false,
+  "confidence": 0.3,
+  "reviewer_id": "E",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "source_quality_flags": []
+}

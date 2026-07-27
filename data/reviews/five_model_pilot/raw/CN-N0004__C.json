@@ -1,0 +1,20 @@
+{
+  "run_id": "e55bc1af-5d55-4346-8189-85e3b8fd4ea9",
+  "request_id": "f69882b0df555f0e847c4b08",
+  "case_id": "CN-N0004",
+  "reviewer_id": "C",
+  "provider": "google",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:22+0800",
+  "temperature": 0,
+  "raw_response": "```json\n{\n  \"case_id\": \"CN-N0004\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\n    \"我收到一条中奖短信后没有点链接，而是自己打开品牌官网核验，官方确认并无该活动。\"\n  ],\n  \"reason\": \"该文本是用户的第一人称叙述，描述了其收到疑似诈骗短信后，通过官方渠道核实并确认其为虚假活动的经历。文本本身是正常的个人陈述，不包含任何诈骗要素。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": true,\n  \"confidence\": 0.95\n}\n```",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 25563,
+  "input_tokens": 584,
+  "output_tokens": 2465,
+  "estimated_cost": 0.102688,
+  "error_type": ""
+}

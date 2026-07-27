@@ -1,0 +1,20 @@
+{
+  "run_id": "8f137653-cdde-4da7-a20c-ecea38bb0785",
+  "request_id": "5be531cbc3925bbfacf50ec9",
+  "case_id": "CN-I0006",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T17:57:41+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"CN-I0006\",\"binary_label\":\"insufficient\",\"fraud_type\":\"insufficient\",\"risk_level\":\"low\",\"evidence_sufficiency\":\"insufficient\",\"evidence_spans\":[\"我通过社交软件、虚假投资平台认识了一个人，对方提到可能需要我协助处理一笔业务，但没有说明收款方、金额和具体流程。\"],\"reason\":\"仅提到通过社交软件和虚假投资平台认识他人，并称可能协助处理业务，但缺少具体诱导、转账或索取信息证据，难以判定诈骗。\",\"quality_flags\":[\"source_claim_in_text\",\"ambiguous_context\"],\"source_claim_supported\":true,\"confidence\":0.86}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 52148,
+  "input_tokens": 564,
+  "output_tokens": 158,
+  "estimated_cost": 0.007938,
+  "error_type": ""
+}

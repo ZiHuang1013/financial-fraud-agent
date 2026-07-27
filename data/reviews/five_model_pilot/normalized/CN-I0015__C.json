@@ -1,0 +1,19 @@
+{
+  "case_id": "CN-I0015",
+  "binary_label": "fraud",
+  "fraud_type": "impersonated_customer_service",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "一个自称网店或物流客服的人联系我",
+    "说稍后会说明具体操作，目前只让我保持电话畅通"
+  ],
+  "reason": "文本描述了冒充客服诈骗的典型开端。来电者自称客服，要求保持通话，是为后续诈骗（如虚假退款、理赔）进行铺垫的常见手法。其冒充行为已构成欺诈要素。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.9,
+  "reviewer_id": "C",
+  "requested_model": "gemini-2.5-pro",
+  "returned_model": "gemini-2.5-pro",
+  "source_quality_flags": []
+}

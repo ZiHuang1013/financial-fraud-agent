@@ -1,0 +1,20 @@
+{
+  "case_id": "CN-N0002",
+  "binary_label": "normal",
+  "fraud_type": "normal",
+  "risk_level": "low",
+  "evidence_sufficiency": "sufficient",
+  "evidence_spans": [
+    "银行发来安全提醒",
+    "明确说不要点击陌生领奖链接",
+    "也不要向所谓公证账户付款"
+  ],
+  "reason": "文本内容为银行发出的安全提醒，旨在警示用户防范诈骗，而非实施诈骗。文中明确指示不要点击陌生链接或向公证账户付款，属于正常的风险提示信息，无诱导转账或索取敏感信息行为。",
+  "quality_flags": [],
+  "source_claim_supported": true,
+  "confidence": 0.95,
+  "reviewer_id": "D",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "source_quality_flags": []
+}

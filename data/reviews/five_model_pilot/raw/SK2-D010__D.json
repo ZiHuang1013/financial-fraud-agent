@@ -1,0 +1,20 @@
+{
+  "run_id": "9123f79c-fd7b-40bd-96f5-ab2ef35a3c62",
+  "request_id": "2ff49f5b261bce7c5cadd68d",
+  "case_id": "SK2-D010",
+  "reviewer_id": "D",
+  "provider": "alibaba",
+  "requested_model": "qwen3.5-plus",
+  "returned_model": "qwen3.5-plus",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:21+0800",
+  "temperature": 0,
+  "raw_response": "{\n\"case_id\": \"SK2-D010\",\n\"binary_label\": \"fraud\",\n\"fraud_type\": \"impersonated_customer_service\",\n\"risk_level\": \"high\",\n\"evidence_sufficiency\": \"sufficient\",\n\"evidence_spans\": [\n\"自称平台客服的人\",\n\"下载远程控制软件并共享屏幕\",\n\"提供短信验证码\",\n\"否则账户会被冻结\"\n],\n\"reason\": \"文本明确描述冒充客服，诱导下载远控软件、共享屏幕及索取验证码，并以冻结账户威胁，符合典型诈骗流程，风险极高。\",\n\"quality_flags\": [],\n\"source_claim_supported\": false,\n\"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 34806,
+  "input_tokens": 528,
+  "output_tokens": 1815,
+  "estimated_cost": 0.006394,
+  "error_type": ""
+}

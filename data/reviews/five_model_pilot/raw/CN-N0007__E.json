@@ -1,0 +1,20 @@
+{
+  "run_id": "02bb94dc-15de-4895-8f20-6cc45818616a",
+  "request_id": "7dd630dd3bbfa64dcd867212",
+  "case_id": "CN-N0007",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:07:53+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-N0007\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"sufficient\",\n  \"evidence_spans\": [\"正规彩票兑奖点核验票面后按公开规定办理，没有让中奖者向私人账户转账。\"],\n  \"reason\": \"文本明确说明正规彩票兑奖流程，不涉及任何诈骗元素，属于正常业务说明。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 1.0\n}",
+  "parse_status": "valid",
+  "retry_count": 1,
+  "latency_ms": 9060,
+  "input_tokens": 509,
+  "output_tokens": 308,
+  "estimated_cost": 0.003375,
+  "error_type": ""
+}

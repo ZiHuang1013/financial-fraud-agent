@@ -1,0 +1,20 @@
+{
+  "run_id": "198b8241-da3d-4af2-b7e9-2c1fd3659e75",
+  "request_id": "9928df6538f6e2223c678dd4",
+  "case_id": "SK2-D003",
+  "reviewer_id": "A",
+  "provider": "openai",
+  "requested_model": "gpt-5.4-mini",
+  "returned_model": "gpt-5.4-mini-2026-03-17",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:02:03+0800",
+  "temperature": 0,
+  "raw_response": "{\"case_id\":\"SK2-D003\",\"binary_label\":\"fraud\",\"fraud_type\":\"impersonated_acquaintance_or_leader\",\"risk_level\":\"high\",\"evidence_sufficiency\":\"sufficient\",\"evidence_spans\":[\"新QQ冒充表姐\",\"银行卡被冻结\",\"把刚收到的短信验证码告诉她\",\"登录我的网银周转一下\"],\"reason\":\"冒充熟人索要短信验证码并引导登录网银，属于典型诈骗流程，存在账户控制和资金风险。\",\"quality_flags\":[],\"source_claim_supported\":\"supported\",\"confidence\":0.99}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 7295,
+  "input_tokens": 558,
+  "output_tokens": 128,
+  "estimated_cost": 0.006962,
+  "error_type": ""
+}

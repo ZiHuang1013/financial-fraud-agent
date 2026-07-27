@@ -1,0 +1,20 @@
+{
+  "run_id": "4e9ad235-3880-41ec-b44b-8f16bc6ea5d3",
+  "request_id": "c8ca4c38c4e22ea56048deeb",
+  "case_id": "CN-N0004",
+  "reviewer_id": "E",
+  "provider": "deepseek",
+  "requested_model": "deepseek-v4-pro",
+  "returned_model": "deepseek-v4-pro",
+  "prompt_version": "five-model-review-v1",
+  "timestamp": "2026-07-27T18:03:13+0800",
+  "temperature": 0,
+  "raw_response": "{\n  \"case_id\": \"CN-N0004\",\n  \"binary_label\": \"normal\",\n  \"fraud_type\": \"normal\",\n  \"risk_level\": \"low\",\n  \"evidence_sufficiency\": \"insufficient\",\n  \"evidence_spans\": [],\n  \"reason\": \"用户自述收到中奖短信后自行核验确认活动虚假，文本仅描述个人防范行为，未展示任何诈骗对话或诱导内容，属正常陈述。\",\n  \"quality_flags\": [],\n  \"source_claim_supported\": false,\n  \"confidence\": 0.95\n}",
+  "parse_status": "valid",
+  "retry_count": 0,
+  "latency_ms": 12156,
+  "input_tokens": 509,
+  "output_tokens": 566,
+  "estimated_cost": 0.004923,
+  "error_type": ""
+}
