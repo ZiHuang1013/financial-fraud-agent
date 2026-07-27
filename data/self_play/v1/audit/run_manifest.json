@@ -1,0 +1,54 @@
+{
+  "experiment": "self_play_skill_mvp_v1",
+  "started_at": "2026-07-27T19:07:17+0800",
+  "completed_at": "2026-07-27T19:07:36+0800",
+  "mode": "real_api",
+  "resume_enabled": true,
+  "freeze_summary": {
+    "source": "data\\reviews\\five_model_pilot\\silver_final_174.jsonl",
+    "source_sha256": "5ffe4c2634d8250279c4dae06bf0652a8845ade8049d6af09affc7a666d9b328",
+    "source_grade": "model_consensus_silver",
+    "development_count": 134,
+    "validation_count": 40,
+    "easy_probe_count": 45,
+    "hard_probe_count": 41,
+    "sk002_probe_count": 14,
+    "sealed_test_count": 40,
+    "sealed_test_text_copied": false,
+    "leakage_checks": {
+      "split_overlaps": {
+        "development_validation": [],
+        "development_test": [],
+        "validation_test": []
+      },
+      "source_group_cross_split": {},
+      "exact_duplicate_count": 0,
+      "normalized_duplicate_count": 0
+    },
+    "blocked_case_ids": []
+  },
+  "generated_task_count": 10,
+  "corruption_count": 4,
+  "locally_blocked_corruption_count": 1,
+  "base_solver_count": 10,
+  "sk002_solver_count": 2,
+  "judgment_count": 14,
+  "candidate_skill_count": 0,
+  "candidate_skills_auto_accepted": false,
+  "cost_latency": {
+    "api_call_count": 33,
+    "successful_call_count": 33,
+    "failed_call_count": 0,
+    "input_tokens": 37478,
+    "output_tokens": 38015,
+    "estimated_cost_yuan": 0.568947,
+    "average_latency_ms": 20419.6,
+    "by_role": {
+      "challenger": 2,
+      "corruptor": 2,
+      "judge": 4,
+      "skill_extractor": 1,
+      "solver": 24
+    }
+  }
+}

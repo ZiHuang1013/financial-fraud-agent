@@ -1,0 +1,21 @@
+{
+  "mode": "dry_run_no_api",
+  "task_count": 10,
+  "corruption_count": 5,
+  "planned_calls": {
+    "challenger": 1,
+    "corruptor": 1,
+    "solver_base": 10,
+    "solver_sk002": 2,
+    "judge": 1,
+    "skill_extractor_max": 1
+  },
+  "maximum_calls": 16,
+  "rough_token_estimate": {
+    "input": 34800,
+    "output": 21000
+  },
+  "rough_cost_upper_estimate_yuan": 0.4539,
+  "data_policy": "development may guide generation; validation sealed; test IDs only",
+  "candidate_policy": "candidate only; never auto-accepted"
+}

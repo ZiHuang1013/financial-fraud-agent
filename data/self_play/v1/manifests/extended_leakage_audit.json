@@ -1,0 +1,12 @@
+{
+  "source_group_cross_split": {},
+  "pair_cross_split": {},
+  "high_similarity_development_validation": [],
+  "duplicate_source_fields_development_validation": {
+    "source_url": [],
+    "original_excerpt": [],
+    "generation_template": []
+  },
+  "test_text_retained_or_emitted": false,
+  "policy": "Issues are reported for blocking; original data is never deleted."
+}

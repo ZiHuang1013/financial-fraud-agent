@@ -1,0 +1,53 @@
+{
+  "result_kind": "real_api_smoke_test_not_formal_performance_test",
+  "frozen": {
+    "source": "data\\reviews\\five_model_pilot\\silver_final_174.jsonl",
+    "source_sha256": "5ffe4c2634d8250279c4dae06bf0652a8845ade8049d6af09affc7a666d9b328",
+    "source_grade": "model_consensus_silver",
+    "development_count": 134,
+    "validation_count": 40,
+    "easy_probe_count": 45,
+    "hard_probe_count": 41,
+    "sk002_probe_count": 14,
+    "sealed_test_count": 40,
+    "sealed_test_text_copied": false,
+    "leakage_checks": {
+      "split_overlaps": {
+        "development_validation": [],
+        "development_test": [],
+        "validation_test": []
+      },
+      "source_group_cross_split": {},
+      "exact_duplicate_count": 0,
+      "normalized_duplicate_count": 0
+    },
+    "blocked_case_ids": []
+  },
+  "generated_tasks": 10,
+  "external_corruptions": 4,
+  "locally_blocked_privacy_tests": 1,
+  "valid_questions": 10,
+  "rejected_bad_questions": 4,
+  "base_correct": 10,
+  "base_total": 10,
+  "base_schema_valid": 10,
+  "sk002_tasks": [
+    "SP-TASK-0001",
+    "SP-TASK-0002"
+  ],
+  "sk002_schema_valid": 2,
+  "final_error_distribution": {
+    "no_error": 10,
+    "invalid_question": 3,
+    "label_text_conflict": 1
+  },
+  "candidate_skill_count": 0,
+  "candidate_skill_accepted": false,
+  "final_logical_api_calls": 15,
+  "final_logical_cost_yuan": 0.166632,
+  "final_logical_average_latency_ms": 19395.9,
+  "audit_total_calls_including_debug_reruns": 33,
+  "audit_total_cost_yuan_including_debug_reruns": 0.568947,
+  "api_failure_count": 0,
+  "api_error_rate": 0.0
+}

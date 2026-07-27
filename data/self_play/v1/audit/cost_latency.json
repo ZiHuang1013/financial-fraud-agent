@@ -1,0 +1,16 @@
+{
+  "api_call_count": 33,
+  "successful_call_count": 33,
+  "failed_call_count": 0,
+  "input_tokens": 37478,
+  "output_tokens": 38015,
+  "estimated_cost_yuan": 0.568947,
+  "average_latency_ms": 20419.6,
+  "by_role": {
+    "challenger": 2,
+    "corruptor": 2,
+    "judge": 4,
+    "skill_extractor": 1,
+    "solver": 24
+  }
+}

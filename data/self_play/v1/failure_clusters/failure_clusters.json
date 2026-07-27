@@ -1,0 +1,26 @@
+{
+  "total_judgments": 14,
+  "confirmed_failure_count": 4,
+  "error_distribution": {
+    "invalid_question": 3,
+    "label_text_conflict": 1
+  },
+  "clusters": [
+    {
+      "cluster_id": "FC-001",
+      "error_type": "invalid_question",
+      "task_ids": [
+        "SP-CORR-0001",
+        "SP-CORR-0002",
+        "SP-CORR-0004"
+      ]
+    },
+    {
+      "cluster_id": "FC-002",
+      "error_type": "label_text_conflict",
+      "task_ids": [
+        "SP-CORR-0003"
+      ]
+    }
+  ]
+}
