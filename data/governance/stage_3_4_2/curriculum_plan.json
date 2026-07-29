@@ -1,0 +1,25 @@
+{
+  "curricula": {
+    "A": [
+      "BP-01",
+      "insufficient_and_risk_boundary"
+    ],
+    "B": [
+      "BP-02",
+      "verified_normal_vs_fake_official"
+    ],
+    "C": [
+      "BP-03",
+      "multi_turn_risk_escalation"
+    ],
+    "D": [
+      "BP-04",
+      "sk002_activation_and_exclusion"
+    ],
+    "E": [
+      "BP-05",
+      "investment_loan_platform_account_takeover"
+    ]
+  },
+  "target": 150
+}

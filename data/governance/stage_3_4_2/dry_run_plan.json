@@ -1,0 +1,14 @@
+{
+  "stage": "3.4.2",
+  "candidate_count": 180,
+  "estimated_calls": 40,
+  "batch_size": 9,
+  "concurrency": 4,
+  "retry_limit": 3,
+  "estimated_tokens_upper": 400000,
+  "estimated_cost_upper_yuan": 6.0,
+  "budget_yuan": 8.0,
+  "estimated_minutes": "5-15",
+  "cache_and_resume": true,
+  "sealed_data_reads": 0
+}

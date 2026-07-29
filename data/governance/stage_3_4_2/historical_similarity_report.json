@@ -1,0 +1,5 @@
+{
+  "method": "exact_text_sha256_against_94_skill_discovery_ledger_entries",
+  "exact_historical_duplicates": [],
+  "semantic_near_duplicate_scan": "not_run_to_avoid_reading_non-authorized_history_text"
+}

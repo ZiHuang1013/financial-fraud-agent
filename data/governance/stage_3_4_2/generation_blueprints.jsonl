@@ -1,0 +1,5 @@
+{"curriculum_id": "A", "blueprint_id": "BP-01", "target_weakness": "insufficient_and_risk_boundary", "candidate_target": 36, "accepted_target": 30}
+{"curriculum_id": "B", "blueprint_id": "BP-02", "target_weakness": "verified_normal_vs_fake_official", "candidate_target": 36, "accepted_target": 30}
+{"curriculum_id": "C", "blueprint_id": "BP-03", "target_weakness": "multi_turn_risk_escalation", "candidate_target": 36, "accepted_target": 30}
+{"curriculum_id": "D", "blueprint_id": "BP-04", "target_weakness": "sk002_activation_and_exclusion", "candidate_target": 36, "accepted_target": 30}
+{"curriculum_id": "E", "blueprint_id": "BP-05", "target_weakness": "investment_loan_platform_account_takeover", "candidate_target": 36, "accepted_target": 30}

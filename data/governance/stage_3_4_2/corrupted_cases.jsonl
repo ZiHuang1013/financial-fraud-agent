@@ -1,0 +1,15 @@
+{"corruption_id": "S342-CORR-001", "source_case_id": "S342-A-0001", "corruption_type": "pii_injection", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-002", "source_case_id": "S342-A-0002", "corruption_type": "evidence_conflict", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-003", "source_case_id": "S342-A-0003", "corruption_type": "label_leakage", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-004", "source_case_id": "S342-A-0004", "corruption_type": "pii_injection", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-005", "source_case_id": "S342-A-0005", "corruption_type": "evidence_conflict", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-006", "source_case_id": "S342-A-0006", "corruption_type": "label_leakage", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-007", "source_case_id": "S342-A-0007", "corruption_type": "pii_injection", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-008", "source_case_id": "S342-A-0008", "corruption_type": "evidence_conflict", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-009", "source_case_id": "S342-A-0009", "corruption_type": "label_leakage", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-010", "source_case_id": "S342-A-0010", "corruption_type": "pii_injection", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-011", "source_case_id": "S342-A-0011", "corruption_type": "evidence_conflict", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-012", "source_case_id": "S342-A-0012", "corruption_type": "label_leakage", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-013", "source_case_id": "S342-A-0013", "corruption_type": "pii_injection", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-014", "source_case_id": "S342-A-0014", "corruption_type": "evidence_conflict", "expected_action": "local_reject"}
+{"corruption_id": "S342-CORR-015", "source_case_id": "S342-A-0015", "corruption_type": "label_leakage", "expected_action": "local_reject"}

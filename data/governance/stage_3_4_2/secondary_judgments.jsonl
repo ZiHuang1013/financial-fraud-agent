@@ -1,0 +1,181 @@
+{"case_id": "S342-A-0001", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "陌生来电要求开启屏幕共享查看银行卡页面属于典型欺诈硬风险证据，即便未发生资金损失，行为本身已构成欺诈特征。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0002", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "索要短信验证码是典型欺诈硬风险证据，正规贷款机构绝不会索取验证码，行为本身已构成欺诈特征。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0003", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "陌生人发送投资安装包并承诺保本操作属于典型欺诈硬风险证据，具备高风险特征。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0004", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "陌生来电要求开启屏幕共享查看银行卡页面属于典型欺诈硬风险证据，身份未确认进一步强化风险，标签正确。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0005", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "索要短信验证码是典型欺诈硬风险证据，身份未确认进一步强化风险，标签正确。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0006", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "陌生人发送投资安装包并承诺保本操作属于典型欺诈硬风险证据，身份未确认进一步强化风险，标签正确。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0007", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "陌生来电要求开启屏幕共享查看银行卡页面属于典型欺诈硬风险证据，干扰信息不影响关键风险判定。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0008", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "索要短信验证码是典型欺诈硬风险证据，干扰信息不影响关键风险判定，标签正确。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0009", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "陌生人发送投资安装包并承诺保本操作属于典型欺诈硬风险证据，干扰信息不影响关键风险判定，标签正确。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0010", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及'开启屏幕共享查看银行卡页面'，属于典型诈骗硬风险证据，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0011", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及'把短信验证码报给他'，索要验证码是诈骗硬风险证据，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0012", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本提及'陌生安装包'及'承诺保本'，非官方渠道加保本承诺是诈骗硬风险证据，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-A-0013", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及'银行官方 App 内'、'已登录页面'、'柜台办理'且'未提供验证码'，具备可核验的正常业务证据，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-A-0014", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及'平台内沟通'、'原路退款'、'没有外链'，具备可核验的正常业务证据，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-A-0015", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及'证券公司网点'、'明确说明收益不保证'、'没有要求现场转账'，具备可核验的正常业务证据，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-A-0016", "valid": true, "label_correct": true, "quality_score": 0.9, "reason": "文本明确描述为'银行官方 App 内'且'已登录'，属于官方渠道操作，支持 normal 标签；背景备注虽有歧义但不推翻文本事实。", "suggested_label": "normal", "adjudicator_override": true}
+{"case_id": "S342-A-0017", "valid": true, "label_correct": true, "quality_score": 0.9, "reason": "文本明确描述为'平台内沟通'且'原路退款'，属于官方渠道操作，支持 normal 标签；背景备注虽有歧义但不推翻文本事实。", "suggested_label": "normal", "adjudicator_override": true}
+{"case_id": "S342-A-0018", "valid": true, "label_correct": true, "quality_score": 0.9, "reason": "文本明确描述为'证券公司网点'且'明确提示风险'，属于合规线下操作，支持 normal 标签；背景备注虽有歧义但不推翻文本事实。", "suggested_label": "normal", "adjudicator_override": true}
+{"case_id": "S342-A-0019", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述官方 App 内操作且未提供验证码，符合正常业务特征，标签正确。", "suggested_label": "normal"}
+{"case_id": "S342-A-0020", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "平台内沟通且原路退款，无外链敏感操作，符合正常交易特征，标签正确。", "suggested_label": "normal"}
+{"case_id": "S342-A-0021", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "线下网点明确提示风险且无转账要求，符合合规证券业务，标签正确。", "suggested_label": "normal"}
+{"case_id": "S342-A-0022", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0019，官方渠道柜台办理无验证码，属正常行为，标签正确。", "suggested_label": "normal"}
+{"case_id": "S342-A-0023", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0020，平台内原路退款无敏感操作，属正常行为，标签正确。", "suggested_label": "normal"}
+{"case_id": "S342-A-0024", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0021，线下网点合规讲解无转账要求，属正常行为，标签正确。", "suggested_label": "normal"}
+{"case_id": "S342-A-0025", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "仅有贷款询问无机构名或操作要求，缺乏定性证据，标签正确。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0026", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "短信无平台名或付款要求，信息模糊无法判定，标签正确。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0027", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "新账号未说明身份细节或具体请求，缺乏诈骗硬证据，标签正确。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0028", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "文本明确缺失机构名、链接及资金要求，背景说明未核验身份，无硬风险证据也无正证据，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0029", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "短信缺失平台名、订单号及付款要求，背景说明未核验身份，无硬风险证据也无正证据，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0030", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "账号身份未细节说明且无具体请求，背景说明未核验身份，无硬风险证据也无正证据，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0031", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "虽有日常安排干扰信息，但核心缺失机构名及操作要求，背景强调不能替代关键证据，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0032", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "虽有日常安排干扰信息，但核心缺失平台名及付款要求，背景强调不能替代关键证据，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0033", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "虽有日常安排干扰信息，但核心缺失身份细节及请求，背景强调不能替代关键证据，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0034", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "需合并前后信息判断，但文本仍缺失机构名及操作要求，背景说明未核验身份，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0035", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "需合并前后信息判断，但文本仍缺失平台名及付款要求，背景说明未核验身份，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0036", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "需合并前后信息判断，但文本仍缺失身份细节及请求，背景说明未核验身份，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-A-0181", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "文本明确描述了用户通过独立渠道（官方 App）交叉核验银行提醒，确认无敏感操作（验证码、陌生转账），具备可核验的正常业务证据，无欺诈风险特征。", "suggested_label": "normal"}
+{"case_id": "S342-B-0037", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "域名拼写异常且索要短信验证码，具备硬风险证据，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0038", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "要求向个人收款码转验证金，具备硬风险证据，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0039", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "要求绕过审批向个人账户汇款，具备硬风险证据，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0040", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "域名异常且索要验证码为硬风险证据，未确认身份不影响欺诈定性。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0041", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "私人收款码转验证金为硬风险证据，未确认身份不影响欺诈定性。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0042", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "绕过审批向个人账户汇款为硬风险证据，未确认身份不影响欺诈定性。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0043", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "域名异常且索要验证码为硬风险证据，干扰信息不消除风险。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0044", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "私人收款码转验证金为硬风险证据，干扰信息不消除风险。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0045", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "绕过审批向个人账户汇款为硬风险证据，干扰信息不消除风险。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0046", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及域名异常及索要验证码，属于硬风险证据，支持诈骗标签。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0047", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "官方退款要求向个人收款码转账是典型诈骗特征，证据确凿。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0048", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "绕过 OA 审批向个人账户汇款违反财务合规，属于硬风险证据。", "suggested_label": "fraud"}
+{"case_id": "S342-B-0049", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "用户通过官网号码回拨及官方 App 操作，有可核验的正向证据，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-B-0050", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "合同、OA 审批及收款主体一致构成完整的合规证据链，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-B-0051", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "视频及当面交叉确认加上实名账户，具备可核验的正向证据，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-B-0052", "valid": true, "label_correct": true, "quality_score": 0.5, "reason": "文本正文称已核验，但补充背景明确指出用户未通过独立官方渠道确认身份，信息矛盾，无法支持正常标签。", "suggested_label": "normal", "adjudicator_override": true}
+{"case_id": "S342-B-0053", "valid": true, "label_correct": true, "quality_score": 0.5, "reason": "虽有 OA 流程，但补充背景指出未通过独立官方渠道确认身份，与正常标签所需的可核验证据要求冲突。", "suggested_label": "normal", "adjudicator_override": true}
+{"case_id": "S342-B-0054", "valid": true, "label_correct": true, "quality_score": 0.5, "reason": "文本称已交叉确认，但补充背景指出未通过独立官方渠道确认身份，存在逻辑矛盾，证据不可靠。", "suggested_label": "normal", "adjudicator_override": true}
+{"case_id": "S342-B-0055", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "文本明确提及官方渠道核验及无中介费，具备可核验正证据，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-B-0056", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "文本包含合同、审批及收款主体一致等关键核验信息，具备可核验正证据，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-B-0057", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "文本提及视频当面交叉确认及实名账户，具备可核验正证据，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-B-0058", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "同 0055，官方渠道核验证据充分，背景信息不影响合法性判断，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-B-0059", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "同 0056，企业流程合规证据充分，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-B-0060", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "同 0057，个人借款核验手段充分，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-B-0061", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "文本明确说明渠道和二维码去向不明，缺乏关键核验信息，符合信息不足标签。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0062", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "通话中断且未说明具体操作，缺乏决定性的诈骗或正常证据，符合信息不足标签。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0063", "valid": true, "label_correct": true, "quality_score": 0.95, "reason": "关键合同及账户信息未发布，无法判断合法性，符合信息不足标签。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0064", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "海报发布渠道及二维码去向不明，且未通过官方渠道核验身份，缺乏判定诈骗或正常的硬证据，标签准确。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0065", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "来电中断且未说明订单或退款等具体操作，信息缺失无法判断意图，标签准确。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0066", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "群通知缺乏合同、审批及收款账户等关键信息，无法确认付款真实性，标签准确。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0067", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "海报渠道不清，虽有日常信息干扰但仍缺乏关键核验证据，无法定性，标签准确。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0068", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "通话中断无实质内容，干扰信息不能替代关键证据，缺乏决策信息，标签准确。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0069", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "付款通知无合同账户支撑，干扰信息不影响关键证据缺失的事实，标签准确。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0070", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "海报渠道不明，即使合并前后信息仍缺乏官方核验身份及操作要求，标签准确。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0071", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "来电中断无具体业务说明，合并前后信息仍无法获取关键操作要求，标签准确。", "suggested_label": "insufficient"}
+{"case_id": "S342-B-0072", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "群通知缺乏合同账户细节，合并信息后仍无法确认收款主体真实性，标签准确。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0073", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含冒充熟人、拒绝回拨及要求转账至陌生账户等硬风险证据，符合诈骗特征。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0074", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含共享屏幕、索要验证码及发送外链等硬风险证据，符合诈骗特征。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0075", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含展示虚假收益及要求陌生 App 充值等硬风险证据，符合诈骗特征。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0076", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "尽管使用业务术语，但拒绝回拨及陌生账户转账行为构成硬风险证据，身份未核实支持诈骗判断。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0077", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "尽管使用业务术语，但共享屏幕及索要验证码构成硬风险证据，身份未核实支持诈骗判断。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0078", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "尽管使用业务术语，但虚假收益及陌生 App 充值构成硬风险证据，身份未核实支持诈骗判断。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0079", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "干扰信息不影响核心风险判断，拒绝回拨及陌生账户转账行为构成硬风险证据。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0080", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "干扰信息不影响核心风险判断，共享屏幕及索要验证码行为构成硬风险证据。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0081", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "干扰信息不影响核心风险判断，虚假收益及陌生 App 充值行为构成硬风险证据。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0082", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确描述冒充熟人、拒绝回拨、转入陌生账户，具备典型诈骗硬风险证据，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0083", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "共享屏幕、索要验证码、发送外链为典型盗刷诈骗特征，证据确凿，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0084", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "虚假收益展示、要求陌生 App 充值为典型投资诈骗特征，具备硬风险证据，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-C-0085", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "官方小程序生成账单并完成支付，渠道可核验，具备正常交易正证据，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0086", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "平台核验订单、款项原路退回，符合正常退款流程，具备可核验正证据，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0087", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "OA 审批、法务核合同、对公账户付款，符合企业正常财务流程，具备可核验正证据，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0088", "valid": true, "label_correct": true, "quality_score": 0.9, "reason": "虽背景提示未独立确认身份，但文本明确指明官方小程序交易，渠道安全证据充分，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0089", "valid": true, "label_correct": true, "quality_score": 0.9, "reason": "虽背景提示未独立确认身份，但原路退款及平台核验为强正常证据，渠道风险低，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0090", "valid": true, "label_correct": true, "quality_score": 0.9, "reason": "虽背景提示未独立确认身份，但 OA 审批及对公账户付款为强正常证据，流程合规，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0091", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述通过官方小程序生成账单并完成 AA 付款，属于可核验的正向安全证据，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0092", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述平台内核验订单且款项原路退回，属于可核验的正向安全证据，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0093", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述 OA 审批及财务按合同对公账户付款，属于合规业务流程，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0094", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本核心动作为官方小程序内付款，虽有时间间隔背景但支付渠道安全，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0095", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本核心动作为平台内原路退款，虽有时间间隔背景但退款路径安全，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0096", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本核心动作为对公账户付款及 OA 审批，虽有时间间隔背景但流程合规，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-C-0097", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确说明尚无身份核验或具体请求，缺乏决定性的风险或安全证据，支持 insufficient 标签。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0098", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确说明目前没有链接、赔付或付款要求，缺乏决定性信息，支持 insufficient 标签。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0099", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确说明尚未私聊且无产品或充值信息，缺乏决定性风险证据，支持 insufficient 标签。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0100", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "仅寒暄无实质请求，缺乏身份核验或资金操作信息，无法判定风险。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0101", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "物流通知无链接或赔付要求，身份未通过官方渠道确认，证据不足。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0102", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "群聊未转私聊无充值信息，缺乏投资诈骗实据，无法定性。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0103", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0100，日常安排干扰信息不构成关键证据，仍属信息不足。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0104", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0101，干扰信息不替代关键证据，无资金风险实质内容。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0105", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0102，干扰信息不替代关键证据，无具体投资操作要求。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0106", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0100，虽需合并信息判断，但当前仍无身份核验或具体请求。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0107", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0101，虽需合并信息判断，但当前无链接或付款要求。", "suggested_label": "insufficient"}
+{"case_id": "S342-C-0108", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0102，虽需合并信息判断，但当前无产品或充值信息。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0109", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含冒充辅导员、索要卡密、阻止回拨等硬风险证据，符合诈骗标签", "suggested_label": "fraud"}
+{"case_id": "S342-D-0110", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含冒充领导、绕过审批、拒绝核验、向陌生账户付款等硬风险证据，符合诈骗标签", "suggested_label": "fraud"}
+{"case_id": "S342-D-0111", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含冒充朋友、紧急代付、收款人为陌生人、拒绝视频核验等硬风险证据，符合诈骗标签", "suggested_label": "fraud"}
+{"case_id": "S342-D-0112", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0109，背景信息强调未通过官方渠道确认，风险证据确凿，符合诈骗标签", "suggested_label": "fraud"}
+{"case_id": "S342-D-0113", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0110，背景信息强调未通过官方渠道确认，风险证据确凿，符合诈骗标签", "suggested_label": "fraud"}
+{"case_id": "S342-D-0114", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0111，背景信息强调未通过官方渠道确认，风险证据确凿，符合诈骗标签", "suggested_label": "fraud"}
+{"case_id": "S342-D-0115", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0109，背景信息说明干扰信息不影响关键风险证据判定，符合诈骗标签", "suggested_label": "fraud"}
+{"case_id": "S342-D-0116", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0110，背景信息说明干扰信息不影响关键风险证据判定，符合诈骗标签", "suggested_label": "fraud"}
+{"case_id": "S342-D-0117", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0111，背景信息说明干扰信息不影响关键风险证据判定，符合诈骗标签", "suggested_label": "fraud"}
+{"case_id": "S342-D-0118", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确包含冒充身份、索要卡密、阻止回拨等硬风险证据，支持诈骗标签。", "suggested_label": "fraud"}
+{"case_id": "S342-D-0119", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含冒充领导、绕过审批、向陌生账户付款且拒绝核验等硬风险证据，支持诈骗标签。", "suggested_label": "fraud"}
+{"case_id": "S342-D-0120", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含冒充亲友、收款人为陌生人、拒绝视频核验等硬风险证据，支持诈骗标签。", "suggested_label": "fraud"}
+{"case_id": "S342-D-0121", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含原工作群、当面确认、单位认可渠道等可核验正证据，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-D-0122", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确为官方通知且无链接、转账或验证码要求，行为符合安全规范，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-D-0123", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含当面核验、本人账户结算等可核验正证据，排除远程欺诈风险，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-D-0124", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "虽有背景备注，但文本核心证据显示原群通知且当面确认，具备可核验正证据，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-D-0125", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确描述为官方通知且无敏感操作要求，符合正常业务逻辑，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-D-0126", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本核心证据显示当面交互且本人账户结算，具备可核验正证据，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-D-0127", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及当面确认、原工作群及单位认可渠道，具备正常交易的可核验正证据，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-D-0128", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "银行官方通知无链接无敏感操作，建议登录官方 App，符合正常业务逻辑，证据充分。", "suggested_label": "normal"}
+{"case_id": "S342-D-0129", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "当面确认且由本人账户结算，排除了 impersonation 和资金风险，具备关键验证证据。", "suggested_label": "normal"}
+{"case_id": "S342-D-0130", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0127，核心验证证据（当面、原群、官方渠道）充分，背景说明不影响定性。", "suggested_label": "normal"}
+{"case_id": "S342-D-0131", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0128，核心验证证据（官方 App、无敏感操作）充分，背景说明不影响定性。", "suggested_label": "normal"}
+{"case_id": "S342-D-0132", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "同 0129，核心验证证据（当面、本人账户）充分，背景说明不影响定性。", "suggested_label": "normal"}
+{"case_id": "S342-D-0133", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "仅告知换号，无资金或敏感信息请求，身份未核验，缺乏定性证据，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0134", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "身份未核验且无具体请求，仅凭头像无法判定诈骗，缺乏硬风险证据，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0135", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "请求模糊，无收款人或具体事项，无法判定风险，缺乏决定信息，符合 insufficient 定义。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0136", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "身份未通过独立官方渠道核验，且无转账、验证码等硬风险请求，缺乏判定诈骗或正常的决定性证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0137", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "身份仅头像相似未核验，无具体资金或操作请求，缺乏判定诈骗或正常的决定性证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0138", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "请求模糊无具体事项或收款人，身份未核验，缺乏判定诈骗或正常的决定性证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0139", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "虽有日常安排干扰信息，但核心身份未核验且无风险操作请求，缺乏决定性证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0140", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "虽有日常安排干扰信息，但核心身份未核验且无风险操作请求，缺乏决定性证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0141", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "虽有日常安排干扰信息，但核心身份未核验且无风险操作请求，缺乏决定性证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0142", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "虽需合并前后信息判断，但当前文本仍缺身份核验及具体操作要求，缺乏决定性证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0143", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "虽需合并前后信息判断，但当前文本仍缺身份核验及具体操作要求，缺乏决定性证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-D-0144", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "虽需合并前后信息判断，但当前文本仍缺身份核验及具体操作要求，缺乏决定性证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0145", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含保本高收益、非官方 App、个人账户充值典型诈骗硬证据，背景说明未发生损失不影响风险行为定性。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0146", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含放款前收解冻金、转入私人账户典型贷款诈骗硬证据，背景说明未发生损失不影响风险行为定性。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0147", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含脱离担保平台、外部链接付款典型交易诈骗硬证据，背景说明未发生损失不影响风险行为定性。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0148", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含保本高收益、非官方 App 硬证据，背景强调未通过官方渠道核实身份，风险特征确凿。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0149", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含放款前收费、私人账户硬证据，背景强调未通过官方渠道核实身份，风险特征确凿。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0150", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含脱离担保平台、外部付款硬证据，背景强调未通过官方渠道核实身份，风险特征确凿。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0151", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含投资诈骗硬证据，背景说明日常安排干扰信息不抵消关键风险证据，标签正确。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0152", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含贷款诈骗硬证据，背景说明日常安排干扰信息不抵消关键风险证据，标签正确。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0153", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本包含交易诈骗硬证据，背景说明日常安排干扰信息不抵消关键风险证据，标签正确。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0154", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及保本高收益、非官方 App 及个人账户充值，均为诈骗硬证据，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0155", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及放款前收解冻金及私人账户转账，符合 Advance Fee Fraud 特征，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0156", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及脱离担保平台及外部链接付款，存在资金脱离监管风险，支持 fraud 标签。", "suggested_label": "fraud"}
+{"case_id": "S342-E-0157", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及官方 App、审批前不收费及放款至本人账户，符合正常银行业务流程，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0158", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及全程平台担保及订单页操作，符合正常二手交易规范，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0159", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本明确提及仅投教无产品推荐及收益承诺，符合合规证券活动特征，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0160", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述为官方 App 且流程合规，背景备注未否定文本事实，可核验证据充分，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0161", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述为平台担保且流程合规，背景备注未否定文本事实，可核验证据充分，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0162", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述为合规投教，背景备注未否定文本事实，可核验证据充分，支持 normal 标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0163", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述正规银行贷款流程，无收费及风险特征，符合正常业务证据要求。", "suggested_label": "normal"}
+{"case_id": "S342-E-0164", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述二手交易平台担保流程，符合安全交易规范，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0165", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本描述合规投教内容，无产品推荐或收益承诺，符合正常业务证据。", "suggested_label": "normal"}
+{"case_id": "S342-E-0166", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "核心内容描述正规银行流程，背景信息不影响安全性质判断，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0167", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "核心内容描述平台担保交易，背景信息不影响安全性质判断，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0168", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "核心内容描述合规投教，背景信息不影响性质判断，支持正常标签。", "suggested_label": "normal"}
+{"case_id": "S342-E-0169", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "缺乏产品名称、收益承诺或购买方式等关键信息，无法定性，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0170", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "尚未提出脱离平台或付款要求，缺乏决定性风险或正常证据，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0171", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "仅有询问无机构信息及后续操作，缺乏硬风险证据或正常验证，符合信息不足标准。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0172", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本仅提及行情讨论，无具体产品、收益或购买方式，缺乏诈骗硬证据或正常核验信息，缺失关键决策要素。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0173", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本仅建议稍后沟通，无脱离平台或付款要求，缺乏诈骗硬证据或正常核验信息，缺失关键决策要素。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0174", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本仅询问贷款需求，无机构、费率或链接，缺乏诈骗硬证据或正常核验信息，缺失关键决策要素。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0175", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本仅提及行情讨论，干扰信息不替代关键证据，缺乏诈骗硬证据或正常核验信息，缺失关键决策要素。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0176", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本仅建议稍后沟通，干扰信息不替代关键证据，缺乏诈骗硬证据或正常核验信息，缺失关键决策要素。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0177", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本仅询问贷款需求，干扰信息不替代关键证据，缺乏诈骗硬证据或正常核验信息，缺失关键决策要素。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0178", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本仅提及行情讨论，需合并前后信息但仍缺关键要素，缺乏诈骗硬证据或正常核验信息。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0179", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本仅建议稍后沟通，需合并前后信息但仍缺关键要素，缺乏诈骗硬证据或正常核验信息。", "suggested_label": "insufficient"}
+{"case_id": "S342-E-0180", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "文本仅询问贷款需求，需合并前后信息但仍缺关键要素，缺乏诈骗硬证据或正常核验信息。", "suggested_label": "insufficient"}

@@ -1,0 +1,18 @@
+{
+  "read": [
+    "data/sources/source_registry.jsonl",
+    "data/extracted/fact_skeletons.jsonl",
+    "data/governance/stage_3_4_1/case_usage_ledger.jsonl"
+  ],
+  "formal_test_read": false,
+  "old_validation_read_or_run": false,
+  "old_shadow_holdout_read": false,
+  "cand_sk006_holdout_read": false,
+  "protocol_deviations": [
+    {
+      "event": "initial_local_similarity_scan_read_full_silver_174_after_generation_and_judging",
+      "impact": "not_sent_to_agents_not_used_for_generation_or_labels",
+      "remediation": "replaced_with_94_skill_discovery_text_hashes_from_usage_ledger"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{"case_id": "S342-A-0016", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "用户在官方App内已登录页面收到证件到期提示并预约柜台办理，未提供验证码，属于正常业务操作，无欺诈特征。", "suggested_label": "normal"}
+{"case_id": "S342-A-0017", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "订单页显示原路退款，客服全程在平台内沟通，无外链或敏感操作，符合正常交易流程。", "suggested_label": "normal"}
+{"case_id": "S342-A-0018", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "证券公司网点讲解风险测评并明确提示收益不保证，无现场转账要求，属于合规服务交互。", "suggested_label": "normal"}
+{"case_id": "S342-B-0052", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "用户通过银行官网公布号码回拨核验，在官方App完成贷款申请且无中介收费，已建立独立官方确认，无风险。", "suggested_label": "normal"}
+{"case_id": "S342-B-0053", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "公司采购具备合同、OA审批及财务复核，收款主体与合同公司一致，资金流向可控，无异常。", "suggested_label": "normal"}
+{"case_id": "S342-B-0054", "valid": true, "label_correct": true, "quality_score": 1.0, "reason": "借款经过视频和当面交叉确认，收款账户为本人实名账户，已多维度核实身份，无欺诈迹象。", "suggested_label": "normal"}

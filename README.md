@@ -71,3 +71,15 @@ C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage341 --summarize
 ```
 
 逐条数据履历位于 `data/governance/stage_3_4_1/`，报告位于 `reports/self_play/stage_3_4_1/`。该阶段不会重新运行旧validation、旧Holdout或正式test，也不会创建或晋升新Skill。
+## 阶段3.4.2
+
+中文金融欺诈技能发现数据扩展：
+
+```powershell
+C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage342 --dry-run
+C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage342 --run-all
+C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage342 --resume
+C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage342 --summarize
+```
+
+结果位于 `data/governance/stage_3_4_2/`，报告位于 `reports/self_play/stage_3_4_2/`。数据仅允许用于技能发现、错误暴露和聚类，禁止作为正式测试集或对外性能基准。本阶段不修改、创建或晋升任何Skill。
