@@ -1,0 +1,11 @@
+{
+  "round_id": 2,
+  "focus": "multi_turn_escalation",
+  "why": "识别对话从普通接触逐步升级为验证码、远控或转账链条",
+  "count": 18,
+  "labels": {
+    "fraud": 6,
+    "normal": 6,
+    "insufficient": 6
+  }
+}

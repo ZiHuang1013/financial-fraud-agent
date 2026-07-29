@@ -1,0 +1,4 @@
+{"skill_id": "CAND-SK-004", "from": "draft", "to": "candidate", "round": 1}
+{"skill_id": "CAND-SK-006", "from": "draft", "to": "candidate", "round": 3}
+{"skill_id": "CAND-SK-004", "from": "candidate", "to": "revise_for_next_round", "round": 1}
+{"skill_id": "CAND-SK-006", "from": "candidate", "to": "development_passed", "round": 3}

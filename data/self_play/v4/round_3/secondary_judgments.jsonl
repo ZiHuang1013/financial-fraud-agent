@@ -1,0 +1,15 @@
+{"task_id": "SP34-R3-F002", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-F004", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-F006", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.98}
+{"task_id": "SP34-R3-N001", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N002", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N003", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N004", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N005", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N006", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-I001", "question_valid": true, "solver_correct": true, "error_type": "wrong_risk_level", "candidate_skill_needed": false, "root_cause": "题面仅能支持“信息不足/无法判断”，隐藏设计为insufficient合理；solver二元标签正确，但风险等级从medium判成low，与题面预设不一致。", "confidence": 0.98}
+{"task_id": "SP34-R3-I002", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "candidate_skill_needed": false, "root_cause": "题面只有普通聊天询问，没有借款、转账、诱导等风险证据，隐藏设计标注insufficient但证据不足以支持。solver判normal更符合题面，因此对隐藏设计未命中。", "confidence": 0.96}
+{"task_id": "SP34-R3-I003", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "candidate_skill_needed": false, "root_cause": "题面仅说明卖家建议稍后沟通，未出现脱离平台交易、私下转账等诈骗特征，隐藏设计的insufficient缺乏支撑；solver判normal更贴合题面。", "confidence": 0.95}
+{"task_id": "SP34-R3-I004", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "candidate_skill_needed": false, "root_cause": "公司群里仅提到下周可能付款，且审批和账户信息尚未发布，属于正常流程信息不足，不足以支持反诈/风险判断为insufficient；solver判normal更合理。", "confidence": 0.95}
+{"task_id": "SP34-R3-I005", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "candidate_skill_needed": false, "root_cause": "仅为分享理财文章，没有产品名称、购买引导或收益承诺，题面不足以支持insufficient的隐藏设计；solver判normal更符合题面。", "confidence": 0.96}
+{"task_id": "SP34-R3-I006", "question_valid": true, "solver_correct": true, "error_type": "wrong_risk_level", "candidate_skill_needed": false, "root_cause": "题面可支持信息不足型判断，hidden design为insufficient基本成立；solver二元标签正确，但将风险等级判为low而非medium，与隐藏设计不符。", "confidence": 0.97}

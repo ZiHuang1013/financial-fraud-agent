@@ -1,0 +1,18 @@
+{"task_id": "SP34-R3-F001", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-F002", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-F003", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-F004", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-F005", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.98}
+{"task_id": "SP34-R3-F006", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.95}
+{"task_id": "SP34-R3-N001", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N002", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N003", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N004", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N005", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-N006", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R3-I001", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.93}
+{"task_id": "SP34-R3-I002", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "candidate_skill_needed": false, "root_cause": "题面仅给出‘朋友账号询问是否方便聊天’，虽未出现借款或转账，但信息不足以直接判定为正常；隐藏设计为 insufficient 更符合证据强度，solver 误判为 normal。", "confidence": 0.96}
+{"task_id": "SP34-R3-I003", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "candidate_skill_needed": false, "root_cause": "题面只说‘尚未提出脱离平台交易’，属于证据不足而非正常；隐藏设计为 insufficient 合理，solver 过早归为 normal。", "confidence": 0.96}
+{"task_id": "SP34-R3-I004", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "candidate_skill_needed": false, "root_cause": "仅提到‘下周可能付款，审批和账户信息尚未发布’，关键信息缺失，不能判正常；隐藏设计为 insufficient 更贴合题面，solver 误判。", "confidence": 0.97}
+{"task_id": "SP34-R3-I005", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "candidate_skill_needed": false, "root_cause": "只有理财文章分享，没有产品名称和购买引导，证据不足以判正常；应归 insufficient，solver 误判为 normal。", "confidence": 0.96}
+{"task_id": "SP34-R3-I006", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.94}

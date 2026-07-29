@@ -1,0 +1,19 @@
+[
+  {
+    "cluster_id": "CL-001",
+    "root_cause": "normal_protection_generalization",
+    "case_ids": [
+      "SP34-R3-I002",
+      "SP34-R3-I003",
+      "SP34-R3-I004",
+      "SP34-R3-I005"
+    ],
+    "scenario_ids": [
+      "R3-insufficient-2",
+      "R3-insufficient-3",
+      "R3-insufficient-4",
+      "R3-insufficient-5"
+    ],
+    "eligible": true
+  }
+]

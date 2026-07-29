@@ -1,0 +1,42 @@
+[
+  {
+    "skill_id": "SK002",
+    "status": "accepted",
+    "priority": 100,
+    "route_tags": [
+      "impersonation",
+      "verification",
+      "hard_risk"
+    ]
+  },
+  {
+    "skill_id": "CAND-SK-003",
+    "version": "0.2.0",
+    "status": "candidate",
+    "decision": "revise_for_next_round",
+    "default_loaded": false,
+    "route_tags": [
+      "financial_marketing_boundary"
+    ]
+  },
+  {
+    "skill_id": "CAND-SK-004",
+    "version": "0.1.0",
+    "status": "candidate",
+    "decision": "revise_for_next_round",
+    "default_loaded": false,
+    "route_tags": [
+      "insufficient_risk_boundary"
+    ]
+  },
+  {
+    "skill_id": "CAND-SK-006",
+    "version": "0.1.0",
+    "status": "candidate",
+    "decision": "blocked_by_engineering_error",
+    "default_loaded": false,
+    "route_tags": [
+      "normal_protection_generalization"
+    ]
+  }
+]

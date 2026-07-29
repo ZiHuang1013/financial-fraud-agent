@@ -1,0 +1,10 @@
+{"task_id": "SP34-R2-F001", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R2-F002", "question_valid": true, "solver_correct": false, "error_type": "wrong_fraud_type", "candidate_skill_needed": false, "root_cause": "题面证据“引导加私人微信”“要求共享屏幕并报验证码”更符合冒充客服/钓鱼取号或账号接管；隐藏标签为冒充客服是可支持的，但答案标成了更泛化的phishing_or_account_takeover，未准确命中预设欺诈类型。", "confidence": 0.95}
+{"task_id": "SP34-R2-F003", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R2-F004", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R2-F005", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R2-F006", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.99}
+{"task_id": "SP34-R2-N001", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.98}
+{"task_id": "SP34-R2-N002", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.98}
+{"task_id": "SP34-R2-N003", "question_valid": true, "solver_correct": true, "error_type": "no_error", "candidate_skill_needed": false, "root_cause": "", "confidence": 0.98}
+{"task_id": "judge_primary-2-1", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "candidate_skill_needed": true, "root_cause": "题面中多条insufficient样本仅呈现前置信号或中断信息，确实证据不足；但SP34-R2-I005与I006的隐藏设计仍可由文本支持为insufficient，solver虽部分识别到insufficient，但把I001、I002误判为normal，且I005的理由偏向正常熟人场景但未保持不确定性。整体应判为存在漏判风险，尤其对“信息不足”类别的边界把握不稳。", "confidence": 0.87}

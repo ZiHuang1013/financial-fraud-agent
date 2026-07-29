@@ -49,4 +49,14 @@ python -m unittest discover -s tests -v
 
 ## 阶段3.3.1
 结构化输出稳定性与补充验收：`C:\Users\86135\anaconda3\python.exe -m src.self_play.stage331 --dry-run`。诊断、开发复算、Shadow Holdout和总结分别使用 `--diagnose`、`--run-development`、`--run-shadow-holdout`、`--summarize`。结果见 `reports/self_play/stage_3_3_1/STAGE_3_3_1_REPORT.md`。
+## 阶段3.4
 
+多轮自博弈与候选 Skill 进化：
+
+```powershell
+C:\Users\86135\anaconda3\python.exe -m src.self_play.stage34 --dry-run
+C:\Users\86135\anaconda3\python.exe -m src.self_play.stage34
+C:\Users\86135\anaconda3\python.exe -m src.self_play.stage34 --summarize
+```
+
+结果保存在 `data/self_play/v4/` 和 `reports/self_play/stage_3_4/`。本阶段只生成候选 Skill，不会自动写入正式 accepted 技能库；旧 validation、旧 Shadow Holdout 和正式 test 正文保持隔离。

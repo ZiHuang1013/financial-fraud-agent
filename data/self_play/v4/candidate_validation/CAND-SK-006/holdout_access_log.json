@@ -1,0 +1,10 @@
+{
+  "opened_after_development_gate": true,
+  "access_attempts": 2,
+  "successful_model_accesses": 1,
+  "second_attempt_api_failures": 2,
+  "protocol_valid": false,
+  "old_validation_accessed": false,
+  "old_shadow_holdout_accessed": false,
+  "test_body_accessed": false
+}

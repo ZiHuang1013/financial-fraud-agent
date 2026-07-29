@@ -1,0 +1,19 @@
+[
+  {
+    "cluster_id": "CL-001",
+    "root_cause": "insufficient_risk_boundary",
+    "case_ids": [
+      "SP34-R1-F006",
+      "SP34-R1-I001",
+      "SP34-R1-I003",
+      "SP34-R1-I004"
+    ],
+    "scenario_ids": [
+      "R1-fraud-6",
+      "R1-insufficient-1",
+      "R1-insufficient-3",
+      "R1-insufficient-4"
+    ],
+    "eligible": true
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "round_id": 1,
+  "focus": "insufficient_risk_boundary",
+  "why": "区分信息不足和已有硬风险，避免把信息不足等同低风险",
+  "count": 18,
+  "labels": {
+    "fraud": 6,
+    "normal": 6,
+    "insufficient": 6
+  }
+}

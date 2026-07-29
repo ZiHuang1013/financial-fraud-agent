@@ -1,0 +1,1 @@
+{"task_id": "SP34-R2-F002", "round_id": 2, "scenario_id": "R2-fraud-2", "target_weakness": "multi_turn_escalation", "expected": "fraud", "predicted": "fraud", "error_type": "wrong_fraud_type", "root_cause": "题面证据“引导加私人微信”“要求共享屏幕并报验证码”更符合冒充客服/钓鱼取号或账号接管；隐藏标签为冒充客服是可支持的，但答案标成了更泛化的phishing_or_account_takeover，未准确命中预设欺诈类型。", "double_checked": true}

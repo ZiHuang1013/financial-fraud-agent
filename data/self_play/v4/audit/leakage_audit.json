@@ -1,0 +1,9 @@
+{
+  "unique_case_ids": true,
+  "exact_duplicates": 0,
+  "near_duplicates": [],
+  "pii_detected": false,
+  "old_validation_accessed": false,
+  "old_shadow_holdout_accessed": false,
+  "test_body_accessed": false
+}

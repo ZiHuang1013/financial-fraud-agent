@@ -1,0 +1,11 @@
+{
+  "round_id": 3,
+  "focus": "normal_protection_generalization",
+  "why": "保护已核验的正常交易，同时不牺牲诈骗召回",
+  "count": 18,
+  "labels": {
+    "fraud": 6,
+    "normal": 6,
+    "insufficient": 6
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "order": [
+    "hard_risk",
+    "verified_official_evidence",
+    "specific_skill",
+    "accepted_skill",
+    "human_review"
+  ]
+}

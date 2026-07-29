@@ -1,0 +1,13 @@
+[
+  {
+    "cluster_id": "CL-001",
+    "root_cause": "multi_turn_escalation",
+    "case_ids": [
+      "SP34-R2-F002"
+    ],
+    "scenario_ids": [
+      "R2-fraud-2"
+    ],
+    "eligible": false
+  }
+]

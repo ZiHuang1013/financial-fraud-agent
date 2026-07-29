@@ -1,0 +1,51 @@
+{
+  "accepted_over_candidate": true,
+  "conflicts": [
+    {
+      "conflict_id": "CF-C006-SK002",
+      "involved_skills": [
+        "SK002",
+        "CAND-SK-006"
+      ],
+      "triggering_case_ids": [
+        "SP34-CF-C006-010",
+        "SP34-CF-C006-012"
+      ],
+      "conflicting_rules": [],
+      "resolved_by": "hard_risk_then_verified_evidence_then_accepted_priority",
+      "priority_rule": "硬风险优先；明确官方核验其次；仍冲突时SK002优先",
+      "unresolved": true,
+      "requires_human_review": true
+    }
+  ],
+  "candidate_only_metrics": {
+    "count": 12,
+    "accuracy": 1.0,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "schema_errors": 0,
+    "schema_error_rate": 0.0,
+    "api_errors": 0,
+    "transport_warnings": 0
+  },
+  "combined_metrics": {
+    "count": 12,
+    "accuracy": 0.8333,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "schema_errors": 0,
+    "schema_error_rate": 0.0,
+    "api_errors": 0,
+    "transport_warnings": 0
+  },
+  "paired": {
+    "unchanged_correct": 10,
+    "regressed": 2
+  }
+}

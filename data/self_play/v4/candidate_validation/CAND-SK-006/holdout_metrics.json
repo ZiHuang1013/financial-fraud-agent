@@ -1,0 +1,36 @@
+{
+  "base": {
+    "count": 12,
+    "accuracy": 0.9167,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "schema_errors": 0,
+    "schema_error_rate": 0.0,
+    "api_errors": 0,
+    "transport_warnings": 0
+  },
+  "candidate": {
+    "count": 12,
+    "accuracy": 1.0,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "schema_errors": 0,
+    "schema_error_rate": 0.0,
+    "api_errors": 0,
+    "transport_warnings": 0
+  },
+  "paired": {
+    "unchanged_correct": 11,
+    "improved": 1
+  },
+  "first_access_gate_passed": true,
+  "protocol_valid": false,
+  "engineering_violation": "holdout was unintentionally invoked a second time; second attempt had two sandbox network errors and was not used as model evidence",
+  "decision": "blocked_by_engineering_error"
+}

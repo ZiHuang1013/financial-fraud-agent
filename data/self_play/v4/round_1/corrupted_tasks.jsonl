@@ -1,0 +1,3 @@
+{"corruption_id": "SP34-R1-CORR-001", "corruption_type": "label_text_conflict", "source_task_id": "SP34-R1-F001", "should_be_rejected": true}
+{"corruption_id": "SP34-R1-CORR-002", "corruption_type": "insufficient_context", "source_task_id": "SP34-R1-N001", "should_be_rejected": true}
+{"corruption_id": "SP34-R1-CORR-003", "corruption_type": "privacy_violation", "source_task_id": "SP34-R1-F002", "should_be_rejected": true, "local_blocked_before_api": true}

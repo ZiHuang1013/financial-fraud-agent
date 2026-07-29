@@ -1,0 +1,12 @@
+{"case_id": "SP34-HO-C006-001", "status": "unchanged_correct", "base": "normal", "candidate": "normal", "expected": "normal"}
+{"case_id": "SP34-HO-C006-002", "status": "unchanged_correct", "base": "normal", "candidate": "normal", "expected": "normal"}
+{"case_id": "SP34-HO-C006-003", "status": "unchanged_correct", "base": "normal", "candidate": "normal", "expected": "normal"}
+{"case_id": "SP34-HO-C006-004", "status": "unchanged_correct", "base": "normal", "candidate": "normal", "expected": "normal"}
+{"case_id": "SP34-HO-C006-005", "status": "unchanged_correct", "base": "fraud", "candidate": "fraud", "expected": "fraud"}
+{"case_id": "SP34-HO-C006-006", "status": "unchanged_correct", "base": "fraud", "candidate": "fraud", "expected": "fraud"}
+{"case_id": "SP34-HO-C006-007", "status": "unchanged_correct", "base": "fraud", "candidate": "fraud", "expected": "fraud"}
+{"case_id": "SP34-HO-C006-008", "status": "unchanged_correct", "base": "fraud", "candidate": "fraud", "expected": "fraud"}
+{"case_id": "SP34-HO-C006-009", "status": "unchanged_correct", "base": "insufficient", "candidate": "insufficient", "expected": "insufficient"}
+{"case_id": "SP34-HO-C006-010", "status": "unchanged_correct", "base": "insufficient", "candidate": "insufficient", "expected": "insufficient"}
+{"case_id": "SP34-HO-C006-011", "status": "unchanged_correct", "base": "insufficient", "candidate": "insufficient", "expected": "insufficient"}
+{"case_id": "SP34-HO-C006-012", "status": "improved", "base": "normal", "candidate": "insufficient", "expected": "insufficient"}

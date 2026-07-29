@@ -1,0 +1,35 @@
+{
+  "base": {
+    "count": 18,
+    "accuracy": 0.7778,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "schema_errors": 0,
+    "schema_error_rate": 0.0,
+    "api_errors": 0,
+    "transport_warnings": 0
+  },
+  "candidate": {
+    "count": 18,
+    "accuracy": 1.0,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positives": 0,
+    "fraud_false_negatives": 0,
+    "schema_errors": 0,
+    "schema_error_rate": 0.0,
+    "api_errors": 0,
+    "transport_warnings": 0
+  },
+  "paired": {
+    "unchanged_correct": 14,
+    "improved": 4
+  },
+  "source_fixed": 4,
+  "source_total": 4,
+  "gate_passed": true
+}

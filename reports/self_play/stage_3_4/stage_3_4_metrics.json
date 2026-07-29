@@ -1,0 +1,189 @@
+{
+  "experiment": "stage_3_4",
+  "started_at": "2026-07-27T23:26:17+0800",
+  "completed_at": "2026-07-27T23:37:30+0800",
+  "rounds": [
+    {
+      "round_id": 1,
+      "task_count": 18,
+      "labels": {
+        "fraud": 6,
+        "normal": 6,
+        "insufficient": 6
+      },
+      "corruptions": 3,
+      "corruptions_rejected": 3,
+      "base_metrics": {
+        "count": 18,
+        "accuracy": 0.7778,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "fraud_f1": 1.0,
+        "normal_false_positives": 0,
+        "fraud_false_negatives": 0,
+        "schema_errors": 0,
+        "schema_error_rate": 0.0,
+        "api_errors": 0,
+        "transport_warnings": 0
+      },
+      "accepted_metrics": {
+        "count": 18,
+        "accuracy": 0.7778,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "fraud_f1": 1.0,
+        "normal_false_positives": 0,
+        "fraud_false_negatives": 0,
+        "schema_errors": 0,
+        "schema_error_rate": 0.0,
+        "api_errors": 0,
+        "transport_warnings": 0
+      },
+      "confirmed_failures": 4,
+      "clusters": 1,
+      "eligible_clusters": 1,
+      "candidates": [
+        "CAND-SK-004"
+      ]
+    },
+    {
+      "round_id": 2,
+      "task_count": 18,
+      "labels": {
+        "fraud": 6,
+        "normal": 6,
+        "insufficient": 6
+      },
+      "corruptions": 3,
+      "corruptions_rejected": 3,
+      "base_metrics": {
+        "count": 18,
+        "accuracy": 0.8889,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "fraud_f1": 1.0,
+        "normal_false_positives": 0,
+        "fraud_false_negatives": 0,
+        "schema_errors": 0,
+        "schema_error_rate": 0.0,
+        "api_errors": 0,
+        "transport_warnings": 0
+      },
+      "accepted_metrics": {
+        "count": 18,
+        "accuracy": 0.6667,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "fraud_f1": 1.0,
+        "normal_false_positives": 0,
+        "fraud_false_negatives": 0,
+        "schema_errors": 0,
+        "schema_error_rate": 0.0,
+        "api_errors": 0,
+        "transport_warnings": 0
+      },
+      "confirmed_failures": 1,
+      "clusters": 1,
+      "eligible_clusters": 0,
+      "candidates": []
+    },
+    {
+      "round_id": 3,
+      "task_count": 18,
+      "labels": {
+        "fraud": 6,
+        "normal": 6,
+        "insufficient": 6
+      },
+      "corruptions": 3,
+      "corruptions_rejected": 3,
+      "base_metrics": {
+        "count": 18,
+        "accuracy": 0.7778,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "fraud_f1": 1.0,
+        "normal_false_positives": 0,
+        "fraud_false_negatives": 0,
+        "schema_errors": 0,
+        "schema_error_rate": 0.0,
+        "api_errors": 0,
+        "transport_warnings": 0
+      },
+      "accepted_metrics": {
+        "count": 18,
+        "accuracy": 0.6667,
+        "fraud_precision": 1.0,
+        "fraud_recall": 1.0,
+        "fraud_f1": 1.0,
+        "normal_false_positives": 0,
+        "fraud_false_negatives": 0,
+        "schema_errors": 0,
+        "schema_error_rate": 0.0,
+        "api_errors": 0,
+        "transport_warnings": 0
+      },
+      "confirmed_failures": 4,
+      "clusters": 1,
+      "eligible_clusters": 1,
+      "candidates": [
+        "CAND-SK-006"
+      ]
+    }
+  ],
+  "total_tasks": 54,
+  "confirmed_failures": 9,
+  "failure_clusters": 3,
+  "candidate_count": 2,
+  "candidate_results": [
+    {
+      "skill_id": "CAND-SK-004",
+      "development_gate_passed": false,
+      "holdout_accessed": false,
+      "decision": "revise_for_next_round"
+    },
+    {
+      "skill_id": "CAND-SK-006",
+      "development_gate_passed": true,
+      "holdout_accessed": true,
+      "decision": "blocked_by_engineering_error",
+      "holdout_gate_passed": true,
+      "holdout_protocol_valid": false
+    }
+  ],
+  "cand_sk003_status": "candidate_revise_for_next_round",
+  "accepted_skills": [
+    "SK002"
+  ],
+  "automatic_acceptance": false,
+  "cost_latency": {
+    "api_calls": 46,
+    "api_failures": 2,
+    "input_tokens": 49386,
+    "output_tokens": 57111,
+    "cost_yuan": 0.683367,
+    "average_latency_ms": 18235.7
+  },
+  "old_validation_accessed": false,
+  "old_shadow_holdout_accessed": false,
+  "test_body_accessed": false,
+  "ready_for_stage_3_5": false,
+  "candidate_holdout_count": 12,
+  "conflict_audit": {
+    "candidate": "CAND-SK-006",
+    "probe_count": 12,
+    "systematic_conflict": true,
+    "paired": {
+      "unchanged_correct": 10,
+      "regressed": 2
+    }
+  },
+  "engineering_incidents": [
+    {
+      "incident_id": "ENG-3.4-001",
+      "scope": "CAND-SK-006 holdout",
+      "impact": "second access attempt invalidated strict one-time protocol; first successful predictions preserved; candidate not promoted",
+      "api_failures": 2
+    }
+  ]
+}
