@@ -1,0 +1,7 @@
+{
+  "formal_test_body_accessed": false,
+  "old_validation_executed": false,
+  "old_shadow_holdout_executed": false,
+  "cand_sk006_holdout_executed": false,
+  "external_api_calls": 0
+}

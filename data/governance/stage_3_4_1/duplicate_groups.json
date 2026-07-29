@@ -1,0 +1,6 @@
+{
+  "method": "sha256 exact match plus SequenceMatcher >= 0.93",
+  "automatic_deletion": false,
+  "exact_duplicate_groups": [],
+  "near_duplicate_pairs": []
+}

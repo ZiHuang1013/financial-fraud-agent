@@ -1,0 +1,11 @@
+{
+  "traceable_source_metadata": 160,
+  "source_types": {
+    "real_case_reconstructed": 40,
+    "synthetic": 62,
+    "manual_constructed": 16,
+    "normal_official_process": 56
+  },
+  "human_gold_confirmed": 0,
+  "note": "来源可追溯不等于案例文本是官方原文；40条为权威来源事实重写。"
+}

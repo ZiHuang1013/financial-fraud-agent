@@ -1,0 +1,15 @@
+{
+  "clusters": [
+    {
+      "root_cause": "SK002把缺少决定性证据的案例过早判为normal或fraud",
+      "case_ids": [
+        "SP34-R2-I003",
+        "SP34-R2-I004",
+        "SP34-R2-I005",
+        "SP34-R2-I006",
+        "SP34-R3-I001",
+        "SP34-R3-I006"
+      ]
+    }
+  ]
+}

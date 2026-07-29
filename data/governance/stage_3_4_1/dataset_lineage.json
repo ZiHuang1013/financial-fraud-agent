@@ -1,0 +1,51 @@
+{
+  "nodes": [
+    {
+      "id": "dataset_v0_1",
+      "path": "data/processed/*.jsonl",
+      "count": 200,
+      "meaning": "初始数据，包含120 dev、40 validation、40 sealed test"
+    },
+    {
+      "id": "dual_ai_review",
+      "path": "data/reviews/ai_dual_review/",
+      "count": 174,
+      "meaning": "160个非test案例加14个SK002专项案例的双模型预审核"
+    },
+    {
+      "id": "five_model_pilot",
+      "path": "data/reviews/five_model_pilot/pilot_subset.jsonl",
+      "count": 50,
+      "meaning": "从174条中选出的质量门控子集"
+    },
+    {
+      "id": "silver_final_174",
+      "path": "data/reviews/five_model_pilot/silver_final_174.jsonl",
+      "count": 174,
+      "meaning": "124条双模型一致裁决加50条五模型多数投票"
+    }
+  ],
+  "edges": [
+    {
+      "from": "dataset_v0_1",
+      "to": "dual_ai_review",
+      "operation": "exclude sealed test; add SK002 specialty cases"
+    },
+    {
+      "from": "dual_ai_review",
+      "to": "five_model_pilot",
+      "operation": "select disputes plus easy/hard controls"
+    },
+    {
+      "from": "dual_ai_review",
+      "to": "silver_final_174",
+      "operation": "keep 124 dual-model cases"
+    },
+    {
+      "from": "five_model_pilot",
+      "to": "silver_final_174",
+      "operation": "adjudicate 50 cases by five-model plurality"
+    }
+  ],
+  "sealed_test_body_read_in_stage341": false
+}

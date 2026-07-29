@@ -1,0 +1,152 @@
+{
+  "stage": "3.4.1",
+  "status": "completed",
+  "canonical_cases": 174,
+  "external_api_calls": 0,
+  "formal_test_body_accessed": false,
+  "old_validation_executed": false,
+  "old_shadow_holdout_executed": false,
+  "cand_sk006_holdout_executed": false,
+  "new_or_promoted_skills": 0,
+  "inventory": {
+    "canonical_source": "data/reviews/five_model_pilot/silver_final_174.jsonl",
+    "canonical_case_count": 174,
+    "unique_case_ids": 174,
+    "text_exact_duplicates": 0,
+    "near_duplicate_pairs": 0,
+    "labels": {
+      "fraud": 97,
+      "insufficient": 18,
+      "normal": 59
+    },
+    "fraud_types": {
+      "phishing_or_account_takeover": 11,
+      "ai_impersonation": 11,
+      "fake_investment": 12,
+      "ticket_game_virtual_goods": 34,
+      "loan_or_credit": 11,
+      "impersonated_customer_service": 12,
+      "insufficient": 18,
+      "normal": 59,
+      "impersonated_acquaintance_or_leader": 6
+    },
+    "source_types": {
+      "real_case_reconstructed": 40,
+      "synthetic": 62,
+      "manual_constructed": 16,
+      "normal_official_process": 56
+    },
+    "authenticity_levels": {
+      "C": 40,
+      "D": 134
+    },
+    "human_review_status": {
+      "pending": 140,
+      "disputed": 34
+    },
+    "recommended_splits": {
+      "skill_discovery": 94,
+      "needs_review": 34,
+      "development": 46
+    },
+    "traceable_source_metadata": 160,
+    "human_gold_confirmed": 0,
+    "sealed_evaluation_eligible_now": 0,
+    "historical_numbers": {
+      "200": "第一版完整数据：110 fraud、70 normal、20 insufficient，含40条封存test。",
+      "174": "排除40条封存test后，以160条dev/validation与14条SK002专项案例的并集形成银标签数据。",
+      "50_pilot": "五模型多数投票质量门控子集；不是总数据量。",
+      "50_v1": "更早的独立人工合成V1工程数据；与五模型50条pilot不是同一概念。",
+      "176": "当前仓库没有找到可审计的176条版本或报告，不能确认；视为历史口头记录/计数误差，不能作为数据版本。"
+    }
+  },
+  "split": {
+    "counts": {
+      "skill_discovery": 94,
+      "needs_review": 34,
+      "development": 46
+    },
+    "policy": "history-aware; no fixed-ratio override",
+    "sealed_evaluation_warning": "当前174条均不建议作为新的独立封存评估集。"
+  },
+  "sk002": {
+    "total": 54,
+    "counts": {
+      "unchanged_correct": 38,
+      "unchanged_wrong": 10,
+      "regressed": 6
+    },
+    "by_label": {
+      "fraud": {
+        "unchanged_correct": 18
+      },
+      "normal": {
+        "unchanged_correct": 18
+      },
+      "insufficient": {
+        "unchanged_wrong": 10,
+        "unchanged_correct": 2,
+        "regressed": 6
+      }
+    },
+    "by_round": {
+      "1": {
+        "unchanged_correct": 14,
+        "unchanged_wrong": 4
+      },
+      "2": {
+        "unchanged_correct": 12,
+        "unchanged_wrong": 2,
+        "regressed": 4
+      },
+      "3": {
+        "unchanged_correct": 12,
+        "regressed": 2,
+        "unchanged_wrong": 4
+      }
+    },
+    "by_probe": {
+      "easy": {
+        "unchanged_correct": 19,
+        "unchanged_wrong": 5,
+        "regressed": 3
+      },
+      "hard": {
+        "unchanged_correct": 19,
+        "unchanged_wrong": 5,
+        "regressed": 3
+      }
+    },
+    "transitions": {
+      "fraud->fraud": 18,
+      "normal->normal": 28,
+      "insufficient->insufficient": 2,
+      "insufficient->normal": 6
+    },
+    "changed_answer_count": 6,
+    "changed_answer_rate": 0.1111,
+    "base_accuracy": 0.8148,
+    "sk002_accuracy": 0.7037,
+    "base_type_accuracy": 0.7778,
+    "sk002_type_accuracy": 0.7037,
+    "base_risk_accuracy": 0.7407,
+    "sk002_risk_accuracy": 0.6852,
+    "api_or_schema_errors": 0,
+    "recommended_activation": [
+      "冒充熟人、领导、同事、亲友且身份真实性存在疑点",
+      "身份异常与紧急转账、陌生收款主体组合出现",
+      "阻止独立核验，或索要验证码、卡密、远程控制、共享屏幕"
+    ],
+    "recommended_exclusion": [
+      "普通客服退款、投资、贷款、票务等无熟人或领导冒充特征的场景",
+      "已经通过官方渠道独立核验且没有硬风险的正常流程",
+      "只有初步接触、尚无资金或敏感操作的信息不足场景"
+    ],
+    "recommendation": "保持SK002文件不变，但停止无条件注入，未来交给Router限域激活。"
+  },
+  "holdout": {
+    "access_state": "blocked",
+    "access_attempt_count": 2,
+    "protocol_valid": false
+  }
+}

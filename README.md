@@ -60,3 +60,14 @@ C:\Users\86135\anaconda3\python.exe -m src.self_play.stage34 --summarize
 ```
 
 结果保存在 `data/self_play/v4/` 和 `reports/self_play/stage_3_4/`。本阶段只生成候选 Skill，不会自动写入正式 accepted 技能库；旧 validation、旧 Shadow Holdout 和正式 test 正文保持隔离。
+## 阶段3.4.1
+
+数据履历治理、Holdout隔离加固和SK002专项诊断全部使用本地已有结果，不调用外部API：
+
+```powershell
+C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage341 --dry-run
+C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage341
+C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage341 --summarize
+```
+
+逐条数据履历位于 `data/governance/stage_3_4_1/`，报告位于 `reports/self_play/stage_3_4_1/`。该阶段不会重新运行旧validation、旧Holdout或正式test，也不会创建或晋升新Skill。
