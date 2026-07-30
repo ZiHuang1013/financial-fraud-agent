@@ -1,0 +1,21 @@
+{
+  "input_cases": 150,
+  "base_solver_calls": 25,
+  "sk002_solver_calls": 5,
+  "primary_judge_calls_max": 19,
+  "secondary_judge_calls_max": 19,
+  "adjudicator_calls_max": 19,
+  "maximum_calls": 87,
+  "batch_size_solver": 6,
+  "batch_size_judge": 8,
+  "concurrency": 4,
+  "retry_limit": 3,
+  "estimated_tokens_upper": 650000,
+  "estimated_cost_upper_yuan": 6.5,
+  "budget_yuan": 8.0,
+  "estimated_minutes": "8-25",
+  "cache_resume": true,
+  "formal_test_reads": 0,
+  "old_validation_reads": 0,
+  "old_holdout_reads": 0
+}

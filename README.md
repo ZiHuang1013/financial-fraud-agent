@@ -83,3 +83,16 @@ C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage342 --summarize
 ```
 
 结果位于 `data/governance/stage_3_4_2/`，报告位于 `reports/self_play/stage_3_4_2/`。数据仅允许用于技能发现、错误暴露和聚类，禁止作为正式测试集或对外性能基准。本阶段不修改、创建或晋升任何Skill。
+
+## 阶段3.4.3
+
+使用3.4.2接受的150条技能发现数据运行Base Solver，并在课程D进行SK002对照；疑似错误经双Judge确认后聚类：
+
+```powershell
+C:\Users\86135\anaconda3\python.exe -m src.self_play.stage343 --dry-run
+C:\Users\86135\anaconda3\python.exe -m src.self_play.stage343 --run-all
+C:\Users\86135\anaconda3\python.exe -m src.self_play.stage343 --resume
+C:\Users\86135\anaconda3\python.exe -m src.self_play.stage343 --summarize
+```
+
+结果位于 `data/self_play/v5/stage_3_4_3/`，报告位于 `reports/self_play/stage_3_4_3/`。本阶段只形成错误簇和候选Skill方向，不创建或晋升正式Skill。

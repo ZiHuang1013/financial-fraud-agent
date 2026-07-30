@@ -1,0 +1,21 @@
+{
+  "input_path": "data\\governance\\stage_3_4_2\\accepted_skill_discovery_cases.jsonl",
+  "count": 150,
+  "sha256": "4a4454a5c4ac591d4f78418fc05c30d3b4e7a06182d2eef2d8735f1b72a9e500",
+  "unique_case_ids": true,
+  "curricula": {
+    "A": 30,
+    "B": 30,
+    "C": 30,
+    "D": 30,
+    "E": 30
+  },
+  "labels": {
+    "fraud": 50,
+    "normal": 50,
+    "insufficient": 50
+  },
+  "disputed_overlap": 0,
+  "rejected_overlap": 0,
+  "validation_errors": []
+}

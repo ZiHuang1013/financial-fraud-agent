@@ -1,0 +1,12 @@
+{
+  "read_files": [
+    "data\\governance\\stage_3_4_2\\accepted_skill_discovery_cases.jsonl",
+    "data\\governance\\stage_3_4_2\\disputed_cases.jsonl",
+    "data\\governance\\stage_3_4_2\\rejected_cases.jsonl",
+    "data\\skills\\SK002_v2.json"
+  ],
+  "formal_test_read": false,
+  "old_validation_read_or_run": false,
+  "old_shadow_holdout_read": false,
+  "cand_sk006_holdout_read": false
+}

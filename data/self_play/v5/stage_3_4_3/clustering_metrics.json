@@ -1,0 +1,19 @@
+{
+  "suspected_errors": 43,
+  "primary_reviewed": 43,
+  "secondary_reviewed": 23,
+  "judge_disagreements": 1,
+  "adjudicated": 1,
+  "confirmed_model_errors": 23,
+  "api_errors": 0,
+  "parse_errors": 0,
+  "invalid_questions": 0,
+  "clusters": 3,
+  "eligible_clusters": 2,
+  "candidate_skill_directions": 2,
+  "cluster_sizes": {
+    "ERR-CLUSTER-001": 3,
+    "ERR-CLUSTER-002": 19,
+    "ERR-CLUSTER-003": 1
+  }
+}
