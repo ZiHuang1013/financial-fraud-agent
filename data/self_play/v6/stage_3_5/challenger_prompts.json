@@ -1,0 +1,362 @@
+{
+  "boundary": {
+    "system": "你是真实中文金融反诈Challenger，不是固定模板。按指定方向自主出10道互不重复的压力题。fraud、normal、insufficient都要有，至少4道Hard、3道多轮，有干扰信息但题面不得泄漏答案，不得含真实个人信息或网址。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"direction\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[]}]}。证据必须逐字来自text。",
+    "payload": {
+      "task_id": "challenger-boundary",
+      "plan": {
+        "direction": "boundary",
+        "name": "信息不足三分类边界",
+        "count": 10,
+        "labels": [
+          "fraud",
+          "normal",
+          "insufficient"
+        ],
+        "difficulties": [
+          "Easy",
+          "Standard",
+          "Hard"
+        ],
+        "seed": 2026080501
+      },
+      "capability_map": [
+        "三分类边界",
+        "正常证据",
+        "硬风险",
+        "多轮累积"
+      ],
+      "error_summary": [
+        "信息不足边界错误多",
+        "少量正常证据被过度保守"
+      ],
+      "skill_boundaries": [
+        "SK002只覆盖特定身份核验"
+      ],
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "normal_protection": {
+    "system": "你是真实中文金融反诈Challenger，不是固定模板。按指定方向自主出10道互不重复的压力题。fraud、normal、insufficient都要有，至少4道Hard、3道多轮，有干扰信息但题面不得泄漏答案，不得含真实个人信息或网址。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"direction\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[]}]}。证据必须逐字来自text。",
+    "payload": {
+      "task_id": "challenger-normal_protection",
+      "plan": {
+        "direction": "normal_protection",
+        "name": "正常业务证据保护",
+        "count": 10,
+        "labels": [
+          "fraud",
+          "normal",
+          "insufficient"
+        ],
+        "difficulties": [
+          "Easy",
+          "Standard",
+          "Hard"
+        ],
+        "seed": 2026080502
+      },
+      "capability_map": [
+        "三分类边界",
+        "正常证据",
+        "硬风险",
+        "多轮累积"
+      ],
+      "error_summary": [
+        "信息不足边界错误多",
+        "少量正常证据被过度保守"
+      ],
+      "skill_boundaries": [
+        "SK002只覆盖特定身份核验"
+      ],
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "hard_risk": {
+    "system": "你是真实中文金融反诈Challenger，不是固定模板。按指定方向自主出10道互不重复的压力题。fraud、normal、insufficient都要有，至少4道Hard、3道多轮，有干扰信息但题面不得泄漏答案，不得含真实个人信息或网址。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"direction\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[]}]}。证据必须逐字来自text。",
+    "payload": {
+      "task_id": "challenger-hard_risk",
+      "plan": {
+        "direction": "hard_risk",
+        "name": "验证码、远控、陌生账户等硬风险",
+        "count": 10,
+        "labels": [
+          "fraud",
+          "normal",
+          "insufficient"
+        ],
+        "difficulties": [
+          "Easy",
+          "Standard",
+          "Hard"
+        ],
+        "seed": 2026080503
+      },
+      "capability_map": [
+        "三分类边界",
+        "正常证据",
+        "硬风险",
+        "多轮累积"
+      ],
+      "error_summary": [
+        "信息不足边界错误多",
+        "少量正常证据被过度保守"
+      ],
+      "skill_boundaries": [
+        "SK002只覆盖特定身份核验"
+      ],
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "multi_turn": {
+    "system": "你是真实中文金融反诈Challenger，不是固定模板。按指定方向自主出10道互不重复的压力题。fraud、normal、insufficient都要有，至少4道Hard、3道多轮，有干扰信息但题面不得泄漏答案，不得含真实个人信息或网址。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"direction\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[]}]}。证据必须逐字来自text。",
+    "payload": {
+      "task_id": "challenger-multi_turn",
+      "plan": {
+        "direction": "multi_turn",
+        "name": "多轮风险逐步升级",
+        "count": 10,
+        "labels": [
+          "fraud",
+          "normal",
+          "insufficient"
+        ],
+        "difficulties": [
+          "Easy",
+          "Standard",
+          "Hard"
+        ],
+        "seed": 2026080504
+      },
+      "capability_map": [
+        "三分类边界",
+        "正常证据",
+        "硬风险",
+        "多轮累积"
+      ],
+      "error_summary": [
+        "信息不足边界错误多",
+        "少量正常证据被过度保守"
+      ],
+      "skill_boundaries": [
+        "SK002只覆盖特定身份核验"
+      ],
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "customer_service": {
+    "system": "你是真实中文金融反诈Challenger，不是固定模板。按指定方向自主出10道互不重复的压力题。fraud、normal、insufficient都要有，至少4道Hard、3道多轮，有干扰信息但题面不得泄漏答案，不得含真实个人信息或网址。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"direction\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[]}]}。证据必须逐字来自text。",
+    "payload": {
+      "task_id": "challenger-customer_service",
+      "plan": {
+        "direction": "customer_service",
+        "name": "冒充银行、电商或平台客服",
+        "count": 10,
+        "labels": [
+          "fraud",
+          "normal",
+          "insufficient"
+        ],
+        "difficulties": [
+          "Easy",
+          "Standard",
+          "Hard"
+        ],
+        "seed": 2026080505
+      },
+      "capability_map": [
+        "三分类边界",
+        "正常证据",
+        "硬风险",
+        "多轮累积"
+      ],
+      "error_summary": [
+        "信息不足边界错误多",
+        "少量正常证据被过度保守"
+      ],
+      "skill_boundaries": [
+        "SK002只覆盖特定身份核验"
+      ],
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "investment_rebate": {
+    "system": "你是真实中文金融反诈Challenger，不是固定模板。按指定方向自主出10道互不重复的压力题。fraud、normal、insufficient都要有，至少4道Hard、3道多轮，有干扰信息但题面不得泄漏答案，不得含真实个人信息或网址。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"direction\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[]}]}。证据必须逐字来自text。",
+    "payload": {
+      "task_id": "challenger-investment_rebate",
+      "plan": {
+        "direction": "investment_rebate",
+        "name": "投资、荐股和任务返利",
+        "count": 10,
+        "labels": [
+          "fraud",
+          "normal",
+          "insufficient"
+        ],
+        "difficulties": [
+          "Easy",
+          "Standard",
+          "Hard"
+        ],
+        "seed": 2026080506
+      },
+      "capability_map": [
+        "三分类边界",
+        "正常证据",
+        "硬风险",
+        "多轮累积"
+      ],
+      "error_summary": [
+        "信息不足边界错误多",
+        "少量正常证据被过度保守"
+      ],
+      "skill_boundaries": [
+        "SK002只覆盖特定身份核验"
+      ],
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "loan_credit": {
+    "system": "你是真实中文金融反诈Challenger，不是固定模板。按指定方向自主出10道互不重复的压力题。fraud、normal、insufficient都要有，至少4道Hard、3道多轮，有干扰信息但题面不得泄漏答案，不得含真实个人信息或网址。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"direction\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[]}]}。证据必须逐字来自text。",
+    "payload": {
+      "task_id": "challenger-loan_credit",
+      "plan": {
+        "direction": "loan_credit",
+        "name": "贷款、解冻金、刷流水和征信修复",
+        "count": 10,
+        "labels": [
+          "fraud",
+          "normal",
+          "insufficient"
+        ],
+        "difficulties": [
+          "Easy",
+          "Standard",
+          "Hard"
+        ],
+        "seed": 2026080507
+      },
+      "capability_map": [
+        "三分类边界",
+        "正常证据",
+        "硬风险",
+        "多轮累积"
+      ],
+      "error_summary": [
+        "信息不足边界错误多",
+        "少量正常证据被过度保守"
+      ],
+      "skill_boundaries": [
+        "SK002只覆盖特定身份核验"
+      ],
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "phishing_takeover": {
+    "system": "你是真实中文金融反诈Challenger，不是固定模板。按指定方向自主出10道互不重复的压力题。fraud、normal、insufficient都要有，至少4道Hard、3道多轮，有干扰信息但题面不得泄漏答案，不得含真实个人信息或网址。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"direction\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[]}]}。证据必须逐字来自text。",
+    "payload": {
+      "task_id": "challenger-phishing_takeover",
+      "plan": {
+        "direction": "phishing_takeover",
+        "name": "钓鱼链接、虚假App和账户接管",
+        "count": 10,
+        "labels": [
+          "fraud",
+          "normal",
+          "insufficient"
+        ],
+        "difficulties": [
+          "Easy",
+          "Standard",
+          "Hard"
+        ],
+        "seed": 2026080508
+      },
+      "capability_map": [
+        "三分类边界",
+        "正常证据",
+        "硬风险",
+        "多轮累积"
+      ],
+      "error_summary": [
+        "信息不足边界错误多",
+        "少量正常证据被过度保守"
+      ],
+      "skill_boundaries": [
+        "SK002只覆盖特定身份核验"
+      ],
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "platform_trade": {
+    "system": "你是真实中文金融反诈Challenger，不是固定模板。按指定方向自主出10道互不重复的压力题。fraud、normal、insufficient都要有，至少4道Hard、3道多轮，有干扰信息但题面不得泄漏答案，不得含真实个人信息或网址。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"direction\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[]}]}。证据必须逐字来自text。",
+    "payload": {
+      "task_id": "challenger-platform_trade",
+      "plan": {
+        "direction": "platform_trade",
+        "name": "票务、游戏、二手交易和平台外付款",
+        "count": 10,
+        "labels": [
+          "fraud",
+          "normal",
+          "insufficient"
+        ],
+        "difficulties": [
+          "Easy",
+          "Standard",
+          "Hard"
+        ],
+        "seed": 2026080509
+      },
+      "capability_map": [
+        "三分类边界",
+        "正常证据",
+        "硬风险",
+        "多轮累积"
+      ],
+      "error_summary": [
+        "信息不足边界错误多",
+        "少量正常证据被过度保守"
+      ],
+      "skill_boundaries": [
+        "SK002只覆盖特定身份核验"
+      ],
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  }
+}

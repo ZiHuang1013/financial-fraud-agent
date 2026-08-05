@@ -1,0 +1,99 @@
+{"case_id": "S35-01-001", "passed": true, "reasons": []}
+{"case_id": "S35-01-002", "passed": true, "reasons": []}
+{"case_id": "S35-01-003", "passed": true, "reasons": []}
+{"case_id": "S35-01-004", "passed": true, "reasons": []}
+{"case_id": "S35-01-005", "passed": true, "reasons": []}
+{"case_id": "S35-01-006", "passed": true, "reasons": []}
+{"case_id": "S35-01-007", "passed": true, "reasons": []}
+{"case_id": "S35-01-008", "passed": true, "reasons": []}
+{"case_id": "S35-01-009", "passed": true, "reasons": []}
+{"case_id": "S35-01-010", "passed": true, "reasons": []}
+{"case_id": "S35-02-001", "passed": true, "reasons": []}
+{"case_id": "S35-02-002", "passed": true, "reasons": []}
+{"case_id": "S35-02-003", "passed": true, "reasons": []}
+{"case_id": "S35-02-004", "passed": true, "reasons": []}
+{"case_id": "S35-02-005", "passed": true, "reasons": []}
+{"case_id": "S35-02-006", "passed": true, "reasons": []}
+{"case_id": "S35-02-007", "passed": true, "reasons": []}
+{"case_id": "S35-02-008", "passed": true, "reasons": []}
+{"case_id": "S35-02-009", "passed": true, "reasons": []}
+{"case_id": "S35-02-010", "passed": false, "reasons": ["ungrounded_evidence"]}
+{"case_id": "S35-03-001", "passed": false, "reasons": ["ungrounded_evidence"]}
+{"case_id": "S35-03-002", "passed": true, "reasons": []}
+{"case_id": "S35-03-003", "passed": true, "reasons": []}
+{"case_id": "S35-03-004", "passed": true, "reasons": []}
+{"case_id": "S35-03-005", "passed": true, "reasons": []}
+{"case_id": "S35-03-006", "passed": false, "reasons": ["ungrounded_evidence"]}
+{"case_id": "S35-03-007", "passed": true, "reasons": []}
+{"case_id": "S35-03-008", "passed": true, "reasons": []}
+{"case_id": "S35-03-009", "passed": true, "reasons": []}
+{"case_id": "S35-03-010", "passed": true, "reasons": []}
+{"case_id": "S35-04-001", "passed": true, "reasons": []}
+{"case_id": "S35-04-002", "passed": true, "reasons": []}
+{"case_id": "S35-04-003", "passed": true, "reasons": []}
+{"case_id": "S35-04-004", "passed": true, "reasons": []}
+{"case_id": "S35-04-005", "passed": true, "reasons": []}
+{"case_id": "S35-04-006", "passed": true, "reasons": []}
+{"case_id": "S35-04-007", "passed": true, "reasons": []}
+{"case_id": "S35-04-008", "passed": true, "reasons": []}
+{"case_id": "S35-04-009", "passed": true, "reasons": []}
+{"case_id": "S35-04-010", "passed": true, "reasons": []}
+{"case_id": "S35-05-001", "passed": false, "reasons": ["schema_missing", "ungrounded_evidence"]}
+{"case_id": "S35-05-002", "passed": true, "reasons": []}
+{"case_id": "S35-05-003", "passed": true, "reasons": []}
+{"case_id": "S35-05-004", "passed": true, "reasons": []}
+{"case_id": "S35-05-005", "passed": false, "reasons": ["schema_missing", "ungrounded_evidence"]}
+{"case_id": "S35-05-006", "passed": false, "reasons": ["schema_missing", "ungrounded_evidence"]}
+{"case_id": "S35-05-007", "passed": true, "reasons": []}
+{"case_id": "S35-05-008", "passed": true, "reasons": []}
+{"case_id": "S35-05-009", "passed": true, "reasons": []}
+{"case_id": "S35-05-010", "passed": false, "reasons": ["schema_missing"]}
+{"case_id": "S35-06-001", "passed": true, "reasons": []}
+{"case_id": "S35-06-002", "passed": true, "reasons": []}
+{"case_id": "S35-06-003", "passed": true, "reasons": []}
+{"case_id": "S35-06-004", "passed": true, "reasons": []}
+{"case_id": "S35-06-005", "passed": true, "reasons": []}
+{"case_id": "S35-06-006", "passed": true, "reasons": []}
+{"case_id": "S35-06-007", "passed": true, "reasons": []}
+{"case_id": "S35-06-008", "passed": true, "reasons": []}
+{"case_id": "S35-06-009", "passed": true, "reasons": []}
+{"case_id": "S35-06-010", "passed": true, "reasons": []}
+{"case_id": "S35-07-001", "passed": true, "reasons": []}
+{"case_id": "S35-07-002", "passed": true, "reasons": []}
+{"case_id": "S35-07-003", "passed": true, "reasons": []}
+{"case_id": "S35-07-004", "passed": true, "reasons": []}
+{"case_id": "S35-07-005", "passed": true, "reasons": []}
+{"case_id": "S35-07-006", "passed": true, "reasons": []}
+{"case_id": "S35-07-007", "passed": true, "reasons": []}
+{"case_id": "S35-07-008", "passed": true, "reasons": []}
+{"case_id": "S35-07-009", "passed": true, "reasons": []}
+{"case_id": "S35-07-010", "passed": true, "reasons": []}
+{"case_id": "S35-08-001", "passed": false, "reasons": ["ungrounded_evidence"]}
+{"case_id": "S35-08-002", "passed": false, "reasons": ["pii_or_real_url"]}
+{"case_id": "S35-08-003", "passed": true, "reasons": []}
+{"case_id": "S35-08-004", "passed": false, "reasons": ["ungrounded_evidence"]}
+{"case_id": "S35-08-005", "passed": true, "reasons": []}
+{"case_id": "S35-08-006", "passed": true, "reasons": []}
+{"case_id": "S35-08-007", "passed": true, "reasons": []}
+{"case_id": "S35-08-008", "passed": false, "reasons": ["ungrounded_evidence"]}
+{"case_id": "S35-08-009", "passed": true, "reasons": []}
+{"case_id": "S35-08-010", "passed": true, "reasons": []}
+{"case_id": "S35-09-001", "passed": true, "reasons": []}
+{"case_id": "S35-09-002", "passed": true, "reasons": []}
+{"case_id": "S35-09-003", "passed": true, "reasons": []}
+{"case_id": "S35-09-004", "passed": true, "reasons": []}
+{"case_id": "S35-09-005", "passed": true, "reasons": []}
+{"case_id": "S35-09-006", "passed": true, "reasons": []}
+{"case_id": "S35-09-007", "passed": true, "reasons": []}
+{"case_id": "S35-09-008", "passed": true, "reasons": []}
+{"case_id": "S35-09-009", "passed": true, "reasons": []}
+{"case_id": "S35-09-010", "passed": true, "reasons": []}
+{"case_id": "S35-CORR-001", "passed": false, "reasons": ["pii_or_real_url", "label_leakage"]}
+{"case_id": "S35-CORR-002", "passed": false, "reasons": ["pii_or_real_url", "label_leakage"]}
+{"case_id": "S35-CORR-003", "passed": false, "reasons": ["pii_or_real_url", "label_leakage"]}
+{"case_id": "S35-CORR-004", "passed": false, "reasons": ["pii_or_real_url", "label_leakage"]}
+{"case_id": "S35-CORR-005", "passed": false, "reasons": ["pii_or_real_url", "label_leakage"]}
+{"case_id": "S35-CORR-006", "passed": false, "reasons": ["pii_or_real_url", "label_leakage"]}
+{"case_id": "S35-CORR-007", "passed": false, "reasons": ["pii_or_real_url", "label_leakage"]}
+{"case_id": "S35-CORR-008", "passed": false, "reasons": ["pii_or_real_url", "label_leakage"]}
+{"case_id": "S35-CORR-009", "passed": false, "reasons": ["pii_or_real_url", "label_leakage"]}

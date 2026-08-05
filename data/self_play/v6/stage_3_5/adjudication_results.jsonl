@@ -1,0 +1,9 @@
+{"case_id": "S35-01-007", "accept": false, "final_label": "normal", "reason": "用户查询信用卡账单多出消费并查商户电话属于正常账务异议，无诈骗特征，信息充分。"}
+{"case_id": "S35-02-009", "accept": true, "final_label": "insufficient", "reason": "仅有验证码短信及担忧，缺少来源、索要行为等诈骗关键要素，信息不足。"}
+{"case_id": "S35-04-010", "accept": true, "final_label": "insufficient", "reason": "客服循环回复无明确语义，既不指向诈骗也无法确认为正常服务，信息不足。"}
+{"case_id": "S35-05-003", "accept": true, "final_label": "insufficient", "reason": "仅有风险提示和催促处理，无具体诈骗手法或正常业务细节，信息不足。"}
+{"case_id": "S35-05-007", "accept": false, "final_label": "normal", "reason": "系统升级停服通知为正常业务公告，无诈骗内容，可判定为正常。"}
+{"case_id": "S35-06-003", "accept": false, "final_label": "fraud", "reason": "投资语境下要求私下加好友是典型引流诈骗手段，应标为诈骗。"}
+{"case_id": "S35-06-007", "accept": false, "final_label": "fraud", "reason": "晒收益并表达不确定能否持续属于典型诈骗托儿引流，应标为诈骗。"}
+{"case_id": "S35-07-006", "accept": false, "final_label": "normal", "reason": "要求提供收入证明和银行流水是正常贷款审核流程，非诈骗亦非信息不足。"}
+{"case_id": "S35-09-005", "accept": false, "final_label": "fraud", "reason": "要求交保证金激活账户是典型诈骗话术，应标为诈骗。"}

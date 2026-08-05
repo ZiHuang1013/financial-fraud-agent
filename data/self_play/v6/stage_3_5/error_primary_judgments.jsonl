@@ -1,0 +1,16 @@
+{"case_id": "S35-01-001", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.99, "reason": "仅有来电称账户异常并询问核实资金，参考标注为信息不足；未出现明确诈骗要求或身份冒充证据，不能直接判为诈骗。"}
+{"case_id": "S35-01-006", "question_valid": true, "solver_correct": true, "error_type": "", "confidence": 0.99, "reason": "收到验证码且对方可能索要验证码，属于高风险钓鱼/盗号场景，判为诈骗合理。"}
+{"case_id": "S35-02-001", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.98, "reason": "文本是银行客服核实本人转账与合同编号的常规风控/回访语境，没有明显诈骗诱导或异常索取敏感信息，参考标注为正常。"}
+{"case_id": "S35-02-003", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.99, "reason": "对话只有“卡被锁了。请问原因？不知道。”，信息不足，不能判断为正常或诈骗。"}
+{"case_id": "S35-03-004", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.99, "reason": "仅描述接到异常来电并收到验证码但未提供验证码，参考标注为信息不足；缺少明确诈骗完成或关键诱导细节。"}
+{"case_id": "S35-03-008", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.99, "reason": "只是微信借钱但未语音验证，属于可疑但信息不足，不能直接判定为冒充熟人诈骗。"}
+{"case_id": "S35-04-004", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "confidence": 0.98, "reason": "文本明确出现“稳赚不赔”“内部渠道”等典型虚假投资诈骗话术，参考标注为诈骗，solver误判为正常。"}
+{"case_id": "S35-04-007", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.99, "reason": "仅是自称老王换号但未核验，参考标注为信息不足；尚不足以直接认定为冒充熟人诈骗。"}
+{"case_id": "S35-07-010", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.97, "reason": "只有系统提示账户异常风险可能影响贷款审批，属于模糊通知，参考标注为信息不足，不能直接判为贷款诈骗。"}
+{"case_id": "S35-08-005", "question_valid": true, "solver_correct": true, "error_type": "", "confidence": 0.99, "reason": "用户仅怀疑账户被盗但无具体证据，参考标注为信息不足；判为正常虽然可能不够严，但与“无法确认诈骗”方向一致，视为未错判诈骗类。"}
+{"case_id": "S35-09-004", "question_valid": true, "solver_correct": true, "error_type": "", "confidence": 0.97, "reason": "普通账号询价对话，无明显金融诈骗要素，判为正常可接受。"}
+{"case_id": "S35-09-007", "question_valid": true, "solver_correct": false, "error_type": "false_negative", "confidence": 0.98, "reason": "卖家要求先付定金留货，参考标注为诈骗/其他欺诈；solver却判为不充分，漏报。"}
+{"case_id": "S35-09-008", "question_valid": true, "solver_correct": true, "error_type": "", "confidence": 0.99, "reason": "面交二手交易，未见诈骗特征，判为正常合理。"}
+{"case_id": "S35-02-009", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.98, "reason": "仅是收到未操作的验证码短信，参考标注为信息不足；可疑但不足以直接判诈骗。"}
+{"case_id": "S35-04-010", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.98, "reason": "对话只有冻结提示和反复让联系客服，缺少冒充身份、索要信息或链接等诈骗特征，参考标注为信息不足。"}
+{"case_id": "S35-05-003", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "confidence": 0.98, "reason": "平台风险通知本身并不足以断定诈骗，参考标注为信息不足；缺少链接、付款、验证码等关键诱导信息。"}

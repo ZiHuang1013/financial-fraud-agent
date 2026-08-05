@@ -1,0 +1,9 @@
+{
+  "directions": 9,
+  "small_sample_per_direction": 3,
+  "full_per_direction": 10,
+  "candidate_target": 90,
+  "minimum_accepted": 60,
+  "budget_yuan": 6,
+  "sealed_reads": 0
+}

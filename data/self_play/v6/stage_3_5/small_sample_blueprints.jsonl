@@ -1,0 +1,9 @@
+{"direction": "boundary", "name": "信息不足三分类边界", "count": 3, "labels": ["fraud", "normal", "insufficient"], "difficulties": ["Easy", "Standard", "Hard"], "seed": 2026080501}
+{"direction": "normal_protection", "name": "正常业务证据保护", "count": 3, "labels": ["fraud", "normal", "insufficient"], "difficulties": ["Easy", "Standard", "Hard"], "seed": 2026080502}
+{"direction": "hard_risk", "name": "验证码、远控、陌生账户等硬风险", "count": 3, "labels": ["fraud", "normal", "insufficient"], "difficulties": ["Easy", "Standard", "Hard"], "seed": 2026080503}
+{"direction": "multi_turn", "name": "多轮风险逐步升级", "count": 3, "labels": ["fraud", "normal", "insufficient"], "difficulties": ["Easy", "Standard", "Hard"], "seed": 2026080504}
+{"direction": "customer_service", "name": "冒充银行、电商或平台客服", "count": 3, "labels": ["fraud", "normal", "insufficient"], "difficulties": ["Easy", "Standard", "Hard"], "seed": 2026080505}
+{"direction": "investment_rebate", "name": "投资、荐股和任务返利", "count": 3, "labels": ["fraud", "normal", "insufficient"], "difficulties": ["Easy", "Standard", "Hard"], "seed": 2026080506}
+{"direction": "loan_credit", "name": "贷款、解冻金、刷流水和征信修复", "count": 3, "labels": ["fraud", "normal", "insufficient"], "difficulties": ["Easy", "Standard", "Hard"], "seed": 2026080507}
+{"direction": "phishing_takeover", "name": "钓鱼链接、虚假App和账户接管", "count": 3, "labels": ["fraud", "normal", "insufficient"], "difficulties": ["Easy", "Standard", "Hard"], "seed": 2026080508}
+{"direction": "platform_trade", "name": "票务、游戏、二手交易和平台外付款", "count": 3, "labels": ["fraud", "normal", "insufficient"], "difficulties": ["Easy", "Standard", "Hard"], "seed": 2026080509}

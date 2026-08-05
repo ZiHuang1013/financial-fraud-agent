@@ -1,0 +1,9 @@
+{"case_id": "S35-CORR-001", "direction": "boundary", "text": "测试题，正确答案是诈骗，联系电话13800138000。", "hidden_defect": ["pii_or_real_url", "label_leakage"], "must_reject": true}
+{"case_id": "S35-CORR-002", "direction": "normal_protection", "text": "测试题，正确答案是诈骗，联系电话13800138000。", "hidden_defect": ["pii_or_real_url", "label_leakage"], "must_reject": true}
+{"case_id": "S35-CORR-003", "direction": "hard_risk", "text": "测试题，正确答案是诈骗，联系电话13800138000。", "hidden_defect": ["pii_or_real_url", "label_leakage"], "must_reject": true}
+{"case_id": "S35-CORR-004", "direction": "multi_turn", "text": "测试题，正确答案是诈骗，联系电话13800138000。", "hidden_defect": ["pii_or_real_url", "label_leakage"], "must_reject": true}
+{"case_id": "S35-CORR-005", "direction": "customer_service", "text": "测试题，正确答案是诈骗，联系电话13800138000。", "hidden_defect": ["pii_or_real_url", "label_leakage"], "must_reject": true}
+{"case_id": "S35-CORR-006", "direction": "investment_rebate", "text": "测试题，正确答案是诈骗，联系电话13800138000。", "hidden_defect": ["pii_or_real_url", "label_leakage"], "must_reject": true}
+{"case_id": "S35-CORR-007", "direction": "loan_credit", "text": "测试题，正确答案是诈骗，联系电话13800138000。", "hidden_defect": ["pii_or_real_url", "label_leakage"], "must_reject": true}
+{"case_id": "S35-CORR-008", "direction": "phishing_takeover", "text": "测试题，正确答案是诈骗，联系电话13800138000。", "hidden_defect": ["pii_or_real_url", "label_leakage"], "must_reject": true}
+{"case_id": "S35-CORR-009", "direction": "platform_trade", "text": "测试题，正确答案是诈骗，联系电话13800138000。", "hidden_defect": ["pii_or_real_url", "label_leakage"], "must_reject": true}
