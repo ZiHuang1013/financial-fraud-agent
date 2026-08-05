@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import argparse
 import hashlib
@@ -39,7 +39,6 @@ error_types只能从false_positive,false_negative,false_normal,false_insufficien
 wrong_fraud_type,wrong_risk_level,evidence_grounding_error,missed_late_risk,
 overreacted_to_risk_word,ignored_verified_normal_evidence,
 identity_verification_failure,insufficient_boundary_failure,no_error中选择。"""
-
 
 class Stage343API(V2API):
     def __init__(self, config: dict):
@@ -106,11 +105,13 @@ def solver_payload(batch: list[dict], batch_id: str) -> dict:
 
 def _solve_one(api: Stage343API, batch: list[dict], batch_id: str,
                skill: dict | None) -> list[dict]:
-    skills = [skill["skill_id"]] if skill else []
+    skill_bundle = (skill.get("bundle") or [skill]) if skill else []
+    skills = [item["skill_id"] for item in skill_bundle]
     system = SOLVER_PROMPT
     if skill:
-        system += "\n本批次加载辅助检查清单：" + json.dumps(skill, ensure_ascii=False)
-        system += "\n你必须在每个答案的skills_loaded中返回[\"SK002\"]。"
+        system += "\n本批次加载辅助检查清单：" + json.dumps(skill_bundle, ensure_ascii=False)
+        system += ("\n你必须在每个答案的skills_loaded中准确返回：" +
+                   json.dumps(skills, ensure_ascii=False) + "。")
     else:
         system += "\n本批次没有加载技能，每个答案的skills_loaded必须是空数组。"
     call = api.call("solver", system, solver_payload(batch, batch_id))

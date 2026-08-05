@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 import hashlib
 import json
@@ -79,9 +79,9 @@ class V2API:
             started = time.perf_counter()
             try:
                 req = Request(base + "/chat/completions",
-                              data=json.dumps(body, ensure_ascii=False).encode(),
+                              data=json.dumps(body, ensure_ascii=True).encode("utf-8"),
                               headers={"Authorization": "Bearer " + key,
-                                       "Content-Type": "application/json",
+                                       "Content-Type": "application/json; charset=utf-8",
                                        "X-Request-ID": rid}, method="POST")
                 with urlopen(req, timeout=cfg["timeout"]) as response:
                     raw = json.loads(response.read().decode("utf-8"), strict=False)

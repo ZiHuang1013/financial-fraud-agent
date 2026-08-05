@@ -1,0 +1,9 @@
+{
+  "count": 48,
+  "labels": {
+    "fraud": 15,
+    "normal": 15,
+    "insufficient": 18
+  },
+  "source_sha256": "4a4454a5c4ac591d4f78418fc05c30d3b4e7a06182d2eef2d8735f1b72a9e500"
+}

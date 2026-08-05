@@ -1,0 +1,2 @@
+{"case_id": "S342-A-0024", "status": "regressed", "source_error": false, "expected": "normal", "base": "normal", "candidate": "insufficient", "variant": "skill_008"}
+{"case_id": "S342-C-0104", "status": "regressed", "source_error": false, "expected": "insufficient", "base": "insufficient", "candidate": "normal", "variant": "skill_008"}

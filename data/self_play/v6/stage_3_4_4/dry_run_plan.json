@@ -1,0 +1,13 @@
+{
+  "development_cases": 48,
+  "variants": 7,
+  "solver_calls": 56,
+  "extractor_calls": 2,
+  "critic_calls": 2,
+  "maximum_calls": 60,
+  "estimated_cost_upper_yuan": 5.5,
+  "budget_yuan": 6,
+  "concurrency": 4,
+  "cache_resume": true,
+  "sealed_reads": 0
+}
