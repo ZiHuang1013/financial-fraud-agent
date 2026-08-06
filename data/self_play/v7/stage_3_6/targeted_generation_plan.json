@@ -1,0 +1,12 @@
+{
+  "group": "targeted",
+  "planned_candidates": 72,
+  "minimum_per_priority_cluster": 12,
+  "required_labels": [
+    "fraud",
+    "normal",
+    "insufficient"
+  ],
+  "hard_min_rate": 0.4,
+  "multi_turn_min_rate": 0.3
+}

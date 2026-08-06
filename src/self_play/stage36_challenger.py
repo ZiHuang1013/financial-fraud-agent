@@ -1,0 +1,2 @@
+"""Stage 3.6 Challenger contract. API execution is only reachable after stage36_gate.require_ready()."""
+CHALLENGER_SCHEMA = {"required": ["case_id", "round_id", "generation_group", "target_cluster_id", "target_weakness", "scenario", "text", "dialogue_turns", "label", "fraud_type", "risk_level", "difficulty", "multi_turn", "distractor", "decisive_evidence", "counter_evidence", "missing_information", "intended_failure_mode", "synthetic", "generation_role", "allowed_usage", "forbidden_usage"]}

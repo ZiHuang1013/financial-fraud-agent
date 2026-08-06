@@ -1,0 +1,22 @@
+{
+  "gate_passed": false,
+  "status": "blocked_by_human_review",
+  "errors": [
+    "human_review_not_frozen",
+    "reviewer_a_incomplete",
+    "reviewer_b_incomplete",
+    "no_human_confirmed_errors"
+  ],
+  "human_confirmed_error_count": 0,
+  "reviewer_a_completed": 0,
+  "reviewer_b_completed": 0,
+  "external_api_calls_allowed": false,
+  "input_hashes": {
+    "frozen_manifest.json": "681f1daab2d252e7f7629c94f74bd6a96625480b7afb1ee7c03ebbd53b351d0b",
+    "human_review_status.json": "063d135f2f5a74359342663aaf61620c482cfc6b62e5775cb248b34aca317a1f",
+    "human_confirmed_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "formal_test_read": false,
+  "old_validation_run": false,
+  "old_holdout_read": false
+}

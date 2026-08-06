@@ -1,0 +1,16 @@
+{
+  "group": "untargeted_control",
+  "planned_candidates": 18,
+  "directions": [
+    "boundary",
+    "normal_protection",
+    "hard_risk",
+    "multi_turn",
+    "customer_service",
+    "investment_rebate",
+    "loan_credit",
+    "phishing_takeover",
+    "platform_trade"
+  ],
+  "must_not_receive_error_cluster_details": true
+}

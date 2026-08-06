@@ -1,0 +1,8 @@
+{
+  "status": "blocked_by_human_review",
+  "human_confirmed_errors": 0,
+  "api_calls": 0,
+  "cost_yuan": 0,
+  "formal_test_read": false,
+  "accepted_skill_created": false
+}

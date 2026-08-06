@@ -1,0 +1,79 @@
+{
+  "stage": "3.6",
+  "mode": "dry_run_no_api",
+  "gate": {
+    "gate_passed": false,
+    "status": "blocked_by_human_review",
+    "errors": [
+      "human_review_not_frozen",
+      "reviewer_a_incomplete",
+      "reviewer_b_incomplete",
+      "no_human_confirmed_errors"
+    ],
+    "human_confirmed_error_count": 0,
+    "reviewer_a_completed": 0,
+    "reviewer_b_completed": 0,
+    "external_api_calls_allowed": false,
+    "input_hashes": {
+      "frozen_manifest.json": "681f1daab2d252e7f7629c94f74bd6a96625480b7afb1ee7c03ebbd53b351d0b",
+      "human_review_status.json": "063d135f2f5a74359342663aaf61620c482cfc6b62e5775cb248b34aca317a1f",
+      "human_confirmed_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "formal_test_read": false,
+    "old_validation_run": false,
+    "old_holdout_read": false
+  },
+  "targeted_plan": {
+    "group": "targeted",
+    "planned_candidates": 72,
+    "minimum_per_priority_cluster": 12,
+    "required_labels": [
+      "fraud",
+      "normal",
+      "insufficient"
+    ],
+    "hard_min_rate": 0.4,
+    "multi_turn_min_rate": 0.3
+  },
+  "control_plan": {
+    "group": "untargeted_control",
+    "planned_candidates": 18,
+    "directions": [
+      "boundary",
+      "normal_protection",
+      "hard_risk",
+      "multi_turn",
+      "customer_service",
+      "investment_rebate",
+      "loan_credit",
+      "phishing_takeover",
+      "platform_trade"
+    ],
+    "must_not_receive_error_cluster_details": true
+  },
+  "budget": {
+    "budget_yuan": 8,
+    "estimated_cost_yuan": 4.5,
+    "worst_case_yuan": 8,
+    "planned_calls": {
+      "planner": 1,
+      "challenger": 10,
+      "corruptor": 2,
+      "data_judges": 12,
+      "solver": 80,
+      "error_judges": 8,
+      "skill_extractor": 3,
+      "skill_critic": 3
+    },
+    "concurrency": 4,
+    "timeout_seconds": 180,
+    "retry_count": 3,
+    "cache": "stable_request_id"
+  },
+  "planned_candidate_total": 90,
+  "minimum_accepted": 60,
+  "formal_test_reads": 0,
+  "old_validation_runs": 0,
+  "old_holdout_reads": 0,
+  "api_calls_executed": 0
+}
