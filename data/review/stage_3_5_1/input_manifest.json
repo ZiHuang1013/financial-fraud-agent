@@ -1,0 +1,17 @@
+{
+  "count": 12,
+  "unique_case_ids": true,
+  "validation_errors": [],
+  "files": {
+    "confirmed_new_errors.jsonl": "919b76102880be0aef3c90ae5b86939edc9155e8d15ad9addcb5e218a2f789e7",
+    "suspected_new_errors.jsonl": "9853230ab771b059fb7f4fc68f6e230335c377f9c09b2f993dcc89b74d1a37a6",
+    "accepted_challenger_cases.jsonl": "cd3b4a54063bd2b02eaa3325c128bedbda621d5b68b292430acb4669365b46ce",
+    "solver_outputs.jsonl": "4b065a62d994a2d7c1a0c39711332a0908ce666c0c2cb2a97a6bbde8696e95a2",
+    "error_primary_judgments.jsonl": "08a5f0d542c747e2f7ddf19fb98c45e9b7a26de1b57fc556592254da9c14f737",
+    "error_secondary_judgments.jsonl": "07d48a757626615f75bc73dedf595f39fdf0af8d49c08c94531bc78b286466c1",
+    "error_confirmation_disagreements.jsonl": "123a10ee2f7b472d9629037492a58702b9be64519883f285ee97823413b63bfb",
+    "existing_cluster_matches.jsonl": "4c74fa9bc9e26d6863fee1265e93f9ee7cb562ea9230ee1bf4b1ba53cbeb5c4b",
+    "new_cluster_candidates.jsonl": "823de47d95bd6a223d6ee62ab3c2bfc3d0a8d5f08ef6f5238ce4cf1ef331b024",
+    "run_manifest.json": "28ff9fb179b9f477c4540e1d9738674678b68ef3b689ce3240f9c9a377d028af"
+  }
+}

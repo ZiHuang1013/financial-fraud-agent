@@ -1,0 +1,8 @@
+{
+  "status": "awaiting_human_review",
+  "total": 12,
+  "reviewer_a_completed": 0,
+  "reviewer_b_completed": 0,
+  "disputed": 0,
+  "human_confirmed": 0
+}

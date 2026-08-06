@@ -1,0 +1,13 @@
+﻿review_id,case_id,reviewer_role,question_validity,reference_label_correctness,suggested_label,suggested_fraud_type,suggested_risk_level,solver_really_wrong,error_types,evidence_sufficiency,cluster_assignment,skill_discovery_usable,change_required,review_reason,reviewer_id,review_time,completed
+HREV-001,S35-01-001,reviewer_a,,,,,,,,,,,,,,,False
+HREV-002,S35-02-001,reviewer_a,,,,,,,,,,,,,,,False
+HREV-003,S35-02-003,reviewer_a,,,,,,,,,,,,,,,False
+HREV-004,S35-03-004,reviewer_a,,,,,,,,,,,,,,,False
+HREV-005,S35-03-008,reviewer_a,,,,,,,,,,,,,,,False
+HREV-006,S35-04-004,reviewer_a,,,,,,,,,,,,,,,False
+HREV-007,S35-04-007,reviewer_a,,,,,,,,,,,,,,,False
+HREV-008,S35-07-010,reviewer_a,,,,,,,,,,,,,,,False
+HREV-009,S35-09-007,reviewer_a,,,,,,,,,,,,,,,False
+HREV-010,S35-02-009,reviewer_a,,,,,,,,,,,,,,,False
+HREV-011,S35-04-010,reviewer_a,,,,,,,,,,,,,,,False
+HREV-012,S35-05-003,reviewer_a,,,,,,,,,,,,,,,False
