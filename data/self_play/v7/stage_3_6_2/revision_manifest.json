@@ -1,0 +1,14 @@
+{
+  "status": "frozen",
+  "count": 24,
+  "groups": {
+    "source_error": 6,
+    "v02_regression": 2,
+    "fraud_recall": 8,
+    "normal_insufficient_boundary": 8
+  },
+  "sha256": "e37bd0baa3bf3c436fbd0abb42ce41f2ebca61b1a4934f4cd6b5959007b0c08e",
+  "formal_test_read": false,
+  "old_validation_run": false,
+  "holdout_read": false
+}

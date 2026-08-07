@@ -1,0 +1,3 @@
+{"variant": "base", "improved_case_ids": [], "regressed_case_ids": []}
+{"variant": "old_007", "improved_case_ids": ["S35-04-010", "S35-05-003"], "regressed_case_ids": ["S35-02-009", "S36-T-01-008", "S36-T-01-004", "S36-T-02-004"]}
+{"variant": "compact_007", "improved_case_ids": ["S35-04-004", "S35-04-010", "S35-05-003", "S36-T-01-002", "S36-T-01-006", "S36-T-03-003"], "regressed_case_ids": ["S36-U-02-006"]}

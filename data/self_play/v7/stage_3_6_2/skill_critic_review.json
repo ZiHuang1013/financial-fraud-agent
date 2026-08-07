@@ -1,0 +1,8 @@
+{
+  "skill_id": "CAND-SK-007",
+  "version": "0.3.0",
+  "decision": "pass_for_development",
+  "critic_safe": true,
+  "case_id_memory": false,
+  "reason": "三步规则明显精简；最终状态仍由成对实验门槛决定。"
+}
