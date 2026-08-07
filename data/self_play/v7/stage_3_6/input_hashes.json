@@ -1,5 +1,7 @@
 {
-  "frozen_manifest.json": "681f1daab2d252e7f7629c94f74bd6a96625480b7afb1ee7c03ebbd53b351d0b",
+  "frozen_manifest.json": "7ce7f034087dd76604370483f4955bcb72d7076fd6f7b52cc986edca20a05c58",
   "human_review_status.json": "063d135f2f5a74359342663aaf61620c482cfc6b62e5775cb248b34aca317a1f",
-  "human_confirmed_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  "human_confirmed_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "frozen_skill_discovery_errors.jsonl": "09650777de76c474286f3f1dc9f14dd4ab1f123b361c6664cc11fdab1c80dbc5",
+  "run_manifest.json": "8df8c93d40027f45da2c0f16807eca1b44866083e398bff536427470e5c97939"
 }

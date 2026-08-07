@@ -32,11 +32,11 @@ def scaffold() -> dict:
     for name in JSONL_FILES:
         path=OUT/(name+".jsonl")
         if not path.exists():write_jsonl(path,[])
-    blocked={"status":"blocked_by_human_review","reason":gate["errors"],"not_executed":["planner_api","challenger","judges","solver","skill_extraction","skill_validation"],"accepted_skill_created":False,"sk002_modified":False}
+    blocked={"status":"ready_for_execution" if gate["gate_passed"] else "blocked_by_review","reason":gate.get("human_errors",[])+gate.get("consensus_errors",[]),"review_basis":gate.get("review_basis","none"),"not_executed":["planner_api","challenger","judges","solver","skill_extraction","skill_validation"],"accepted_skill_created":False,"sk002_modified":False}
     for name in JSON_FILES: write_json(OUT/(name+".json"),blocked)
     write_json(OUT/"run_manifest.json",{**blocked,"stage":"3.6","engineering_scaffold_complete":True,"api_calls":0,"estimated_cost_yuan":0})
     for name in REPORTS:
-        title=name.replace("_"," ");(REPORT/(name+".md")).write_text(f"# {title}\n\n阶段3.5.1尚未完成双人人工复核并冻结，因此3.6正式实验被强制阻断。工程框架和Dry Run已完成；API调用0次，费用0元。\n",encoding="utf-8")
+        title=name.replace("_"," ");(REPORT/(name+".md")).write_text(f"# {title}\n\n3.6门禁状态：{gate["status"]}；依据：{gate.get("review_basis","none")}。工程框架和Dry Run已完成；本次未执行正式3.6 API调用。\n",encoding="utf-8")
     write_json(REPORT/"stage_3_6_metrics.json",{"status":"blocked_by_human_review","human_confirmed_errors":0,"api_calls":0,"cost_yuan":0,"formal_test_read":False,"accepted_skill_created":False})
     return plan
 

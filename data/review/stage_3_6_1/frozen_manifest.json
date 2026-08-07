@@ -1,0 +1,65 @@
+{
+  "status": "five_model_consensus_frozen",
+  "review_basis": "five_distinct_llm_majority_vote",
+  "human_review_completed": false,
+  "five_distinct_models": true,
+  "requested_models": [
+    "gpt-5.5",
+    "claude-opus-5",
+    "gemini-3.1-pro-preview",
+    "qwen3-max",
+    "deepseek-v4-pro"
+  ],
+  "returned_models": [
+    "gpt-5.5-2026-04-24",
+    "claude-opus-5",
+    "gemini-3.1-pro-preview",
+    "qwen3-max",
+    "deepseek-v4-pro"
+  ],
+  "input_case_count": 12,
+  "high_confidence_error_count": 6,
+  "majority_error_count": 1,
+  "rejected_count": 1,
+  "disputed_count": 4,
+  "file_sha256": {
+    "all_validated_votes.jsonl": "523c21176a82a165e81e9a018435580112f19981d336ea542b1630de9b7143ba",
+    "api_calls.jsonl": "f1faa6bfc0aa3e8c7f76006bb350be308c8e56da02af28bcc0698eb0b211fa8d",
+    "api_failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cache_summary.json": "7276c398c878ab265c8ed7fc3b8f6319f574d0a817707d97f7515152e2c32736",
+    "consensus_cluster_assignments.jsonl": "67a1d17223c37665169389acdbcd20ed80ec76f294b1ace6cef3abe4f4219e65",
+    "cost_latency.json": "4f396c7b2917adb020eb7b4ba80faeb132890316039ec567063976b7a7b50f5e",
+    "data_access_audit.json": "49c9b9ad52571ed242989f9a970435710595cd4a8489d081f15f81e4fbc6a604",
+    "disputed_cases.jsonl": "8ad3c26d4ae6687452883b4404a648ae2e66cad0d97e23950e890193baf1ed42",
+    "dry_run_plan.json": "bf27780c95f682be1eefa6788ad0f62e53d14ce2977f84fdb65d2bbf36b423b1",
+    "frozen_skill_discovery_errors.jsonl": "09650777de76c474286f3f1dc9f14dd4ab1f123b361c6664cc11fdab1c80dbc5",
+    "high_confidence_consensus_errors.jsonl": "09650777de76c474286f3f1dc9f14dd4ab1f123b361c6664cc11fdab1c80dbc5",
+    "invalid_votes.jsonl": "f9c5747dc54a2800b0d96fd7cfd953f98293ff48b84ea97b56038eb2fab5cc9b",
+    "majority_consensus_errors.jsonl": "760889c93c6f43b1f1290f15025f373fa7744f2146d5b23ee92db7745518c88e",
+    "model_1_reviews.jsonl": "3ef970efd1f985d75d7ef9073130915b33edb40d4ef55882e72224818af99569",
+    "model_2_reviews.jsonl": "b8bcb98335b671ca7000aa0c9b4be53dd0619683cca8107d2a85a5e222e06c95",
+    "model_3_reviews.jsonl": "654abfccc8149fafdf2812e62ca7eb56e55b3045d9e349ab5cce597945fd5871",
+    "model_4_reviews.jsonl": "d9fb75873b73a648d911fff86b22c8708bbf081073b8284b54b47ee7fb3131ca",
+    "model_5_reviews.jsonl": "7f246edff25fb7e242237d5fb251fc66b30e0e83c77d6ef30c38c7cf613fb520",
+    "model_availability_check.json": "39c192a5495f6ffaea99795ebf4c3ed95131610c2b0758e020addbba46629dea",
+    "model_selection_plan.json": "0bb36a6bb48cdbaa132287c42bcb97e03538a47a82cf459c647a974bb4900f97",
+    "per_case_vote_matrix.jsonl": "0e2888b7fc3630742b43d684ce88df2f3c786345f4bdd8ec3ba049f264eb583d",
+    "preflight_result.json": "cbc86b5edd03292f379c60c87aea777296fa0375af30f4e973350633136fef0b",
+    "rejected_error_claims.jsonl": "bad793ed4f0e96d15bf74d91f083a45c23fea23117cf52174a6024a3a51597aa",
+    "shared_review_prompt.json": "82bbb804a8073f261bfd58489e17bff21ef07d45971596959ed8ba8cf7e5f2cc",
+    "vote_summary.json": "179196845d81a1a65e60c04761fe1ba8b5b55bfe0b02048e0c5b9fb56ba13ad4"
+  },
+  "allowed_usage": [
+    "error_analysis",
+    "skill_discovery",
+    "candidate_skill_development"
+  ],
+  "forbidden_usage": [
+    "formal_test",
+    "independent_holdout",
+    "expert_label_claim",
+    "human_review_claim",
+    "deployment_claim"
+  ],
+  "frozen_at": "2026-08-07T14:05:32.618546+08:00"
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "slot": 1,
+    "family": "openai",
+    "requested_model": "gpt-5.5",
+    "available": true,
+    "test_request_success": true,
+    "returned_model": "gpt-5.5-2026-04-24",
+    "eligible_for_vote": true,
+    "failure_reason": ""
+  },
+  {
+    "slot": 2,
+    "family": "anthropic",
+    "requested_model": "claude-opus-5",
+    "available": true,
+    "test_request_success": true,
+    "returned_model": "claude-opus-5",
+    "eligible_for_vote": true,
+    "failure_reason": ""
+  },
+  {
+    "slot": 3,
+    "family": "google",
+    "requested_model": "gemini-3.1-pro-preview",
+    "available": true,
+    "test_request_success": true,
+    "returned_model": "gemini-3.1-pro-preview",
+    "eligible_for_vote": true,
+    "failure_reason": ""
+  },
+  {
+    "slot": 4,
+    "family": "alibaba",
+    "requested_model": "qwen3-max",
+    "available": true,
+    "test_request_success": true,
+    "returned_model": "qwen3-max",
+    "eligible_for_vote": true,
+    "failure_reason": ""
+  },
+  {
+    "slot": 5,
+    "family": "deepseek",
+    "requested_model": "deepseek-v4-pro",
+    "available": true,
+    "test_request_success": true,
+    "returned_model": "deepseek-v4-pro",
+    "eligible_for_vote": true,
+    "failure_reason": ""
+  }
+]

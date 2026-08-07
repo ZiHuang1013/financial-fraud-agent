@@ -6,14 +6,13 @@ from src.self_play.stage36_skill_extractor import candidate_status, extraction_a
 from src.self_play.stage36_validation import development_passed, validate_case
 
 
-def test_unfrozen_human_review_blocks_stage36_and_api():
-    gate=preflight();assert not gate["gate_passed"] and gate["status"]=="blocked_by_human_review"
-    assert not gate["external_api_calls_allowed"] and "human_review_not_frozen" in gate["errors"]
+def test_five_model_consensus_opens_gate_without_faking_human_review():
+    gate=preflight(); assert gate["gate_passed"] and gate["review_basis"]=="five_model_consensus"
+    assert gate["five_model_consensus_frozen"] and not gate["human_review_frozen"]
 
 
-def test_run_all_is_zero_api_when_blocked():
-    result=run_all();assert result["status"]=="blocked_by_human_review" and result["api_calls"]==0
-    assert (OUT/"api_calls.jsonl").read_text(encoding="utf8")==""
+def test_gate_uses_only_six_high_confidence_cases():
+    assert preflight()["consensus_error_count"]==6
 
 
 def test_scaffold_never_reads_sealed_data_or_modifies_sk002():

@@ -1,11 +1,12 @@
 {
-  "status": "blocked_by_human_review",
+  "status": "ready_for_execution",
   "reason": [
     "human_review_not_frozen",
     "reviewer_a_incomplete",
     "reviewer_b_incomplete",
     "no_human_confirmed_errors"
   ],
+  "review_basis": "five_model_consensus",
   "not_executed": [
     "planner_api",
     "challenger",

@@ -1,0 +1,41 @@
+{
+  "models": [
+    {
+      "slot": 1,
+      "family": "openai",
+      "requested_model": "gpt-5.5"
+    },
+    {
+      "slot": 2,
+      "family": "anthropic",
+      "requested_model": "claude-opus-5"
+    },
+    {
+      "slot": 3,
+      "family": "google",
+      "requested_model": "gemini-3.1-pro-preview"
+    },
+    {
+      "slot": 4,
+      "family": "alibaba",
+      "requested_model": "qwen3-max"
+    },
+    {
+      "slot": 5,
+      "family": "deepseek",
+      "requested_model": "deepseek-v4-pro"
+    }
+  ],
+  "availability_calls": 5,
+  "review_calls": 10,
+  "cases_per_batch": 6,
+  "total_cases": 12,
+  "concurrency": 3,
+  "retry_count": 3,
+  "timeout_seconds": 240,
+  "estimated_input_tokens": 55000,
+  "estimated_output_tokens": 35000,
+  "estimated_cost_yuan": 2.5,
+  "worst_case_budget_yuan": 5,
+  "stable_request_id": true
+}

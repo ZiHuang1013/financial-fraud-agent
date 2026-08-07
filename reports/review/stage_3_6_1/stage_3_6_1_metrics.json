@@ -1,0 +1,56 @@
+{
+  "stage": "3.6.1",
+  "status": "completed",
+  "review_basis": "five_model_consensus",
+  "not_human_review": true,
+  "models": [
+    "gpt-5.5-2026-04-24",
+    "claude-opus-5",
+    "gemini-3.1-pro-preview",
+    "qwen3-max",
+    "deepseek-v4-pro"
+  ],
+  "counts": {
+    "high": 6,
+    "majority": 1,
+    "rejected": 1,
+    "disputed": 4,
+    "invalid_votes": 4,
+    "five_model_full_core_agreement": 4
+  },
+  "clusters": [
+    {
+      "cluster_id": "new_cluster_candidate",
+      "case_ids": [
+        "S35-02-001",
+        "S35-04-004"
+      ],
+      "count": 2,
+      "skill_candidate_recommended": false
+    },
+    {
+      "cluster_id": "ERR-CLUSTER-001",
+      "case_ids": [
+        "S35-04-007",
+        "S35-02-009",
+        "S35-04-010",
+        "S35-05-003"
+      ],
+      "count": 4,
+      "skill_candidate_recommended": true
+    }
+  ],
+  "cost": {
+    "api_calls": 16,
+    "api_failures": 0,
+    "input_tokens": 30612,
+    "output_tokens": 50414,
+    "estimated_cost_yuan": 1.806223,
+    "average_latency_ms": 43412.6,
+    "p95_latency_ms": 92730,
+    "cost_note": "conservative experiment estimate, not provider invoice"
+  },
+  "stage36_gate_allowed": true,
+  "skills_modified": false,
+  "accepted_skill_created": false
+}
