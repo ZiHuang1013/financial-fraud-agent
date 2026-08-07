@@ -1,20 +1,6 @@
 {
-  "status": "ready_for_execution",
-  "reason": [
-    "human_review_not_frozen",
-    "reviewer_a_incomplete",
-    "reviewer_b_incomplete",
-    "no_human_confirmed_errors"
-  ],
-  "review_basis": "five_model_consensus",
-  "not_executed": [
-    "planner_api",
-    "challenger",
-    "judges",
-    "solver",
-    "skill_extraction",
-    "skill_validation"
-  ],
-  "accepted_skill_created": false,
-  "sk002_modified": false
+  "skill_id": "CAND-SK-008",
+  "decision": "merge_into_007",
+  "reason": "强正常证据保护属于通用三分类证据边界；旧008修复0/3且引入回退，合并可避免重复注入。",
+  "accepted": false
 }

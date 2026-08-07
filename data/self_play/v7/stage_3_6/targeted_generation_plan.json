@@ -1,6 +1,6 @@
 {
   "group": "targeted",
-  "planned_candidates": 72,
+  "planned_candidates": 48,
   "minimum_per_priority_cluster": 12,
   "required_labels": [
     "fraud",

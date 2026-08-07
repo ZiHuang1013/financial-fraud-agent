@@ -1,20 +1,4 @@
 {
-  "status": "ready_for_execution",
-  "reason": [
-    "human_review_not_frozen",
-    "reviewer_a_incomplete",
-    "reviewer_b_incomplete",
-    "no_human_confirmed_errors"
-  ],
-  "review_basis": "five_model_consensus",
-  "not_executed": [
-    "planner_api",
-    "challenger",
-    "judges",
-    "solver",
-    "skill_extraction",
-    "skill_validation"
-  ],
-  "accepted_skill_created": false,
-  "sk002_modified": false
+  "unique_request_ids": 95,
+  "duplicate_billing": false
 }

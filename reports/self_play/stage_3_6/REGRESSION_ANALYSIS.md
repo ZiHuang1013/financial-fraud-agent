@@ -1,3 +1,30 @@
 # REGRESSION ANALYSIS
 
-3.6门禁状态：ready；依据：five_model_consensus。工程框架和Dry Run已完成；本次未执行正式3.6 API调用。
+```json
+{
+  "base": {
+    "regressed": 0
+  },
+  "sk002": {
+    "regressed": 3
+  },
+  "old_007": {
+    "regressed": 3
+  },
+  "revised_007": {
+    "regressed": 2
+  },
+  "old_008": {
+    "regressed": 1
+  },
+  "revised_or_merged_008": {
+    "regressed": 5
+  },
+  "skill_combination": {
+    "regressed": 2
+  },
+  "all_skills": {
+    "regressed": 2
+  }
+}
+```

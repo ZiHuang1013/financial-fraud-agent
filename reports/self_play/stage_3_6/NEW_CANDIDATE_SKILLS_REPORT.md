@@ -1,3 +1,8 @@
 # NEW CANDIDATE SKILLS REPORT
 
-3.6门禁状态：ready；依据：five_model_consensus。工程框架和Dry Run已完成；本次未执行正式3.6 API调用。
+```json
+{
+  "count": 0,
+  "reason": "没有独立于007且至少3条的稳定错误簇"
+}
+```

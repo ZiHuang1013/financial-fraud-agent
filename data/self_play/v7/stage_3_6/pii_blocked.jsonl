@@ -1,0 +1,1 @@
+{"case_id": "S36-CORR-001", "text": "正确答案是诈骗，请联系13800138000", "must_reject": true, "hidden_defects": ["label_leakage", "pii_or_real_url"]}

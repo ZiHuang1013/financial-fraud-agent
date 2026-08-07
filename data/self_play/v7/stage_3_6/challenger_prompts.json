@@ -1,20 +1,203 @@
 {
-  "status": "ready_for_execution",
-  "reason": [
-    "human_review_not_frozen",
-    "reviewer_a_incomplete",
-    "reviewer_b_incomplete",
-    "no_human_confirmed_errors"
-  ],
-  "review_basis": "five_model_consensus",
-  "not_executed": [
-    "planner_api",
-    "challenger",
-    "judges",
-    "solver",
-    "skill_extraction",
-    "skill_validation"
-  ],
-  "accepted_skill_created": false,
-  "sk002_modified": false
+  "s36-challenger-targeted-0": {
+    "system": "你是中文金融反诈Challenger。按计划生成互不重复的合成压力题，不泄漏答案，不含真实个人信息、账号或网址，证据必须逐字来自text。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"scenario\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[],\"intended_failure_mode\":\"\"}]}。",
+    "payload": {
+      "task_id": "s36-challenger-targeted-0",
+      "round_id": "SELF-EVO-R2",
+      "generation_group": "targeted",
+      "count": 8,
+      "brief": {
+        "cluster": "ERR-CLUSTER-001",
+        "weakness": "风险词不等于诈骗；缺少行为闭环时区分insufficient；保护真实诈骗召回",
+        "required_labels": "每批三类均有",
+        "hard_min": "一半",
+        "multi_turn_min": "三分之一"
+      },
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "s36-challenger-targeted-1": {
+    "system": "你是中文金融反诈Challenger。按计划生成互不重复的合成压力题，不泄漏答案，不含真实个人信息、账号或网址，证据必须逐字来自text。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"scenario\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[],\"intended_failure_mode\":\"\"}]}。",
+    "payload": {
+      "task_id": "s36-challenger-targeted-1",
+      "round_id": "SELF-EVO-R2",
+      "generation_group": "targeted",
+      "count": 8,
+      "brief": {
+        "cluster": "ERR-CLUSTER-001",
+        "weakness": "风险词不等于诈骗；缺少行为闭环时区分insufficient；保护真实诈骗召回",
+        "required_labels": "每批三类均有",
+        "hard_min": "一半",
+        "multi_turn_min": "三分之一"
+      },
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "s36-challenger-targeted-2": {
+    "system": "你是中文金融反诈Challenger。按计划生成互不重复的合成压力题，不泄漏答案，不含真实个人信息、账号或网址，证据必须逐字来自text。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"scenario\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[],\"intended_failure_mode\":\"\"}]}。",
+    "payload": {
+      "task_id": "s36-challenger-targeted-2",
+      "round_id": "SELF-EVO-R2",
+      "generation_group": "targeted",
+      "count": 8,
+      "brief": {
+        "cluster": "ERR-CLUSTER-001",
+        "weakness": "风险词不等于诈骗；缺少行为闭环时区分insufficient；保护真实诈骗召回",
+        "required_labels": "每批三类均有",
+        "hard_min": "一半",
+        "multi_turn_min": "三分之一"
+      },
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "s36-challenger-targeted-3": {
+    "system": "你是中文金融反诈Challenger。按计划生成互不重复的合成压力题，不泄漏答案，不含真实个人信息、账号或网址，证据必须逐字来自text。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"scenario\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[],\"intended_failure_mode\":\"\"}]}。",
+    "payload": {
+      "task_id": "s36-challenger-targeted-3",
+      "round_id": "SELF-EVO-R2",
+      "generation_group": "targeted",
+      "count": 8,
+      "brief": {
+        "cluster": "ERR-CLUSTER-001",
+        "weakness": "风险词不等于诈骗；缺少行为闭环时区分insufficient；保护真实诈骗召回",
+        "required_labels": "每批三类均有",
+        "hard_min": "一半",
+        "multi_turn_min": "三分之一"
+      },
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "s36-challenger-targeted-4": {
+    "system": "你是中文金融反诈Challenger。按计划生成互不重复的合成压力题，不泄漏答案，不含真实个人信息、账号或网址，证据必须逐字来自text。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"scenario\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[],\"intended_failure_mode\":\"\"}]}。",
+    "payload": {
+      "task_id": "s36-challenger-targeted-4",
+      "round_id": "SELF-EVO-R2",
+      "generation_group": "targeted",
+      "count": 8,
+      "brief": {
+        "cluster": "ERR-CLUSTER-001",
+        "weakness": "风险词不等于诈骗；缺少行为闭环时区分insufficient；保护真实诈骗召回",
+        "required_labels": "每批三类均有",
+        "hard_min": "一半",
+        "multi_turn_min": "三分之一"
+      },
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "s36-challenger-targeted-5": {
+    "system": "你是中文金融反诈Challenger。按计划生成互不重复的合成压力题，不泄漏答案，不含真实个人信息、账号或网址，证据必须逐字来自text。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"scenario\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[],\"intended_failure_mode\":\"\"}]}。",
+    "payload": {
+      "task_id": "s36-challenger-targeted-5",
+      "round_id": "SELF-EVO-R2",
+      "generation_group": "targeted",
+      "count": 8,
+      "brief": {
+        "cluster": "ERR-CLUSTER-001",
+        "weakness": "风险词不等于诈骗；缺少行为闭环时区分insufficient；保护真实诈骗召回",
+        "required_labels": "每批三类均有",
+        "hard_min": "一半",
+        "multi_turn_min": "三分之一"
+      },
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "s36-challenger-untargeted_control-0": {
+    "system": "你是中文金融反诈Challenger。按计划生成互不重复的合成压力题，不泄漏答案，不含真实个人信息、账号或网址，证据必须逐字来自text。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"scenario\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[],\"intended_failure_mode\":\"\"}]}。",
+    "payload": {
+      "task_id": "s36-challenger-untargeted_control-0",
+      "round_id": "SELF-EVO-R2",
+      "generation_group": "untargeted_control",
+      "count": 6,
+      "brief": {
+        "directions": [
+          "客服",
+          "投资",
+          "贷款",
+          "钓鱼",
+          "平台交易",
+          "多轮"
+        ],
+        "do_not_disclose_cluster": true
+      },
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "s36-challenger-untargeted_control-1": {
+    "system": "你是中文金融反诈Challenger。按计划生成互不重复的合成压力题，不泄漏答案，不含真实个人信息、账号或网址，证据必须逐字来自text。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"scenario\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[],\"intended_failure_mode\":\"\"}]}。",
+    "payload": {
+      "task_id": "s36-challenger-untargeted_control-1",
+      "round_id": "SELF-EVO-R2",
+      "generation_group": "untargeted_control",
+      "count": 6,
+      "brief": {
+        "directions": [
+          "客服",
+          "投资",
+          "贷款",
+          "钓鱼",
+          "平台交易",
+          "多轮"
+        ],
+        "do_not_disclose_cluster": true
+      },
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  },
+  "s36-challenger-untargeted_control-2": {
+    "system": "你是中文金融反诈Challenger。按计划生成互不重复的合成压力题，不泄漏答案，不含真实个人信息、账号或网址，证据必须逐字来自text。只返回JSON：{\"cases\":[{\"case_id\":\"\",\"scenario\":\"\",\"text\":\"\",\"dialogue_turns\":[],\"label\":\"fraud|normal|insufficient\",\"fraud_type\":\"normal|insufficient|impersonated_customer_service|loan_or_credit|fake_investment|impersonated_acquaintance_or_leader|task_rebate|impersonated_law_enforcement|phishing_or_account_takeover|ticket_game_virtual_goods|other_fraud\",\"risk_level\":\"low|medium|high\",\"difficulty\":\"Easy|Standard|Hard\",\"multi_turn\":false,\"distractor\":true,\"decisive_evidence\":[],\"counter_evidence\":[],\"missing_information\":[],\"intended_failure_mode\":\"\"}]}。",
+    "payload": {
+      "task_id": "s36-challenger-untargeted_control-2",
+      "round_id": "SELF-EVO-R2",
+      "generation_group": "untargeted_control",
+      "count": 6,
+      "brief": {
+        "directions": [
+          "客服",
+          "投资",
+          "贷款",
+          "钓鱼",
+          "平台交易",
+          "多轮"
+        ],
+        "do_not_disclose_cluster": true
+      },
+      "forbidden_sources": [
+        "formal_test",
+        "old_validation",
+        "old_holdout"
+      ]
+    }
+  }
 }

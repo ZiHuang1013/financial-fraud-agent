@@ -32,3 +32,7 @@ def test_skill_extraction_and_development_gates_are_strict():
     assert candidate_status()=="candidate"
     assert not development_passed(4,4,4,0,0,0,0,False,True)
     assert development_passed(6,4,4,1,.01,0,.01,False,True)
+
+def test_local_validator_rejects_non_string_text_without_crashing():
+    case={"case_id":"X2","generation_group":"targeted","text":["bad"],"label":"fraud","fraud_type":"other_fraud","risk_level":"high","difficulty":"Hard"}
+    assert validate_case(case,[]) == ["schema_text_not_string"]

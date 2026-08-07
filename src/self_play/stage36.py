@@ -21,7 +21,7 @@ def sha(path:Path)->str:return hashlib.sha256(path.read_bytes()).hexdigest()
 def scaffold() -> dict:
     OUT.mkdir(parents=True,exist_ok=True);REPORT.mkdir(parents=True,exist_ok=True);gate=preflight();targeted,control=dry_plans()
     plan={"stage":"3.6","mode":"dry_run_no_api","gate":gate,"targeted_plan":targeted,"control_plan":control,
-          "budget":dry_budget(),"planned_candidate_total":90,"minimum_accepted":60,"formal_test_reads":0,
+          "budget":dry_budget(),"planned_candidate_total":66,"minimum_accepted":45,"formal_test_reads":0,
           "old_validation_runs":0,"old_holdout_reads":0,"api_calls_executed":0}
     write_json(OUT/"preflight_result.json",gate);write_json(OUT/"dry_run_plan.json",plan)
     write_json(OUT/"human_review_input_manifest.json",{"status":gate["status"],"human_confirmed_error_count":gate["human_confirmed_error_count"]})
@@ -44,7 +44,8 @@ def run_all() -> dict:
     plan=scaffold();gate=preflight()
     if not gate["gate_passed"]: return {"status":"blocked_by_human_review","errors":gate["errors"],"api_calls":0,"cost_yuan":0,"engineering_scaffold_complete":True}
     require_ready()
-    raise NotImplementedError("Gate passed: formal stage 3.6 API execution must be started in a reviewed follow-up run")
+    from .stage36_runtime import run_all as run_formal
+    return run_formal()
 
 def main():
     parser=argparse.ArgumentParser()

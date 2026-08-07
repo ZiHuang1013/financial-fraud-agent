@@ -1,20 +1,7 @@
 {
-  "status": "ready_for_execution",
-  "reason": [
-    "human_review_not_frozen",
-    "reviewer_a_incomplete",
-    "reviewer_b_incomplete",
-    "no_human_confirmed_errors"
-  ],
-  "review_basis": "five_model_consensus",
-  "not_executed": [
-    "planner_api",
-    "challenger",
-    "judges",
-    "solver",
-    "skill_extraction",
-    "skill_validation"
-  ],
+  "candidate_007": "revise",
+  "candidate_008": "merge_into_007",
+  "new_candidates": 0,
   "accepted_skill_created": false,
-  "sk002_modified": false
+  "recommend_stage37": false
 }

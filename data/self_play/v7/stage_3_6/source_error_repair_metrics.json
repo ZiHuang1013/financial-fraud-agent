@@ -1,0 +1,60 @@
+{
+  "base": {
+    "source_total": 6,
+    "source_fixed": 2,
+    "source_fixed_case_ids": [
+      "S35-04-004",
+      "S35-02-009"
+    ]
+  },
+  "sk002": {
+    "source_total": 6,
+    "source_fixed": 2,
+    "source_fixed_case_ids": [
+      "S35-02-009",
+      "S35-04-010"
+    ]
+  },
+  "old_007": {
+    "source_total": 6,
+    "source_fixed": 3,
+    "source_fixed_case_ids": [
+      "S35-02-009",
+      "S35-04-010",
+      "S35-05-003"
+    ]
+  },
+  "revised_007": {
+    "source_total": 6,
+    "source_fixed": 2,
+    "source_fixed_case_ids": [
+      "S35-04-010",
+      "S35-05-003"
+    ]
+  },
+  "old_008": {
+    "source_total": 6,
+    "source_fixed": 2,
+    "source_fixed_case_ids": [
+      "S35-04-004",
+      "S35-02-009"
+    ]
+  },
+  "skill_combination": {
+    "source_total": 6,
+    "source_fixed": 1,
+    "source_fixed_case_ids": [
+      "S35-02-001"
+    ]
+  },
+  "all_skills": {
+    "source_total": 6,
+    "source_fixed": 4,
+    "source_fixed_case_ids": [
+      "S35-02-001",
+      "S35-04-007",
+      "S35-04-010",
+      "S35-05-003"
+    ]
+  }
+}

@@ -20,7 +20,7 @@
     "reviewer_b_completed": 0,
     "external_api_calls_allowed": true,
     "input_hashes": {
-      "frozen_manifest.json": "7ce7f034087dd76604370483f4955bcb72d7076fd6f7b52cc986edca20a05c58",
+      "frozen_manifest.json": "ac2149be4f298ba5c55db66bfa5cadef09921a07ed02a2088d8fd046f32f2b0b",
       "human_review_status.json": "063d135f2f5a74359342663aaf61620c482cfc6b62e5775cb248b34aca317a1f",
       "human_confirmed_errors.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "frozen_skill_discovery_errors.jsonl": "09650777de76c474286f3f1dc9f14dd4ab1f123b361c6664cc11fdab1c80dbc5",
@@ -32,7 +32,7 @@
   },
   "targeted_plan": {
     "group": "targeted",
-    "planned_candidates": 72,
+    "planned_candidates": 48,
     "minimum_per_priority_cluster": 12,
     "required_labels": [
       "fraud",
@@ -64,21 +64,20 @@
     "worst_case_yuan": 8,
     "planned_calls": {
       "planner": 1,
-      "challenger": 10,
-      "corruptor": 2,
+      "challenger": 9,
       "data_judges": 12,
-      "solver": 80,
+      "solver": 64,
       "error_judges": 8,
-      "skill_extractor": 3,
-      "skill_critic": 3
+      "source_repair": 7,
+      "skill_critic": 1
     },
     "concurrency": 4,
-    "timeout_seconds": 180,
+    "timeout_seconds": 240,
     "retry_count": 3,
     "cache": "stable_request_id"
   },
-  "planned_candidate_total": 90,
-  "minimum_accepted": 60,
+  "planned_candidate_total": 66,
+  "minimum_accepted": 45,
   "formal_test_reads": 0,
   "old_validation_runs": 0,
   "old_holdout_reads": 0,

@@ -2,5 +2,7 @@
   "formal_test_read": false,
   "old_validation_run": false,
   "old_holdout_read": false,
-  "external_api_calls": 0
+  "only_frozen_consensus_errors_used": true,
+  "excluded_majority_rejected_disputed": true,
+  "external_api_calls": 95
 }

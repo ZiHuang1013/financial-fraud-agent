@@ -1,3 +1,13 @@
 # COST AND LATENCY REPORT
 
-3.6门禁状态：ready；依据：five_model_consensus。工程框架和Dry Run已完成；本次未执行正式3.6 API调用。
+```json
+{
+  "api_calls": 95,
+  "api_failures": 0,
+  "input_tokens": 166817,
+  "output_tokens": 259071,
+  "estimated_cost_yuan": 2.061148,
+  "average_latency_ms": 46886.0,
+  "p95_latency_ms": 117353
+}
+```

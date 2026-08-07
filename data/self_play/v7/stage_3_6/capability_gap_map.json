@@ -1,20 +1,15 @@
 {
-  "status": "ready_for_execution",
-  "reason": [
-    "human_review_not_frozen",
-    "reviewer_a_incomplete",
-    "reviewer_b_incomplete",
-    "no_human_confirmed_errors"
-  ],
-  "review_basis": "five_model_consensus",
-  "not_executed": [
-    "planner_api",
-    "challenger",
-    "judges",
-    "solver",
-    "skill_extraction",
-    "skill_validation"
-  ],
-  "accepted_skill_created": false,
-  "sk002_modified": false
+  "source_error_count": 6,
+  "primary_cluster": {
+    "id": "ERR-CLUSTER-001",
+    "count": 4
+  },
+  "observation_only": {
+    "id": "new_cluster_candidate",
+    "count": 2
+  },
+  "root_causes": [
+    "风险词过度反应",
+    "信息不足边界失守"
+  ]
 }

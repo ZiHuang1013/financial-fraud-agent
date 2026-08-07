@@ -6,6 +6,7 @@ from difflib import SequenceMatcher
 
 def validate_case(case: dict, existing_texts: list[str]) -> list[str]:
     errors=[]; text=case.get("text", "")
+    if not isinstance(text, str): return ["schema_text_not_string"]
     for key in ("case_id", "generation_group", "text", "label", "fraud_type", "risk_level", "difficulty"):
         if not case.get(key): errors.append("missing:"+key)
     if re.search(r"1[3-9]\d{9}|\d{15,19}|https?://\S+", text): errors.append("pii_or_real_url")

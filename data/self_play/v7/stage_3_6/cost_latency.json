@@ -1,20 +1,9 @@
 {
-  "status": "ready_for_execution",
-  "reason": [
-    "human_review_not_frozen",
-    "reviewer_a_incomplete",
-    "reviewer_b_incomplete",
-    "no_human_confirmed_errors"
-  ],
-  "review_basis": "five_model_consensus",
-  "not_executed": [
-    "planner_api",
-    "challenger",
-    "judges",
-    "solver",
-    "skill_extraction",
-    "skill_validation"
-  ],
-  "accepted_skill_created": false,
-  "sk002_modified": false
+  "api_calls": 95,
+  "api_failures": 0,
+  "input_tokens": 166817,
+  "output_tokens": 259071,
+  "estimated_cost_yuan": 2.061148,
+  "average_latency_ms": 46886.0,
+  "p95_latency_ms": 117353
 }
