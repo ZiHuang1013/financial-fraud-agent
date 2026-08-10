@@ -1,0 +1,191 @@
+{
+  "skill_id": "LIB-SK-002",
+  "version": "0.1.0",
+  "status": "candidate",
+  "display_name": "身份冒充与可信渠道核验",
+  "category": "scenario",
+  "purpose": "识别身份冒充并要求通过原有、官方且独立的渠道核验身份和收款主体。",
+  "project_role": "受控Skill演化中的候选银行风控能力；用于交易前识别、解释或干预建议，不是产品本体。",
+  "lineage": {
+    "derived_from_existing_skills": [
+      "SK002@2.0.0"
+    ],
+    "derived_from_experiments": [
+      "stage_3_7"
+    ],
+    "derived_from_case_ids": [
+      "CN-F0022",
+      "CN-F0016",
+      "CN-F0017",
+      "CN-F0018",
+      "CN-F0021",
+      "S37-01-01-001",
+      "S37-01-01-004",
+      "S37-01-02-007",
+      "CN-N0004",
+      "CN-N0014",
+      "S37-01-01-008",
+      "CN-N0001",
+      "CN-I0007",
+      "CN-I0009",
+      "CN-I0010"
+    ]
+  },
+  "evidence_summary": {
+    "total_support_cases": 15,
+    "fraud_cases": 8,
+    "normal_cases": 4,
+    "insufficient_cases": 3,
+    "real_or_authoritative_cases": 1,
+    "synthetic_cases": 14,
+    "hard_cases": 7,
+    "multi_turn_cases": 5
+  },
+  "applicable_when": [
+    "对方以领导、亲友、客服、公检法或机构人员身份提出敏感要求时"
+  ],
+  "not_applicable_when": [
+    "不存在身份主张或身份与风险行为无关时"
+  ],
+  "required_input_signals": [
+    "text",
+    "claimed_identity"
+  ],
+  "optional_input_signals": [
+    "payee_name",
+    "official_channel_verification"
+  ],
+  "decision_steps": [
+    "提取对方自称身份、联系方式和请求事项。",
+    "检查是否催促绕过原有流程或要求保密。",
+    "比较身份主体、业务主体与收款主体是否一致。",
+    "要求通过原有联系人、官方App、官网电话、OA或线下渠道独立核验。"
+  ],
+  "positive_risk_signals": [
+    "可验证的危险行为、异常资金流或相互印证的多源风险信号"
+  ],
+  "counter_signals": [
+    "官方原渠道核验成功",
+    "身份、业务和收款主体一致",
+    "不存在敏感操作或异常资金要求"
+  ],
+  "normal_case_protection": [
+    "风险关键词本身不等于诈骗；充分、可独立核验的正常证据不得被弱风险词覆盖。"
+  ],
+  "insufficient_boundary": [
+    "关键身份、渠道、收款主体或敏感操作信息缺失且诈骗与正常解释都合理时输出insufficient并追问。"
+  ],
+  "fraud_recall_protection": [
+    "明确索要验证码、密码、远控、陌生账户付款或高收益资金闭环时不得因正常措辞降级。"
+  ],
+  "multi_turn_guidance": [
+    "按时间顺序和角色累积证据，以后期决定性行为更新风险。"
+  ],
+  "follow_up_questions": [
+    "能否通过原有官方渠道独立核验身份和业务？",
+    "是否要求提供验证码、共享屏幕、安装软件或向陌生账户付款？"
+  ],
+  "risk_level_guidance": [
+    "单一弱信号不直接定高风险；多个独立信号形成闭环或出现硬风险行为时升级。"
+  ],
+  "recommended_business_actions": {
+    "low": [
+      "放行并留痕"
+    ],
+    "medium": [
+      "情境化提醒",
+      "针对性追问",
+      "加强认证"
+    ],
+    "high": [
+      "建议暂停交易",
+      "转人工核验",
+      "保存证据"
+    ]
+  },
+  "prohibited_actions": [
+    "不得由生成式模型单独冻结账户或实施不可逆处置",
+    "不得声称读取未经授权的真实短信或银行内部数据"
+  ],
+  "conflicts_with": [
+    "LIB-SK-001",
+    "LIB-SK-003",
+    "LIB-SK-004",
+    "LIB-SK-005",
+    "LIB-SK-006"
+  ],
+  "conflict_resolution": [
+    "硬风险行为优先于关键词；充分正常证据保护；不确定时追问；单次按需加载1至3个Skill。"
+  ],
+  "router_metadata": {
+    "route_when": [
+      "对方以领导、亲友、客服、公检法或机构人员身份提出敏感要求时"
+    ],
+    "do_not_route_when": [
+      "不存在身份主张或身份与风险行为无关时"
+    ],
+    "priority": 2,
+    "required_fields": [
+      "text",
+      "claimed_identity"
+    ]
+  },
+  "support_case_ids": [
+    "CN-F0022",
+    "CN-F0016",
+    "CN-F0017",
+    "CN-F0018",
+    "CN-F0021",
+    "S37-01-01-001",
+    "S37-01-01-004",
+    "S37-01-02-007",
+    "CN-N0004",
+    "CN-N0014",
+    "S37-01-01-008",
+    "CN-N0001",
+    "CN-I0007",
+    "CN-I0009",
+    "CN-I0010"
+  ],
+  "construction_case_ids": [
+    "CN-F0018",
+    "CN-F0021",
+    "S37-01-01-004",
+    "S37-01-02-007",
+    "CN-N0001",
+    "CN-I0007"
+  ],
+  "development_case_ids": [
+    "CN-F0022",
+    "CN-F0016",
+    "CN-N0004",
+    "CN-N0014",
+    "CN-I0009",
+    "CN-I0010"
+  ],
+  "conflict_case_ids": [
+    "CN-F0017",
+    "S37-01-01-001",
+    "S37-01-01-008"
+  ],
+  "known_risks": [
+    "候选Skill可能与其他Skill产生提示干扰，必须在下一阶段比较Base、全加载和按需加载。"
+  ],
+  "known_limitations": [
+    "案例为开发或合成材料，尚未经过正式封存集验证。"
+  ],
+  "forbidden_claims": [
+    "已生产部署",
+    "已通过正式测试",
+    "可替代银行规则或人工审批"
+  ],
+  "approval_status": "not_approved",
+  "formal_test_validated": false,
+  "production_ready": false,
+  "version_history": [
+    {
+      "version": "0.1.0",
+      "change": "initial competition candidate"
+    }
+  ]
+}

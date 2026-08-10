@@ -1,0 +1,86 @@
+{
+  "stage": "3.8.1",
+  "status": "completed",
+  "skill_count": 6,
+  "candidate_count": 6,
+  "accepted_count": 0,
+  "coverage": {
+    "LIB-SK-001": {
+      "total_support_cases": 15,
+      "fraud_cases": 8,
+      "normal_cases": 4,
+      "insufficient_cases": 3,
+      "real_or_authoritative_cases": 0,
+      "synthetic_cases": 15,
+      "hard_cases": 10,
+      "multi_turn_cases": 1
+    },
+    "LIB-SK-002": {
+      "total_support_cases": 15,
+      "fraud_cases": 8,
+      "normal_cases": 4,
+      "insufficient_cases": 3,
+      "real_or_authoritative_cases": 1,
+      "synthetic_cases": 14,
+      "hard_cases": 7,
+      "multi_turn_cases": 5
+    },
+    "LIB-SK-003": {
+      "total_support_cases": 15,
+      "fraud_cases": 8,
+      "normal_cases": 4,
+      "insufficient_cases": 3,
+      "real_or_authoritative_cases": 5,
+      "synthetic_cases": 10,
+      "hard_cases": 3,
+      "multi_turn_cases": 1
+    },
+    "LIB-SK-004": {
+      "total_support_cases": 15,
+      "fraud_cases": 8,
+      "normal_cases": 4,
+      "insufficient_cases": 3,
+      "real_or_authoritative_cases": 5,
+      "synthetic_cases": 10,
+      "hard_cases": 2,
+      "multi_turn_cases": 1
+    },
+    "LIB-SK-005": {
+      "total_support_cases": 15,
+      "fraud_cases": 8,
+      "normal_cases": 4,
+      "insufficient_cases": 3,
+      "real_or_authoritative_cases": 0,
+      "synthetic_cases": 15,
+      "hard_cases": 7,
+      "multi_turn_cases": 15
+    },
+    "LIB-SK-006": {
+      "total_support_cases": 15,
+      "fraud_cases": 8,
+      "normal_cases": 4,
+      "insufficient_cases": 3,
+      "real_or_authoritative_cases": 0,
+      "synthetic_cases": 15,
+      "hard_cases": 8,
+      "multi_turn_cases": 9
+    }
+  },
+  "quality_checks": {
+    "exactly_six": true,
+    "unique_ids": true,
+    "required_fields": true,
+    "all_case_ids_exist": true,
+    "formal_test_excluded": true,
+    "role_isolation": true,
+    "global_role_consistency": true,
+    "all_candidate": true,
+    "not_formal_validated": true,
+    "not_production_ready": true,
+    "high_impact_boundary": true,
+    "source_skill_hashes_unchanged": true,
+    "challenger_called": false,
+    "external_api_called": false,
+    "accepted_skill_created": false
+  }
+}

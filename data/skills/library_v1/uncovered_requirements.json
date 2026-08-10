@@ -1,0 +1,32 @@
+[
+  {
+    "skill_id": "LIB-SK-001",
+    "missing": [],
+    "status": "minimum_met"
+  },
+  {
+    "skill_id": "LIB-SK-002",
+    "missing": [],
+    "status": "minimum_met"
+  },
+  {
+    "skill_id": "LIB-SK-003",
+    "missing": [],
+    "status": "minimum_met"
+  },
+  {
+    "skill_id": "LIB-SK-004",
+    "missing": [],
+    "status": "minimum_met"
+  },
+  {
+    "skill_id": "LIB-SK-005",
+    "missing": [],
+    "status": "minimum_met"
+  },
+  {
+    "skill_id": "LIB-SK-006",
+    "missing": [],
+    "status": "minimum_met"
+  }
+]

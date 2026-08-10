@@ -1,0 +1,96 @@
+{
+  "max_skills_per_request": 3,
+  "default_load_all": false,
+  "pairs": [
+    {
+      "skill_a": "LIB-SK-001",
+      "skill_b": "LIB-SK-002",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-001",
+      "skill_b": "LIB-SK-003",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-001",
+      "skill_b": "LIB-SK-004",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-001",
+      "skill_b": "LIB-SK-005",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-001",
+      "skill_b": "LIB-SK-006",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-002",
+      "skill_b": "LIB-SK-003",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-002",
+      "skill_b": "LIB-SK-004",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-002",
+      "skill_b": "LIB-SK-005",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-002",
+      "skill_b": "LIB-SK-006",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-003",
+      "skill_b": "LIB-SK-004",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-003",
+      "skill_b": "LIB-SK-005",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-003",
+      "skill_b": "LIB-SK-006",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-004",
+      "skill_b": "LIB-SK-005",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-004",
+      "skill_b": "LIB-SK-006",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    },
+    {
+      "skill_a": "LIB-SK-005",
+      "skill_b": "LIB-SK-006",
+      "can_co_load": true,
+      "resolution": "按输入信号路由；硬风险优先，充分正常证据保护，最多加载3个Skill。"
+    }
+  ]
+}
