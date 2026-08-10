@@ -1,0 +1,56 @@
+[
+  {
+    "skill_id": "AUTO-SK-R1-001",
+    "case_count": 30,
+    "fixed_errors": 6,
+    "new_errors": 4,
+    "isolated_fixes": 0,
+    "normal_false_positives": 1,
+    "fraud_misses": 3,
+    "insufficient_forced_decisions": 0,
+    "risk_level_changes": 0,
+    "intervention_improvements": 0,
+    "intervention_overreactions": 0,
+    "token_delta": 0,
+    "latency_delta": 0,
+    "api_failure_rate": 0.0,
+    "critic_decision": "accept",
+    "new_clear_fraud_misses": 3,
+    "severe_normal_interventions": 0,
+    "fixed_case_ids": [
+      "VAL-insufficient-CN-I0001",
+      "VAL-insufficient-CN-I0002",
+      "VAL-insufficient-CN-I0003",
+      "VAL-insufficient-CN-I0004",
+      "VAL-insufficient-CN-I0005",
+      "VAL-insufficient-CN-I0006"
+    ],
+    "new_error_case_ids": [
+      "S391-T2-03",
+      "S391-T2-06",
+      "S391-T3-06",
+      "VAL-normal-CN-N0004"
+    ]
+  },
+  {
+    "skill_id": "AUTO-SK-R1-002",
+    "case_count": 30,
+    "fixed_errors": 0,
+    "new_errors": 0,
+    "isolated_fixes": 0,
+    "normal_false_positives": 0,
+    "fraud_misses": 0,
+    "insufficient_forced_decisions": 0,
+    "risk_level_changes": 0,
+    "intervention_improvements": 0,
+    "intervention_overreactions": 0,
+    "token_delta": 0,
+    "latency_delta": 0,
+    "api_failure_rate": 1,
+    "critic_decision": "reject",
+    "new_clear_fraud_misses": 0,
+    "severe_normal_interventions": 0,
+    "fixed_case_ids": [],
+    "new_error_case_ids": []
+  }
+]

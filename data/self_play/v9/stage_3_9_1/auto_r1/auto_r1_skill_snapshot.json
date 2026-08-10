@@ -1,0 +1,9 @@
+{
+  "skill_snapshot_id": "AUTO-R1@1.0.0",
+  "accepted_skill_ids": [],
+  "skill_versions": {},
+  "content_hashes": {},
+  "previous_version": "Base",
+  "rollback_target": "Base",
+  "empty_snapshot": true
+}

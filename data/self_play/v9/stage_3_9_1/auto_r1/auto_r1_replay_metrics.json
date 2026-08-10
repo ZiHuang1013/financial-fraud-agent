@@ -1,0 +1,12 @@
+{
+  "case_count": 66,
+  "valid": 66,
+  "accuracy": 0.9394,
+  "fraud_precision": 0.9722,
+  "fraud_recall": 1.0,
+  "fraud_f1": 0.9859,
+  "normal_false_positive_rate": 0.0,
+  "insufficient_accuracy": 0.9,
+  "risk_accuracy": 0.8939,
+  "api_error_rate": 0.0
+}

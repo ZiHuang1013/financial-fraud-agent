@@ -1,0 +1,19 @@
+{
+  "stage": "3.9.1",
+  "serves_mainline_step": "第一轮完整自进化",
+  "input_solver": "Base",
+  "input_domain_skill_count": 0,
+  "expert_seed_loaded_into_auto_arm": false,
+  "uses_current_solver_trajectory": true,
+  "challenger_generates_new_probes": true,
+  "data_judges_independent": true,
+  "error_judges_independent": true,
+  "skill_generated_from_confirmed_failures": true,
+  "skill_isolated_validation_required": true,
+  "historical_replay_required": true,
+  "uses_formal_test": false,
+  "fraud_risk_intervention_separated": true,
+  "expected_output": "Auto-R1",
+  "alignment_result": "pass",
+  "blocking_issues": []
+}

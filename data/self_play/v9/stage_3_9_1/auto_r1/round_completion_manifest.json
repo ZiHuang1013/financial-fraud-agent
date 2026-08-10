@@ -1,0 +1,17 @@
+{
+  "round_id": "R1",
+  "input_solver": "Base",
+  "output_solver": "Auto-R1",
+  "step_status": {
+    "track_and_boundary_freeze": "completed",
+    "challenger_generation": "completed",
+    "data_judge_review": "completed",
+    "current_solver_answer": "completed",
+    "dual_error_judge_confirmation": "completed",
+    "failure_clustering_and_auto_skill_proposal": "completed",
+    "skill_critic_and_isolated_validation": "completed",
+    "agent_update_and_historical_replay": "completed"
+  },
+  "skill_snapshot": "AUTO-R1@1.0.0",
+  "completed": true
+}

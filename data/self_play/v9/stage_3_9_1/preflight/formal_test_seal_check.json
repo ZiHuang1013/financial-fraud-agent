@@ -1,0 +1,9 @@
+{
+  "manifest_path": "data\\self_play\\v1\\manifests\\frozen_test_manifest.json",
+  "case_count": 40,
+  "file_sha256": "1c1f4cf7776e677ecd4964cd00546e6fff108fff02b53ac1e74989ffec5d78da",
+  "contains_test_text": false,
+  "sealed": true,
+  "content_read": false,
+  "one_time_lock_required": true
+}

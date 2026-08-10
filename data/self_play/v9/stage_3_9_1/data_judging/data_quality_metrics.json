@@ -1,0 +1,13 @@
+{
+  "local_valid": 40,
+  "accepted": 36,
+  "rejected": 4,
+  "disagreements": 4,
+  "discovery": 24,
+  "isolated": 12,
+  "labels": {
+    "normal": 11,
+    "fraud": 21,
+    "insufficient": 4
+  }
+}

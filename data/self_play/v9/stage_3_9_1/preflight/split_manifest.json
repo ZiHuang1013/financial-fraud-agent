@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "context_pool": 174,
+    "historical_replay": 43,
+    "easy_probe": 45,
+    "hard_probe": 41,
+    "normal_guard": 70,
+    "insufficient_guard": 20
+  },
+  "formal_test_excluded": true
+}
