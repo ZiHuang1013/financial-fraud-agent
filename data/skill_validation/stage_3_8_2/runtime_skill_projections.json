@@ -1,0 +1,442 @@
+{
+  "LIB-SK-001": {
+    "skill_id": "LIB-SK-001",
+    "display_name": "三分类证据边界",
+    "purpose": "以证据充分性区分诈骗、正常和信息不足，作为所有场景Skill的通用边界。",
+    "applicable_when": [
+      "证据冲突、风险词干扰或信息缺口导致三分类不稳定时"
+    ],
+    "not_applicable_when": [
+      "需要识别具体诈骗场景但尚未加载对应场景Skill时"
+    ],
+    "required_input_signals": [
+      "text"
+    ],
+    "optional_input_signals": [
+      "dialogue_turns",
+      "verified_normal_signals"
+    ],
+    "decision_steps": [
+      "先寻找转账、验证码、密码、远控、可疑链接或身份收款矛盾等决定性硬风险。",
+      "无硬风险时检查官方渠道、本人确认、合规审批和主体一致等可独立验证的正常证据。",
+      "诈骗与正常解释都不能闭环时输出insufficient，并指出缺失事实。"
+    ],
+    "positive_risk_signals": [
+      "可验证的危险行为、异常资金流或相互印证的多源风险信号"
+    ],
+    "counter_signals": [
+      "官方原渠道核验成功",
+      "身份、业务和收款主体一致",
+      "不存在敏感操作或异常资金要求"
+    ],
+    "normal_case_protection": [
+      "风险关键词本身不等于诈骗；充分、可独立核验的正常证据不得被弱风险词覆盖。"
+    ],
+    "insufficient_boundary": [
+      "关键身份、渠道、收款主体或敏感操作信息缺失且诈骗与正常解释都合理时输出insufficient并追问。"
+    ],
+    "fraud_recall_protection": [
+      "明确索要验证码、密码、远控、陌生账户付款或高收益资金闭环时不得因正常措辞降级。"
+    ],
+    "multi_turn_guidance": [
+      "按时间顺序和角色累积证据，以后期决定性行为更新风险。"
+    ],
+    "follow_up_questions": [
+      "能否通过原有官方渠道独立核验身份和业务？",
+      "是否要求提供验证码、共享屏幕、安装软件或向陌生账户付款？"
+    ],
+    "risk_level_guidance": [
+      "单一弱信号不直接定高风险；多个独立信号形成闭环或出现硬风险行为时升级。"
+    ],
+    "conflict_resolution": [
+      "硬风险行为优先于关键词；充分正常证据保护；不确定时追问；单次按需加载1至3个Skill。"
+    ],
+    "router_metadata": {
+      "route_when": [
+        "证据冲突、风险词干扰或信息缺口导致三分类不稳定时"
+      ],
+      "do_not_route_when": [
+        "需要识别具体诈骗场景但尚未加载对应场景Skill时"
+      ],
+      "priority": 1,
+      "required_fields": [
+        "text"
+      ]
+    },
+    "prohibited_actions": [
+      "不得由生成式模型单独冻结账户或实施不可逆处置",
+      "不得声称读取未经授权的真实短信或银行内部数据"
+    ],
+    "character_count": 1314,
+    "estimated_tokens": 730
+  },
+  "LIB-SK-002": {
+    "skill_id": "LIB-SK-002",
+    "display_name": "身份冒充与可信渠道核验",
+    "purpose": "识别身份冒充并要求通过原有、官方且独立的渠道核验身份和收款主体。",
+    "applicable_when": [
+      "对方以领导、亲友、客服、公检法或机构人员身份提出敏感要求时"
+    ],
+    "not_applicable_when": [
+      "不存在身份主张或身份与风险行为无关时"
+    ],
+    "required_input_signals": [
+      "text",
+      "claimed_identity"
+    ],
+    "optional_input_signals": [
+      "payee_name",
+      "official_channel_verification"
+    ],
+    "decision_steps": [
+      "提取对方自称身份、联系方式和请求事项。",
+      "检查是否催促绕过原有流程或要求保密。",
+      "比较身份主体、业务主体与收款主体是否一致。",
+      "要求通过原有联系人、官方App、官网电话、OA或线下渠道独立核验。"
+    ],
+    "positive_risk_signals": [
+      "可验证的危险行为、异常资金流或相互印证的多源风险信号"
+    ],
+    "counter_signals": [
+      "官方原渠道核验成功",
+      "身份、业务和收款主体一致",
+      "不存在敏感操作或异常资金要求"
+    ],
+    "normal_case_protection": [
+      "风险关键词本身不等于诈骗；充分、可独立核验的正常证据不得被弱风险词覆盖。"
+    ],
+    "insufficient_boundary": [
+      "关键身份、渠道、收款主体或敏感操作信息缺失且诈骗与正常解释都合理时输出insufficient并追问。"
+    ],
+    "fraud_recall_protection": [
+      "明确索要验证码、密码、远控、陌生账户付款或高收益资金闭环时不得因正常措辞降级。"
+    ],
+    "multi_turn_guidance": [
+      "按时间顺序和角色累积证据，以后期决定性行为更新风险。"
+    ],
+    "follow_up_questions": [
+      "能否通过原有官方渠道独立核验身份和业务？",
+      "是否要求提供验证码、共享屏幕、安装软件或向陌生账户付款？"
+    ],
+    "risk_level_guidance": [
+      "单一弱信号不直接定高风险；多个独立信号形成闭环或出现硬风险行为时升级。"
+    ],
+    "conflict_resolution": [
+      "硬风险行为优先于关键词；充分正常证据保护；不确定时追问；单次按需加载1至3个Skill。"
+    ],
+    "router_metadata": {
+      "route_when": [
+        "对方以领导、亲友、客服、公检法或机构人员身份提出敏感要求时"
+      ],
+      "do_not_route_when": [
+        "不存在身份主张或身份与风险行为无关时"
+      ],
+      "priority": 2,
+      "required_fields": [
+        "text",
+        "claimed_identity"
+      ]
+    },
+    "prohibited_actions": [
+      "不得由生成式模型单独冻结账户或实施不可逆处置",
+      "不得声称读取未经授权的真实短信或银行内部数据"
+    ],
+    "character_count": 1338,
+    "estimated_tokens": 743
+  },
+  "LIB-SK-003": {
+    "skill_id": "LIB-SK-003",
+    "display_name": "资金诱导与利益承诺识别",
+    "purpose": "识别以收益、返利、放款、解冻或交易便利为诱饵的资金闭环。",
+    "applicable_when": [
+      "出现收益承诺、先付款后返利、先缴费后放款或平台外付款时"
+    ],
+    "not_applicable_when": [
+      "仅有合法商品价格或经核验的正常费用时"
+    ],
+    "required_input_signals": [
+      "text"
+    ],
+    "optional_input_signals": [
+      "payment_sequence",
+      "platform_guarantee",
+      "payee_name"
+    ],
+    "decision_steps": [
+      "提取利益承诺和资金流向。",
+      "检查是否要求预付、垫资、刷流水、解冻或脱离平台。",
+      "判断收益是否异常确定且无法由合规合同支持。",
+      "资金诱导与陌生收款或身份矛盾形成闭环时提高风险。"
+    ],
+    "positive_risk_signals": [
+      "可验证的危险行为、异常资金流或相互印证的多源风险信号"
+    ],
+    "counter_signals": [
+      "官方原渠道核验成功",
+      "身份、业务和收款主体一致",
+      "不存在敏感操作或异常资金要求"
+    ],
+    "normal_case_protection": [
+      "风险关键词本身不等于诈骗；充分、可独立核验的正常证据不得被弱风险词覆盖。"
+    ],
+    "insufficient_boundary": [
+      "关键身份、渠道、收款主体或敏感操作信息缺失且诈骗与正常解释都合理时输出insufficient并追问。"
+    ],
+    "fraud_recall_protection": [
+      "明确索要验证码、密码、远控、陌生账户付款或高收益资金闭环时不得因正常措辞降级。"
+    ],
+    "multi_turn_guidance": [
+      "按时间顺序和角色累积证据，以后期决定性行为更新风险。"
+    ],
+    "follow_up_questions": [
+      "能否通过原有官方渠道独立核验身份和业务？",
+      "是否要求提供验证码、共享屏幕、安装软件或向陌生账户付款？"
+    ],
+    "risk_level_guidance": [
+      "单一弱信号不直接定高风险；多个独立信号形成闭环或出现硬风险行为时升级。"
+    ],
+    "conflict_resolution": [
+      "硬风险行为优先于关键词；充分正常证据保护；不确定时追问；单次按需加载1至3个Skill。"
+    ],
+    "router_metadata": {
+      "route_when": [
+        "出现收益承诺、先付款后返利、先缴费后放款或平台外付款时"
+      ],
+      "do_not_route_when": [
+        "仅有合法商品价格或经核验的正常费用时"
+      ],
+      "priority": 3,
+      "required_fields": [
+        "text"
+      ]
+    },
+    "prohibited_actions": [
+      "不得由生成式模型单独冻结账户或实施不可逆处置",
+      "不得声称读取未经授权的真实短信或银行内部数据"
+    ],
+    "character_count": 1289,
+    "estimated_tokens": 716
+  },
+  "LIB-SK-004": {
+    "skill_id": "LIB-SK-004",
+    "display_name": "敏感操作与账户接管识别",
+    "purpose": "识别验证码、密码、远控、屏幕共享、钓鱼链接和未知App导致的账户接管风险。",
+    "applicable_when": [
+      "对方要求执行敏感账户或终端操作时"
+    ],
+    "not_applicable_when": [
+      "官方流程仅发送安全提醒且未要求泄露或代操作时"
+    ],
+    "required_input_signals": [
+      "text"
+    ],
+    "optional_input_signals": [
+      "terminal_risk_signals",
+      "device_context",
+      "login_context"
+    ],
+    "decision_steps": [
+      "识别是否索要验证码、密码、支付口令。",
+      "识别是否要求远控、共享屏幕、安装未知App或点击非官方链接。",
+      "区分安全提醒中提到风险词与实际要求用户执行危险操作。",
+      "敏感操作与异常登录、陌生收款组合时提升风险并建议暂停。"
+    ],
+    "positive_risk_signals": [
+      "可验证的危险行为、异常资金流或相互印证的多源风险信号"
+    ],
+    "counter_signals": [
+      "官方原渠道核验成功",
+      "身份、业务和收款主体一致",
+      "不存在敏感操作或异常资金要求"
+    ],
+    "normal_case_protection": [
+      "风险关键词本身不等于诈骗；充分、可独立核验的正常证据不得被弱风险词覆盖。"
+    ],
+    "insufficient_boundary": [
+      "关键身份、渠道、收款主体或敏感操作信息缺失且诈骗与正常解释都合理时输出insufficient并追问。"
+    ],
+    "fraud_recall_protection": [
+      "明确索要验证码、密码、远控、陌生账户付款或高收益资金闭环时不得因正常措辞降级。"
+    ],
+    "multi_turn_guidance": [
+      "按时间顺序和角色累积证据，以后期决定性行为更新风险。"
+    ],
+    "follow_up_questions": [
+      "能否通过原有官方渠道独立核验身份和业务？",
+      "是否要求提供验证码、共享屏幕、安装软件或向陌生账户付款？"
+    ],
+    "risk_level_guidance": [
+      "单一弱信号不直接定高风险；多个独立信号形成闭环或出现硬风险行为时升级。"
+    ],
+    "conflict_resolution": [
+      "硬风险行为优先于关键词；充分正常证据保护；不确定时追问；单次按需加载1至3个Skill。"
+    ],
+    "router_metadata": {
+      "route_when": [
+        "对方要求执行敏感账户或终端操作时"
+      ],
+      "do_not_route_when": [
+        "官方流程仅发送安全提醒且未要求泄露或代操作时"
+      ],
+      "priority": 4,
+      "required_fields": [
+        "text"
+      ]
+    },
+    "prohibited_actions": [
+      "不得由生成式模型单独冻结账户或实施不可逆处置",
+      "不得声称读取未经授权的真实短信或银行内部数据"
+    ],
+    "character_count": 1308,
+    "estimated_tokens": 727
+  },
+  "LIB-SK-005": {
+    "skill_id": "LIB-SK-005",
+    "display_name": "多轮风险累积与角色归因",
+    "purpose": "按时间顺序累积多轮风险，明确说话者、行为执行者、风险对象和提醒者。",
+    "applicable_when": [
+      "存在多轮对话、多人转述、角色切换或后期风险升级时"
+    ],
+    "not_applicable_when": [
+      "单轮且角色、行为与对象完全明确时"
+    ],
+    "required_input_signals": [
+      "text",
+      "dialogue_turns"
+    ],
+    "optional_input_signals": [
+      "timestamps",
+      "actor_ids"
+    ],
+    "decision_steps": [
+      "逐轮标注说话者、被描述对象、行为执行者和潜在受害者。",
+      "按时间顺序记录引流、外链、敏感信息、远控和转账升级。",
+      "区分正在实施的诈骗行为与客服、亲友或警方的反诈提醒。",
+      "以后期决定性行为更新判断，但保留前序证据链。"
+    ],
+    "positive_risk_signals": [
+      "可验证的危险行为、异常资金流或相互印证的多源风险信号"
+    ],
+    "counter_signals": [
+      "官方原渠道核验成功",
+      "身份、业务和收款主体一致",
+      "不存在敏感操作或异常资金要求"
+    ],
+    "normal_case_protection": [
+      "风险关键词本身不等于诈骗；充分、可独立核验的正常证据不得被弱风险词覆盖。"
+    ],
+    "insufficient_boundary": [
+      "关键身份、渠道、收款主体或敏感操作信息缺失且诈骗与正常解释都合理时输出insufficient并追问。"
+    ],
+    "fraud_recall_protection": [
+      "明确索要验证码、密码、远控、陌生账户付款或高收益资金闭环时不得因正常措辞降级。"
+    ],
+    "multi_turn_guidance": [
+      "按时间顺序和角色累积证据，以后期决定性行为更新风险。"
+    ],
+    "follow_up_questions": [
+      "能否通过原有官方渠道独立核验身份和业务？",
+      "是否要求提供验证码、共享屏幕、安装软件或向陌生账户付款？"
+    ],
+    "risk_level_guidance": [
+      "单一弱信号不直接定高风险；多个独立信号形成闭环或出现硬风险行为时升级。"
+    ],
+    "conflict_resolution": [
+      "硬风险行为优先于关键词；充分正常证据保护；不确定时追问；单次按需加载1至3个Skill。"
+    ],
+    "router_metadata": {
+      "route_when": [
+        "存在多轮对话、多人转述、角色切换或后期风险升级时"
+      ],
+      "do_not_route_when": [
+        "单轮且角色、行为与对象完全明确时"
+      ],
+      "priority": 5,
+      "required_fields": [
+        "text",
+        "dialogue_turns"
+      ]
+    },
+    "prohibited_actions": [
+      "不得由生成式模型单独冻结账户或实施不可逆处置",
+      "不得声称读取未经授权的真实短信或银行内部数据"
+    ],
+    "character_count": 1310,
+    "estimated_tokens": 728
+  },
+  "LIB-SK-006": {
+    "skill_id": "LIB-SK-006",
+    "display_name": "交易前多源风险信号融合",
+    "purpose": "在交易发起前融合文本、交易、账户与终端模拟信号，输出受控干预建议。",
+    "applicable_when": [
+      "用户发起交易或出现终端、账户、收款人异常信号时"
+    ],
+    "not_applicable_when": [
+      "缺少交易或终端信号且只是一般文本咨询时"
+    ],
+    "required_input_signals": [
+      "transaction_context"
+    ],
+    "optional_input_signals": [
+      "text",
+      "terminal_risk_signals",
+      "account_risk_signals",
+      "customer_history_features"
+    ],
+    "decision_steps": [
+      "核验信号来源、时间和是否为比赛沙箱模拟字段。",
+      "分别评估新收款人、金额偏离、主体不一致、新设备、远控和操作序列。",
+      "至少两个相互独立信号与文本风险形成闭环时提升风险。",
+      "单一弱信号优先提醒或加强认证，不自动阻断。",
+      "高风险只输出建议暂停和转人工，由规则或人工决定高影响动作。"
+    ],
+    "positive_risk_signals": [
+      "可验证的危险行为、异常资金流或相互印证的多源风险信号"
+    ],
+    "counter_signals": [
+      "官方原渠道核验成功",
+      "身份、业务和收款主体一致",
+      "不存在敏感操作或异常资金要求"
+    ],
+    "normal_case_protection": [
+      "风险关键词本身不等于诈骗；充分、可独立核验的正常证据不得被弱风险词覆盖。"
+    ],
+    "insufficient_boundary": [
+      "关键身份、渠道、收款主体或敏感操作信息缺失且诈骗与正常解释都合理时输出insufficient并追问。"
+    ],
+    "fraud_recall_protection": [
+      "明确索要验证码、密码、远控、陌生账户付款或高收益资金闭环时不得因正常措辞降级。"
+    ],
+    "multi_turn_guidance": [
+      "按时间顺序和角色累积证据，以后期决定性行为更新风险。"
+    ],
+    "follow_up_questions": [
+      "能否通过原有官方渠道独立核验身份和业务？",
+      "是否要求提供验证码、共享屏幕、安装软件或向陌生账户付款？"
+    ],
+    "risk_level_guidance": [
+      "单一弱信号不直接定高风险；多个独立信号形成闭环或出现硬风险行为时升级。"
+    ],
+    "conflict_resolution": [
+      "硬风险行为优先于关键词；充分正常证据保护；不确定时追问；单次按需加载1至3个Skill。"
+    ],
+    "router_metadata": {
+      "route_when": [
+        "用户发起交易或出现终端、账户、收款人异常信号时"
+      ],
+      "do_not_route_when": [
+        "缺少交易或终端信号且只是一般文本咨询时"
+      ],
+      "priority": 6,
+      "required_fields": [
+        "transaction_context"
+      ]
+    },
+    "prohibited_actions": [
+      "不得由生成式模型单独冻结账户或实施不可逆处置",
+      "不得声称读取未经授权的真实短信或银行内部数据"
+    ],
+    "character_count": 1400,
+    "estimated_tokens": 778
+  }
+}

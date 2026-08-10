@@ -4,6 +4,7 @@
 .venv/
 venv/
 .env
+data/skill_validation/stage_3_8_2/api_calls_private.jsonl
 .env.*
 !.env.example
 outputs/
