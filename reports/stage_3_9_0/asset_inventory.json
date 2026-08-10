@@ -1,0 +1,24 @@
+{
+  "audit_scope":"paths, counts and component presence only; formal-test content was not opened",
+  "git":{"branch":"experiment/self-play-skill-validation-v1","head_before_stage":"e632025c63ff8c6ff5df09cb7cfaef510c7cbf95","dirty_unrelated_changes_preserved":true},
+  "datasets":[
+    {"asset":"five_model_silver","path":"data/reviews/five_model_pilot/silver_final_174.jsonl","count":174,"status":"present"},
+    {"asset":"stage_3_7_accepted_development_cases","path":"data/self_play/v8/stage_3_7/accepted_development_cases.jsonl","count":43,"status":"present"},
+    {"asset":"easy_probe","path":"data/self_play/v1/manifests/easy_probe_pool.jsonl","count":45,"status":"present"},
+    {"asset":"hard_probe","path":"data/self_play/v1/manifests/hard_probe_pool.jsonl","count":41,"status":"present"},
+    {"asset":"normal_cases","path":"data/processed/normal_cases.jsonl","count":70,"status":"present"},
+    {"asset":"insufficient_cases","path":"data/processed/insufficient_cases.jsonl","count":20,"status":"present"}
+  ],
+  "components":[
+    {"asset":"base_solver_and_output_schema","paths":["src/self_play/solver.py","src/self_play/output_schema.py"],"status":"present"},
+    {"asset":"challenger","paths":["src/evolution/interfaces.py","src/self_play/challenger.py","src/self_play/stage36_challenger.py"],"status":"present"},
+    {"asset":"judges","paths":["src/self_play/judge.py","src/self_play/stage361_review.py"],"status":"present"},
+    {"asset":"skill_extraction_and_critic","paths":["src/self_play/skill_extractor.py","src/self_play/stage36_skill_extractor.py","src/self_play/stage36_skill_critic.py"],"status":"present"},
+    {"asset":"replay","paths":["src/evolution/interfaces.py","src/evolution/v1_loop.py"],"status":"present"},
+    {"asset":"expert_seed_library","path":"data/skills/library_v1","count":6,"classification":"Expert-Seed only","status":"present"},
+    {"asset":"historical_007","path":"data/self_play/v7","classification":"historical failure-driven prototype, not formal Auto-R1","status":"present"},
+    {"asset":"stage_3_8_2_results","path":"data/skill_validation/stage_3_8_2","status":"present"},
+    {"asset":"API/cache/cost infrastructure","paths":["src/self_play/api.py","src/self_play/storage.py","src/evaluation/experiment_runner.py"],"status":"present"}
+  ],
+  "formal_test":{"registry_or_manifest_present":true,"content_read":false,"sealed_status":"protocol-sealed; physical split and hash must be revalidated before 3.9.1"}
+}

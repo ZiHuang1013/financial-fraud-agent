@@ -1,0 +1,8 @@
+{
+  "stage":"3.9.0",
+  "executed_at":"2026-08-10",
+  "external_api_called":false,
+  "protocol_validator":{"command":"python -m tools.validate_stage_3_9_0 --json","status":"pass","errors":[]},
+  "unit_tests":{"command":"python -m unittest tests.test_stage_3_9_0_protocol -v","status":"pass","tests_run":6,"failures":0,"errors":0},
+  "covered_requirements":["配置与Schema可加载","Base到Auto-R3状态传递","完整八步闭环门禁","Expert-Seed与Auto-Evolved区分","Auto Skill来源和隔离净收益门禁","诈骗判断、风险、干预分离","formal_test封存","Cross-Time Replay版本完整"]
+}

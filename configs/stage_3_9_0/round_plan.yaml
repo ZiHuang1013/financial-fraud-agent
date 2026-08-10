@@ -1,0 +1,10 @@
+{
+  "protocol_version":"3.9.0-v1",
+  "rounds":[
+    {"stage":"3.9.1","round":"R1","input_solver":"Base","input_skill_snapshot":"none","case_target":[36,48],"focus":"六赛道广泛发现","candidate_skill_expectation":[2,4],"minimum_skill_count":0,"output_solver":"Auto-R1","requires_complete_eight_step_loop":true},
+    {"stage":"3.9.2","round":"R2","input_solver":"Auto-R1","input_skill_snapshot":"Auto-R1","case_target":[30,36],"focus":"剩余错误、正常误报、信息不足边界与Skill副作用","new_skill_maximum":2,"preferred_operations":["revise","merge","narrow","add"],"output_solver":"Auto-R2","requires_complete_eight_step_loop":true},
+    {"stage":"3.9.3","round":"R3","input_solver":"Auto-R2","input_skill_snapshot":"Auto-R2","case_target":[24,30],"focus":"跨赛道组合、多轮升级、冲突证据和收敛","preferred_operations":["revise","merge","reject"],"output_solver":"Auto-R3","requires_complete_eight_step_loop":true}
+  ],
+  "replay_stage":{"stage":"3.9.4","candidates":["Base","Auto-R1","Auto-R2","Auto-R3"],"reference_baseline":"Expert-Seed","output":"Auto-Best"},
+  "router_stage":{"stage":"3.10","input":"Auto-Best","max_loaded_skills":2}
+}

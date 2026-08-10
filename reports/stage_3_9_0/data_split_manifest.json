@@ -1,0 +1,8 @@
+{
+  "version":"3.9.0-v1",
+  "status":"logical_roles_frozen_physical_assignments_pending",
+  "spaces":["context_pool","evolution_pool","skill_validation_pool","easy_probe","hard_probe","normal_guard","insufficient_guard","historical_replay","formal_test"],
+  "known_inputs":{"silver_174":"candidate source requiring usage-ledger assignment","stage_3_7_accepted_43":"candidate development/evolution material","existing_easy_probe_45":"candidate easy_probe","existing_hard_probe_41":"candidate hard_probe","normal_70":"candidate normal_guard/evolution split","insufficient_20":"candidate insufficient_guard/evolution split"},
+  "anti_leakage":"case and near-duplicate group must remain on one side; no case may build and independently validate the same Skill",
+  "formal_test":{"sealed":true,"content_accessed":false,"assignment_change_forbidden_after_3_9_1_start":true}
+}

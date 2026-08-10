@@ -1,0 +1,14 @@
+{
+  "protocol_version":"3.9.0-v1",
+  "stage_3_9_0_is_evolution_round":false,
+  "expert_seed_origin":"expert_seed",
+  "auto_skill_origin":"auto_evolved",
+  "complete_round_steps":["track_and_boundary_freeze","challenger_generation","data_judge_review","current_solver_answer","dual_error_judge_confirmation","failure_clustering_and_auto_skill_proposal","skill_critic_and_isolated_validation","agent_update_and_historical_replay"],
+  "round_completion_rule":"all_eight_steps_required",
+  "label_space":["fraud","normal","insufficient"],
+  "risk_space":["low","medium","high"],
+  "intervention_space":["allow","remind","targeted_question","step_up_authentication","recommend_pause","manual_review"],
+  "separation_rule":"fraud_judgment_transaction_risk_and_intervention_are_independent",
+  "cross_time_replay":{"candidate_versions":["Base","Auto-R1","Auto-R2","Auto-R3"],"reference_only":["Expert-Seed"],"never_assume_latest_best":true},
+  "router_handoff":{"max_skills_per_case":2,"comparisons":["Base","Auto-Best-All","Auto-Best-Router"]}
+}

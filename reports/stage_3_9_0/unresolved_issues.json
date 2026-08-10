@@ -1,0 +1,10 @@
+{
+  "stage_readiness":"conditional_pass",
+  "issues":[
+    {"id":"U1","severity":"must_resolve_before_3.9.1_API_run","issue":"现有174条、3.7的43条和Probe之间需要按case_id及近重复组生成最终物理用途清单。","resolution":"3.9.1 preflight只做离线分配、去重与哈希，冻结后再调用API。"},
+    {"id":"U2","severity":"must_resolve_before_formal_test","issue":"formal_test存在历史清单，但需重新确认哈希、数量、只读权限和一次性运行锁。","resolution":"只读取清单元数据并建立release lock，不读取正文。"},
+    {"id":"U3","severity":"engineering","issue":"现有旧阶段角色实现分散，尚未全部改用3.9.0统一Schema。","resolution":"3.9.1适配器复用旧组件并在每一步进行Schema校验。"},
+    {"id":"U4","severity":"methodology","issue":"当前数据规模不足以支持强统计结论。","resolution":"报告置信区间和逐例净变化，比赛版本只宣称受控小规模验证。"}
+  ],
+  "non_blocking_now":"3.9.0协议冻结和离线测试可完成；不得把conditional_pass解释为已经可以跳过3.9.1 preflight。"
+}

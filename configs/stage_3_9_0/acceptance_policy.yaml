@@ -1,0 +1,8 @@
+{
+  "protocol_version":"3.9.0-v1",
+  "statuses":["candidate","accepted","revise","merged","rejected","router_only","observe"],
+  "required_metrics":["fixed_errors","new_errors","normal_false_positives","fraud_misses","insufficient_forced_decisions","risk_level_changes","intervention_improvements","intervention_overreactions","token_delta","latency_delta","api_failure_rate"],
+  "acceptance_rules":{"fixed_errors_must_exceed_new_errors":true,"isolated_fix_minimum":1,"new_clear_fraud_miss_maximum":0,"severe_normal_intervention_maximum":0,"hard_probe_regression_maximum":0,"requires_applicable_and_non_applicable_conditions":true,"requires_resolved_conflicts":true,"requires_complete_lineage":true,"requires_critic_accept":true},
+  "rollback_rules":["每轮保存完整Skill快照","保留上一轮稳定版本","关键安全指标恶化必须回退","禁止覆盖旧版本历史"],
+  "stop_conditions":["一轮无合格确认失败簇","fixed_errors不大于new_errors","正常误报持续上升","明确诈骗召回下降","Skill记题或高度重复","Challenger脱离现实","成本增长但独立集无改善","Auto-R2或Auto-R3无净收益","完成三轮上限"]
+}
