@@ -1,0 +1,8 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Stage 3.9.2 Auto-R2 snapshot",
+  "type":"object",
+  "required":["agent_version","parent_agent_version","accepted_skill_ids","observed_skill_ids","rollback_target","metrics","result_status","prompt_version","created_at"],
+  "properties":{"agent_version":{"enum":["Auto-R2","Auto-R2-SAFE-INHERIT"]},"result_status":{"enum":["accepted_non_empty","safe_inherit"]},"accepted_skill_ids":{"type":"array","items":{"type":"string"}}},
+  "additionalProperties":true
+}

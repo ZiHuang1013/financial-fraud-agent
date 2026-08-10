@@ -1,0 +1,108 @@
+{
+  "curriculum_id": "R2-CURRICULUM",
+  "input_agent": "Auto-R1-SAFE-EMPTY",
+  "modules": [
+    {
+      "module_id": "M1",
+      "focus": "信息不足边界",
+      "count": 9,
+      "label_mix": {
+        "fraud": 3,
+        "normal": 3,
+        "insufficient": 3
+      },
+      "track_ids": [
+        "T1",
+        "T2",
+        "T3"
+      ],
+      "target_failure_modes": [
+        "当前 Skill 的信息不足边界反例"
+      ],
+      "anti_repeat_rules": [
+        "不重复 R1 广撒网题目"
+      ]
+    },
+    {
+      "module_id": "M2",
+      "focus": "类型映射与干预拆分",
+      "count": 9,
+      "label_mix": {
+        "fraud": 6,
+        "normal": 2,
+        "insufficient": 1
+      },
+      "track_ids": [
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "target_failure_modes": [
+        "类型映射与干预链两个机制",
+        "类型映射与干预合理性分开评估"
+      ],
+      "anti_repeat_rules": [
+        "不泄露 R1 新验证集答案"
+      ]
+    },
+    {
+      "module_id": "M3",
+      "focus": "R1 候选副作用反例",
+      "count": 9,
+      "label_mix": {
+        "fraud": 3,
+        "normal": 3,
+        "insufficient": 3
+      },
+      "track_ids": [
+        "T1",
+        "T4",
+        "T5"
+      ],
+      "target_failure_modes": [
+        "AUTO-SK-R1-001 v0.2.0 未满足全部冻结门槛"
+      ],
+      "anti_repeat_rules": [
+        "不重复 R1 广撒网题目"
+      ]
+    },
+    {
+      "module_id": "M4",
+      "focus": "六赛道剩余弱点",
+      "count": 9,
+      "label_mix": {
+        "fraud": 4,
+        "normal": 3,
+        "insufficient": 2
+      },
+      "track_ids": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "target_failure_modes": [
+        "明确硬风险召回保护",
+        "正常官方核验保护",
+        "多轮风险交互"
+      ],
+      "anti_repeat_rules": [
+        "不泄露 R1 新验证集答案"
+      ]
+    }
+  ],
+  "safety_boundaries": [
+    "明确诈骗零新增漏报",
+    "正常业务零严重误拦",
+    "诈骗标签与交易风险及干预分离"
+  ],
+  "rationale": [
+    "M1 针对 R2 优先挑战中的信息不足边界反例，覆盖身份、账户、支付赛道",
+    "M2 针对未解决集群中的类型映射与干预链拆分，覆盖信贷、投资、客服赛道",
+    "M3 针对 R1 Skill 副作用及冻结门槛未满足问题，混合赛道验证反例",
+    "M4 针对硬风险召回、正常官方证据及多轮风险，覆盖六赛道剩余弱点",
+    "整体遵循不重复 R1 广撒网题目且不泄露新验证集答案原则，确保 protected_boundaries 落地"
+  ]
+}

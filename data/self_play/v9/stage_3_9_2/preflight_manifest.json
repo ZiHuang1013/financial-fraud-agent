@@ -1,0 +1,9 @@
+{
+  "input_agent": "Auto-R1-SAFE-EMPTY",
+  "behavior_equivalent_to": "Base",
+  "r1_snapshot_hash": "10de7bfe1b0b82215f9fd2ca617c6b151a97cb68d2f8dbf0c63fcf0785c432dd",
+  "r2_handoff_hash": "58c12e32c9f95a2ff0b6700b47305d146c579b80acad957afefa774757f3165c",
+  "uses_r1_new_curriculum": true,
+  "expert_seed_loaded": false,
+  "formal_test_content_read": false
+}
