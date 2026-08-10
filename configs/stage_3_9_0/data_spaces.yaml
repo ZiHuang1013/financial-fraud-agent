@@ -1,0 +1,15 @@
+{
+  "protocol_version":"3.9.0-v1",
+  "spaces":[
+    {"id":"context_pool","purpose":"业务背景与事实来源","may_build_skill":true,"sealed":false},
+    {"id":"evolution_pool","purpose":"出题、答题、错误发现与Skill提取","may_build_skill":true,"sealed":false},
+    {"id":"skill_validation_pool","purpose":"未参与对应Skill提取的隔离验证","may_build_skill":false,"sealed":true},
+    {"id":"easy_probe","purpose":"保护原有能力","may_build_skill":false,"sealed":true},
+    {"id":"hard_probe","purpose":"检查困难错误修复","may_build_skill":false,"sealed":true},
+    {"id":"normal_guard","purpose":"检查正常业务误报和过度干预","may_build_skill":false,"sealed":true},
+    {"id":"insufficient_guard","purpose":"检查信息不足边界与追问","may_build_skill":false,"sealed":true},
+    {"id":"historical_replay","purpose":"防遗忘和跨轮回放","may_build_skill":false,"sealed":true},
+    {"id":"formal_test","purpose":"最终一次性评测","may_build_skill":false,"sealed":true,"content_access":"forbidden_until_protocol_and_router_frozen","allowed_metadata":["file_id","hash","count","sealed_status"]}
+  ],
+  "anti_leakage_rules":["构建某Skill的案例不得证明该Skill独立有效","近重复案例必须位于同一数据侧","每条记录保存来源用途真实性等级和版本","生成案例不得标记为真实权威案例"]
+}

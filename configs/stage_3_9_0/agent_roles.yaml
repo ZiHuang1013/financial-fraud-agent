@@ -1,0 +1,16 @@
+{
+  "protocol_version":"3.9.0-v1",
+  "roles":[
+    {"id":"challenger","prompt_id":"stage390.challenger","prompt_version":"1.0","may_read":["round_id","track","safety_boundary","challenger_skills","context_pool","redacted_capability_gaps"],"must_not_read":["solver_private_reasoning","error_judge_verdicts","formal_test","auto_skill_target_text"],"output_schema":"challenger_case.schema.json"},
+    {"id":"data_judge_a","prompt_id":"stage390.data_judge_a","prompt_version":"1.0","independent":true,"may_read":["challenger_case","context_pool"],"must_not_read":["solver_output","error_judge_verdicts","formal_test"],"output_schema":"data_judge.schema.json"},
+    {"id":"data_judge_b","prompt_id":"stage390.data_judge_b","prompt_version":"1.0","independent":true,"may_read":["challenger_case","context_pool"],"must_not_read":["solver_output","data_judge_a_output","formal_test"],"output_schema":"data_judge.schema.json"},
+    {"id":"solver","prompt_id":"stage390.solver","prompt_version":"1.0","may_read":["accepted_case","current_round_skill_snapshot"],"must_not_read":["rubric_answer_key","judge_outputs","formal_test","expert_seed_in_auto_arm"],"output_schema":"solver_output.schema.json"},
+    {"id":"error_judge_a","prompt_id":"stage390.error_judge_a","prompt_version":"1.0","independent":true,"may_read":["accepted_case","rubric","solver_output"],"must_not_read":["error_judge_b_output","formal_test"],"output_schema":"error_judge.schema.json"},
+    {"id":"error_judge_b","prompt_id":"stage390.error_judge_b","prompt_version":"1.0","independent":true,"may_read":["accepted_case","rubric","solver_output"],"must_not_read":["error_judge_a_output","formal_test"],"output_schema":"error_judge.schema.json"},
+    {"id":"failure_clusterer","prompt_id":"stage390.failure_clusterer","prompt_version":"1.0","may_read":["confirmed_failures"],"must_not_read":["rejected_cases","formal_test"],"output_schema":"failure_cluster.schema.json"},
+    {"id":"skill_proposer","prompt_id":"stage390.skill_proposer","prompt_version":"1.0","may_read":["current_skill_snapshot","confirmed_failure_clusters","failed_solver_outputs","rubrics","safety_boundary"],"must_not_read":["formal_test","expert_authored_target_skill"],"output_schema":"skill_proposal.schema.json"},
+    {"id":"skill_generator","prompt_id":"stage390.skill_generator","prompt_version":"1.0","may_read":["approved_skill_proposal","current_skill_snapshot"],"must_not_read":["formal_test"],"output_schema":"auto_skill.schema.json"},
+    {"id":"skill_critic","prompt_id":"stage390.skill_critic","prompt_version":"1.0","independent":true,"may_read":["candidate_skill","validation_summary","safety_boundary"],"must_not_read":["formal_test"],"output_schema":"skill_critic.schema.json"},
+    {"id":"replay_evaluator","prompt_id":"stage390.replay_evaluator","prompt_version":"1.0","independent":true,"may_read":["versioned_skill_snapshots","sealed_replay_inputs"],"must_not_read":["skill_generation_prompts","formal_test_before_release"],"output_schema":"replay_result.schema.json"}
+  ]
+}
