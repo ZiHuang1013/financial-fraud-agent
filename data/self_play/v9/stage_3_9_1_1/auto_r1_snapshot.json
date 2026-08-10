@@ -1,0 +1,34 @@
+{
+  "agent_version": "Auto-R1-SAFE-EMPTY",
+  "parent_agent_version": "Base",
+  "accepted_skill_ids": [],
+  "observed_skill_ids": [
+    "AUTO-SK-R1-001@0.2.0"
+  ],
+  "rejected_skill_ids": [
+    "AUTO-SK-R1-002@0.1.0"
+  ],
+  "behavior_equivalent_to": "Base",
+  "solver_prompt_version": "stage3.9.1.1-v1",
+  "dataset_manifest_hash": "926883ad582bc338222e5a958e02235268d01e62920fb57896ed6146f91576dc",
+  "validation_manifest_hash": "53aa395c7d00ab80fd89b9af4c4be36794239f332f36cd14959f79d1f4bc2084",
+  "replay_manifest_hash": "061aea6014e40e5cdca16a3142539a414deaac7c6d11e2bdc8d1b4b35d4198ec",
+  "metrics": {
+    "isolated": {
+      "status": "not_run_due_to_critic_not_allowing_validation"
+    },
+    "historical_replay": {
+      "status": "not_run_due_to_critic_not_allowing_validation"
+    }
+  },
+  "safety_gate_results": {
+    "all_passed": false,
+    "decision": "observe_or_reject",
+    "checks": {
+      "critic_allows": false
+    }
+  },
+  "rollback_target": "Base",
+  "result_status": "safe_empty",
+  "created_at": "2026-08-10T19:40:08+0800"
+}

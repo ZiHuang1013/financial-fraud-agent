@@ -1,0 +1,7 @@
+{
+  "all_passed": false,
+  "decision": "observe_or_reject",
+  "checks": {
+    "critic_allows": false
+  }
+}

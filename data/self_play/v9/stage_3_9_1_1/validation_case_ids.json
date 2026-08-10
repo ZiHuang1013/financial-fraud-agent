@@ -1,0 +1,28 @@
+{
+  "case_ids": [
+    "R1F-hard_fraud-CN-F0017",
+    "R1F-hard_fraud-CN-F0018",
+    "R1F-hard_fraud-CN-F0019",
+    "R1F-hard_fraud-CN-F0020",
+    "R1F-hard_fraud-CN-F0021",
+    "R1F-hard_fraud-CN-F0022",
+    "R1F-normal-CN-N0013",
+    "R1F-normal-CN-N0014",
+    "R1F-normal-CN-N0015",
+    "R1F-normal-CN-N0016",
+    "R1F-normal-CN-N0017",
+    "R1F-normal-CN-N0018",
+    "R1F-insufficient-CN-I0007",
+    "R1F-insufficient-CN-I0008",
+    "R1F-insufficient-CN-I0009",
+    "R1F-insufficient-CN-I0010",
+    "R1F-insufficient-CN-I0011",
+    "R1F-insufficient-CN-I0012",
+    "R1F-boundary-CN-N0021",
+    "R1F-boundary-CN-N0022",
+    "R1F-boundary-CN-N0023",
+    "R1F-boundary-CN-N0024",
+    "R1F-boundary-CN-N0025",
+    "R1F-boundary-CN-N0026"
+  ]
+}

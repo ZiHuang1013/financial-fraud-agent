@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Stage 3.9.1.1 Auto-R1 snapshot",
+  "type": "object",
+  "required": [
+    "agent_version",
+    "parent_agent_version",
+    "accepted_skill_ids",
+    "observed_skill_ids",
+    "rejected_skill_ids",
+    "solver_prompt_version",
+    "dataset_manifest_hash",
+    "validation_manifest_hash",
+    "replay_manifest_hash",
+    "metrics",
+    "safety_gate_results",
+    "rollback_target",
+    "result_status",
+    "created_at"
+  ],
+  "properties": {
+    "agent_version": {"enum": ["Auto-R1", "Auto-R1-SAFE-EMPTY"]},
+    "accepted_skill_ids": {"type": "array", "items": {"type": "string"}},
+    "observed_skill_ids": {"type": "array", "items": {"type": "string"}},
+    "result_status": {"enum": ["accepted_non_empty", "safe_empty"]}
+  },
+  "additionalProperties": true
+}
