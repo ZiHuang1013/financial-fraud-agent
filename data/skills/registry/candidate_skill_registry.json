@@ -1,0 +1,21 @@
+{
+  "stage": "3.7",
+  "entries": [
+    {
+      "skill_id": "SK002",
+      "version": "2.0.0",
+      "status": "existing"
+    },
+    {
+      "skill_id": "CAND-SK-007",
+      "version": "0.3.0",
+      "status": "candidate"
+    },
+    {
+      "skill_id": "CAND-SK-008",
+      "status": "inactive_merged",
+      "merged_into": "CAND-SK-007"
+    }
+  ],
+  "accepted_count": 0
+}

@@ -1,0 +1,7 @@
+{
+  "api_calls": 45,
+  "api_failures": 5,
+  "estimated_cost_yuan": 0.915932,
+  "average_latency_ms": 46579.3,
+  "budget_limit_yuan": 5
+}

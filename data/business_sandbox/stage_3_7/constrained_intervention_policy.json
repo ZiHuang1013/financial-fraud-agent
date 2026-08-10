@@ -1,0 +1,17 @@
+{
+  "low": [
+    "record"
+  ],
+  "medium": [
+    "targeted question",
+    "step-up authentication"
+  ],
+  "high": [
+    "recommend pause",
+    "human review"
+  ],
+  "prohibited": [
+    "LLM-only account freeze",
+    "LLM-only transaction blocking"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "base": {
+    "case_count": 27,
+    "accuracy": 0.8462,
+    "fraud_recall": 1.0,
+    "normal_false_positive_rate": 0.0,
+    "hard_accuracy": 0.8889,
+    "multi_turn_accuracy": 0.9375,
+    "improved": 0,
+    "regressed": 0,
+    "net_improvement": 0,
+    "improved_case_ids": [],
+    "regressed_case_ids": [],
+    "api_error_rate": 0.037
+  },
+  "compact_007": {
+    "case_count": 27,
+    "accuracy": 0.8261,
+    "fraud_recall": 1.0,
+    "normal_false_positive_rate": 0.1,
+    "hard_accuracy": 1.0,
+    "multi_turn_accuracy": 0.8462,
+    "improved": 2,
+    "regressed": 5,
+    "net_improvement": -3,
+    "improved_case_ids": [
+      "S37-01-03-004",
+      "S37-02-02-008"
+    ],
+    "regressed_case_ids": [
+      "S37-01-01-006",
+      "S37-01-02-002",
+      "S37-01-01-008",
+      "S37-01-01-005",
+      "S37-02-01-006"
+    ],
+    "api_error_rate": 0.1481
+  },
+  "sk002": {
+    "case_count": 27,
+    "accuracy": 0.88,
+    "fraud_recall": 1.0,
+    "normal_false_positive_rate": 0.0,
+    "hard_accuracy": 1.0,
+    "multi_turn_accuracy": 0.8667,
+    "improved": 2,
+    "regressed": 2,
+    "net_improvement": 0,
+    "improved_case_ids": [
+      "S37-01-03-004",
+      "S37-01-02-005"
+    ],
+    "regressed_case_ids": [
+      "S37-02-02-004",
+      "S37-02-01-006"
+    ],
+    "api_error_rate": 0.0741
+  },
+  "all_skills": {
+    "case_count": 27,
+    "accuracy": 0.875,
+    "fraud_recall": 0.8571,
+    "normal_false_positive_rate": 0.0,
+    "hard_accuracy": 0.875,
+    "multi_turn_accuracy": 0.8571,
+    "improved": 3,
+    "regressed": 4,
+    "net_improvement": -1,
+    "improved_case_ids": [
+      "S37-01-03-004",
+      "S37-01-03-008",
+      "S37-01-02-005"
+    ],
+    "regressed_case_ids": [
+      "S37-01-02-002",
+      "S37-02-02-004",
+      "S37-01-01-008",
+      "S37-02-01-007"
+    ],
+    "api_error_rate": 0.1111
+  }
+}

@@ -1,0 +1,5 @@
+{"case_id": "S37-01-01-005", "accept": true, "final_label": "normal", "reason": "仅余额查询，无任何欺诈信号，标签一致。"}
+{"case_id": "S37-01-03-005", "accept": true, "final_label": "insufficient", "reason": "声音哑和新开账户虽有可疑但缺乏确凿证据，应判信息不足。"}
+{"case_id": "S37-02-01-006", "accept": true, "final_label": "insufficient", "reason": "回避用途和新联系人增加疑虑，但仍缺明确诈骗点，维持信息不足。"}
+{"case_id": "S37-02-01-008", "accept": true, "final_label": "fraud", "reason": "非习惯时间大额且未知收款方，风险信号强，应标为欺诈。"}
+{"case_id": "S37-02-03-006", "accept": true, "final_label": "insufficient", "reason": "未完成人脸识别、陌生收款人和回避用途，信息不足以确认欺诈。"}

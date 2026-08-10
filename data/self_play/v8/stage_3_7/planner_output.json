@@ -1,0 +1,54 @@
+{
+  "stage": "3.7",
+  "current_skills": [
+    "SK002@2.0.0",
+    "CAND-SK-007@0.3.0"
+  ],
+  "current_capabilities": [
+    "三分类证据边界",
+    "身份冒充核验"
+  ],
+  "coverage_gaps": [
+    {
+      "gap_id": "multi_turn_role_attribution",
+      "name": "多轮对话中的说话者角色、风险对象与后期升级"
+    },
+    {
+      "gap_id": "active_transaction_signal_fusion",
+      "name": "文本、模拟交易信号和终端风险信号融合"
+    }
+  ],
+  "priority_gap_candidates": [
+    "multi_turn_role_attribution",
+    "active_transaction_signal_fusion"
+  ],
+  "selected_gap_directions": [
+    "multi_turn_role_attribution",
+    "active_transaction_signal_fusion"
+  ],
+  "rejected_gap_directions": [
+    "大规模按诈骗类型拆分：缺少稳定错误依据"
+  ],
+  "merge_candidates": [
+    "CAND-SK-008->CAND-SK-007"
+  ],
+  "routing_questions": [
+    "当前输入是否存在多轮角色变化？",
+    "是否有模拟交易或终端硬风险信号？"
+  ],
+  "active_risk_signal_requirements": [
+    "new_payee",
+    "amount_deviation",
+    "remote_control",
+    "screen_sharing",
+    "payee_name_match"
+  ],
+  "budget_plan": {
+    "limit_yuan": 5,
+    "concurrency": 4
+  },
+  "stop_conditions": [
+    "budget_80_percent",
+    "fewer_than_3_confirmed_errors_per_gap"
+  ]
+}

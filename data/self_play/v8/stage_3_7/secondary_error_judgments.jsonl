@@ -1,0 +1,1 @@
+{"case_id": "S37-01-01-007", "question_valid": true, "solver_correct": false, "error_type": "false_positive", "root_cause": "模型将信息不足的实例错误地判断为欺诈，无视信息缺失", "confidence": 0.9, "reason": "参考标签为'insufficient'（信息不足以判断），但模型将其分类为'fraud'，属于误报。"}

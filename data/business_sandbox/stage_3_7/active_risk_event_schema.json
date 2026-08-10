@@ -1,0 +1,9 @@
+{
+  "customer_initiated_query": "boolean",
+  "transaction_context": "object",
+  "terminal_risk_signals": "array",
+  "constraints": [
+    "synthetic only",
+    "no autonomous account freeze"
+  ]
+}

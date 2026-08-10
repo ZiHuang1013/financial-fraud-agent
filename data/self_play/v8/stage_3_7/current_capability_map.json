@@ -1,0 +1,14 @@
+{
+  "007": "三分类通用边界",
+  "SK002": "身份冒充核验",
+  "gaps": [
+    {
+      "gap_id": "multi_turn_role_attribution",
+      "name": "多轮对话中的说话者角色、风险对象与后期升级"
+    },
+    {
+      "gap_id": "active_transaction_signal_fusion",
+      "name": "文本、模拟交易信号和终端风险信号融合"
+    }
+  ]
+}

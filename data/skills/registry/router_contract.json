@@ -1,0 +1,40 @@
+{
+  "status": "development_contract",
+  "rules": [
+    {
+      "if": [
+        "multi_turn"
+      ],
+      "load": [
+        "CAND-SK-009"
+      ]
+    },
+    {
+      "if": [
+        "transaction_initiated",
+        "terminal_signal_present"
+      ],
+      "load": [
+        "CAND-SK-010"
+      ]
+    },
+    {
+      "if": [
+        "identity_claim"
+      ],
+      "load": [
+        "SK002"
+      ]
+    },
+    {
+      "if": [
+        "ambiguous_evidence"
+      ],
+      "load": [
+        "CAND-SK-007"
+      ]
+    }
+  ],
+  "max_loaded_skills": 3,
+  "formal_test_validated": false
+}
