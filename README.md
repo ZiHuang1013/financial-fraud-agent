@@ -162,3 +162,17 @@ python tools/run_router_auto.py validate-only
 ```
 
 详细报告：[`reports/stage_3_10_router_auto/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_10_router_auto/OBJECTIVE_RESULT_ASSESSMENT.md)
+
+## 冻结版青盾业务沙箱（3.10.1／4.0）
+
+Router-Auto、Auto-Skill和Agent输出协议已生成SHA-256冻结封签，并接入本地“交易前反诈业务沙箱”。平台支持8类模拟银行/终端信号，展示诈骗三分类、风险等级、证据链、追问、干预建议以及Skill路由原因。
+
+```powershell
+python app.py
+```
+
+打开 <http://127.0.0.1:8000/>。没有API Key时选择“本地演示模式”；配置API后可选择真实Agent。演示模式会明确标注，不冒充模型实验结果。
+
+- 冻结清单：[`configs/frozen_release/router_agent_v1/freeze_manifest.json`](configs/frozen_release/router_agent_v1/freeze_manifest.json)
+- 冻结报告：[`reports/stage_3_10_1_freeze/FREEZE_REPORT.md`](reports/stage_3_10_1_freeze/FREEZE_REPORT.md)
+- 平台报告：[`reports/stage_4_0_sandbox/IMPLEMENTATION_REPORT.md`](reports/stage_4_0_sandbox/IMPLEMENTATION_REPORT.md)
