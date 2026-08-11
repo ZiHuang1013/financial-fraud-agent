@@ -1,98 +1,113 @@
-# 青盾：自进化金融欺诈识别智能体
+# 青盾：面向交易前干预的自进化金融欺诈识别智能体
 
-当前版本是可运行的 Demo V0.5，包括透明规则基线、ChatAnywhere 大模型接入、结构化风险结果、浏览器界面和小型评测集。
+青盾不是简单的“诈骗问答机器人”，而是一个比赛原型：在银行交易发生前融合对话、账户、收款方和操作行为等受控模拟信号，判断风险、解释证据，并给出提醒、加强认证、暂停交易或人工复核建议。
 
-## 快速启动
+项目的核心研究问题是：多Agent能否从当前识别Agent的真实失败中，自动发现、生成和筛选可复用Skill，同时保持诈骗召回、减少正常业务误伤，并支持审计与回滚。
 
-1. 安装 Python 3.10 或更高版本，并在安装时勾选 `Add Python to PATH`。
-2. 双击 `start_demo.bat`，或者在项目目录执行 `python app.py`。
-3. 浏览器打开 <http://127.0.0.1:8000>。
+> 当前状态：R1、R2预实验和边界校准已经完成，R3正式第一轮的六赛道输入已冻结，状态为 `R3_READY`。目前还不能宣称已经得到最终有效Skill库。
 
-不配置 API Key 也能使用规则模式。
+## 当前技术主线
 
-## 配置 ChatAnywhere
-
-复制 `.env.example` 并重命名为 `.env`，填写：
-
-```env
-CHATANYWHERE_API_KEY=你的密钥
-CHATANYWHERE_BASE_URL=https://api.chatanywhere.tech/v1
-CHATANYWHERE_MODEL=deepseek-v3.2
-LLM_TIMEOUT_SECONDS=60
+```text
+人定义银行业务赛道和安全边界
+        ↓
+Challenger针对当前Agent出题
+        ↓
+Data Judge审核题目和标签
+        ↓
+Reasoner使用当前Skill库答题
+        ↓
+双Error Judge确认真实错误
+        ↓
+按赛道和错误原因聚类
+        ↓
+Proposer与Generator自动产生候选Skill
+        ↓
+Critic审核＋隔离验证＋历史回放
+        ↓
+接受、修改、观察或拒绝
 ```
 
-`.env` 已被 Git 忽略。禁止将真实密钥提交到 GitHub。
+人工负责业务范围、事实标准、安全门槛和发布审批；只有从当前Solver真实失败中自动提取并通过验证的能力，才称为 `Auto-Evolved Skill`。
 
-## 评测
+## 六个银行业务赛道
+
+| 编号 | 赛道 | 主要风险 |
+|---|---|---|
+| T01 | 身份与授权 | 冒充领导、亲友、银行或客服，授权真实性 |
+| T02 | 账户与凭证 | 验证码、密码、远控、屏幕共享、账户接管 |
+| T03 | 支付与转账 | 陌生账户、异常收款主体、绕过审批和风控 |
+| T04 | 信贷与征信 | 贷款前收费、解冻金、保证金、征信修复 |
+| T05 | 投资与财富 | 虚假投资、荐股、任务返利、高收益承诺 |
+| T06 | 平台与数字渠道 | 钓鱼链接、虚假App、站外付款和平台交易 |
+
+六个赛道都会接受挑战和评估，但不会为了凑数而强制每个赛道生成Skill。每个赛道最终必须明确属于：已有有效Skill、基础模型暂时胜任、存在能力缺口或证据不足。
+
+## 当前实验进度
+
+| 阶段 | 定位 | 结果 |
+|---|---|---|
+| 3.9.0 | 冻结多Agent协议、数据空间和安全门槛 | 完成 |
+| R1 / 3.9.1 | 预实验：跑通完整自进化链路 | 未接收Skill，安全回退到Base |
+| R1修复 / 3.9.1.1 | 检查候选Skill边界和结构 | 保持安全空Skill状态 |
+| R2 / 3.9.2 | 预实验：检验剩余错误和Skill副作用 | 候选Skill修复0条、新增9错，已拒绝 |
+| 3.9.2.1 | 三角色边界复核＋成对验证集 | 9条失败中4条模型错误、5条标签错误；形成24条隔离验证题 |
+| 3.9.2.2 | 校准后复算＋六赛道R3输入冻结 | `Auto-R2-Calibrated-Base`，`R3_READY` |
+
+R2的22条发现题在纠正5条错误标签后，三分类准确率由63.64%变为86.36%。这是评价标签得到修正，不是模型重新训练后的性能提升。
+
+当前六赛道基线审计结论：
+
+- T01、T03、T04、T05：已有确认的能力缺口；
+- T02、T06：当前证据不足，不能提前宣称长期胜任；
+- 当前正式Skill库仍为空，旧候选Skill不会自动恢复。
+
+## 关键结果入口
+
+- 项目主线：[`docs/PROJECT_CORE_MEMORY.md`](docs/PROJECT_CORE_MEMORY.md)
+- R2客观评估：[`reports/stage_3_9_2/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_2/OBJECTIVE_RESULT_ASSESSMENT.md)
+- 边界校准：[`reports/stage_3_9_2_1/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_2_1/OBJECTIVE_RESULT_ASSESSMENT.md)
+- R1/R2校准后复算：[`reports/stage_3_9_2_2/R1_R2_RECOMPUTED_METRICS.md`](reports/stage_3_9_2_2/R1_R2_RECOMPUTED_METRICS.md)
+- 六赛道能力地图：[`reports/stage_3_9_2_2/SIX_TRACK_BASELINE_CAPABILITY_MAP.md`](reports/stage_3_9_2_2/SIX_TRACK_BASELINE_CAPABILITY_MAP.md)
+- R3输入冻结：[`reports/stage_3_9_2_2/R3_INPUT_FREEZE_REPORT.md`](reports/stage_3_9_2_2/R3_INPUT_FREEZE_REPORT.md)
+- 阶段A总评：[`reports/stage_3_9_2_2/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_2_2/OBJECTIVE_RESULT_ASSESSMENT.md)
+
+## 运行Demo
+
+环境要求：Python 3.10或更高版本。
 
 ```powershell
-python evaluate.py rules
-python evaluate.py llm
-python -m unittest discover -s tests -v
+python app.py
 ```
 
-规则基线故意保持简单，用于和后续大模型、技能库版本比较，不代表最终效果。样例数据位于 `data/demo_cases.jsonl`，系统提示词位于 `prompts/fraud_detector_system.txt`。
+然后打开 <http://127.0.0.1:8000>。Windows用户也可以双击 `start_demo.bat`。
 
-## 下一阶段
+不配置API Key时可以使用规则模式。若使用ChatAnywhere，请复制 `.env.example` 为 `.env` 并填写自己的密钥；`.env` 已被Git忽略，严禁提交真实密钥。
 
-- 扩充并人工复核 50—100 条案例；
-- 保存预测轨迹和失败案例；
-- 从失败案例中提炼候选技能；
-- 建立 Hard Probe 与 Easy Probe；
-- 比较技能更新前后的召回率、误报率和稳定性。
+## 复现最新校准阶段
 
-本项目仅用于比赛研究和风险提示，不构成公安、司法或银行的最终认定。真实数据必须脱敏。
-
-## 阶段3.3
-运行：`C:\Users\86135\anaconda3\python.exe -m src.self_play.stage33 --dry-run` 或 `--run`。结果见 `reports/self_play/stage_3_3/STAGE_3_3_REPORT.md`。旧validation不重跑，正式test继续封存。
-
-
-## 阶段3.3.1
-结构化输出稳定性与补充验收：`C:\Users\86135\anaconda3\python.exe -m src.self_play.stage331 --dry-run`。诊断、开发复算、Shadow Holdout和总结分别使用 `--diagnose`、`--run-development`、`--run-shadow-holdout`、`--summarize`。结果见 `reports/self_play/stage_3_3_1/STAGE_3_3_1_REPORT.md`。
-## 阶段3.4
-
-多轮自博弈与候选 Skill 进化：
+阶段3.9.2.2是确定性复算，不调用外部API：
 
 ```powershell
-C:\Users\86135\anaconda3\python.exe -m src.self_play.stage34 --dry-run
-C:\Users\86135\anaconda3\python.exe -m src.self_play.stage34
-C:\Users\86135\anaconda3\python.exe -m src.self_play.stage34 --summarize
+python tools/run_stage_3_9_2_2.py --mode dry-run
+python tools/run_stage_3_9_2_2.py --mode run
+python tools/validate_stage_3_9_2_2.py
 ```
 
-结果保存在 `data/self_play/v4/` 和 `reports/self_play/stage_3_4/`。本阶段只生成候选 Skill，不会自动写入正式 accepted 技能库；旧 validation、旧 Shadow Holdout 和正式 test 正文保持隔离。
-## 阶段3.4.1
-
-数据履历治理、Holdout隔离加固和SK002专项诊断全部使用本地已有结果，不调用外部API：
+相关3.9阶段回归测试：
 
 ```powershell
-C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage341 --dry-run
-C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage341
-C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage341 --summarize
+python -m pytest tests/test_stage_3_9_0_protocol.py tests/test_stage391_auto_r1.py tests/test_stage3911_r1_repair.py tests/test_stage392_auto_r2.py tests/test_stage3921_boundary_calibration.py tests/test_stage3922_calibration.py -q
 ```
 
-逐条数据履历位于 `data/governance/stage_3_4_1/`，报告位于 `reports/self_play/stage_3_4_1/`。该阶段不会重新运行旧validation、旧Holdout或正式test，也不会创建或晋升新Skill。
-## 阶段3.4.2
+## 下一步
 
-中文金融欺诈技能发现数据扩展：
+R3将作为正式自进化第1轮：六个赛道各生成6条发现题，共36条，依次完成出题审核、当前Agent答题、双Judge确认、错误聚类、Agent自动提取Skill、Critic审核、隔离验证和历史回放。R4、R5分别作为正式第2轮和第3轮，最后通过Cross-Time Replay选择 `Auto-Best`，再接入Skill路由器和交易前干预App。
 
-```powershell
-C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage342 --dry-run
-C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage342 --run-all
-C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage342 --resume
-C:\Users\86135\anaconda3\python.exe -m src.data_governance.stage342 --summarize
-```
+## 重要边界
 
-结果位于 `data/governance/stage_3_4_2/`，报告位于 `reports/self_play/stage_3_4_2/`。数据仅允许用于技能发现、错误暴露和聚类，禁止作为正式测试集或对外性能基准。本阶段不修改、创建或晋升任何Skill。
-
-## 阶段3.4.3
-
-使用3.4.2接受的150条技能发现数据运行Base Solver，并在课程D进行SK002对照；疑似错误经双Judge确认后聚类：
-
-```powershell
-C:\Users\86135\anaconda3\python.exe -m src.self_play.stage343 --dry-run
-C:\Users\86135\anaconda3\python.exe -m src.self_play.stage343 --run-all
-C:\Users\86135\anaconda3\python.exe -m src.self_play.stage343 --resume
-C:\Users\86135\anaconda3\python.exe -m src.self_play.stage343 --summarize
-```
-
-结果位于 `data/self_play/v5/stage_3_4_3/`，报告位于 `reports/self_play/stage_3_4_3/`。本阶段只形成错误簇和候选Skill方向，不创建或晋升正式Skill。
+- 项目数据包含权威案例整理、人工或多模型复核数据以及受控合成挑战题，必须区分来源和用途。
+- 自博弈案例用于发现能力缺口，不能直接作为真实生产性能证明。
+- 正式封存测试集在方案冻结前不得读取或用于Skill生成。
+- 生成式模型不能单独执行冻结账户等高风险动作，必须结合确定性规则、可信业务信号或人工审批。
+- 本项目用于比赛研究和风险提示，不构成公安、司法或银行的最终认定。
