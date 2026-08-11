@@ -1,0 +1,11 @@
+{
+  "agent_version": "Auto-R3",
+  "formal_round_index": 1,
+  "parent_agent_version": "Auto-R2-Calibrated-Base",
+  "accepted_skill_ids": [],
+  "observed_skill_ids": [],
+  "behavior_equivalent_to": "Auto-R2-Calibrated-Base",
+  "result_status": "safe_inherit",
+  "rollback_target": "Auto-R2-Calibrated-Base",
+  "created_at": "2026-08-11T11:28:49+0800"
+}

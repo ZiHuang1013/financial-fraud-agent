@@ -45,6 +45,6 @@
   },
   "round_mapping": {
     "path": "configs/formal_evolution/round_mapping.json",
-    "sha256": "22ef92d900da005a89a8b32a3686853d3d53c4cafd60324de8e5729e4f38517c"
+    "sha256": "94650576dcbb9995b07b52f210ea522409a99173f6704d9f23e0c89536efe717"
   }
 }

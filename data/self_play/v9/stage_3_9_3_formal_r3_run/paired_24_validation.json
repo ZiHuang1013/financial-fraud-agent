@@ -1,0 +1,16 @@
+{
+  "case_count": 24,
+  "base_metrics": {
+    "case_count": 24,
+    "valid": 24,
+    "accuracy": 1.0,
+    "fraud_precision": 1.0,
+    "fraud_recall": 1.0,
+    "fraud_f1": 1.0,
+    "normal_false_positive_rate": 0.0,
+    "insufficient_accuracy": 1.0,
+    "risk_accuracy": 0.2917,
+    "api_error_rate": 0.0
+  },
+  "skills": []
+}

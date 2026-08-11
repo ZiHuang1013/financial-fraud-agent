@@ -18,6 +18,7 @@ data/self_play/v9/stage_3_9_1/private/
 data/self_play/v9/stage_3_9_1_1/private/
 data/self_play/v9/stage_3_9_2/private/
 data/self_play/v9/stage_3_9_2_1/private/
+data/self_play/v9/*/private/
 
 
 *.log

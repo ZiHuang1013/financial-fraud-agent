@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "input_agent": "Auto-R2-Calibrated-Base",
+  "launch_seal_hash": "2c2f372e0480d6bc9d2dc8e9736ed578245cd9bf0f29b45d3bdb555c3e3efc96",
+  "paired_24_hidden": true,
+  "formal_test_read": false
+}

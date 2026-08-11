@@ -1,0 +1,1 @@
+{"case_id": "FR3-T06-03", "decision": "accept", "label_supported": true, "realistic": true, "evidence_grounded": true, "normal_positive_evidence_valid": true, "insufficient_boundary_valid": true, "risk_reasonable": true, "intervention_safe": true, "rubric_complete": true, "duplicate": false, "pii": false, "label_leakage": false, "reasons": []}

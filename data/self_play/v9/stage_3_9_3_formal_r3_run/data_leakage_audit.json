@@ -1,0 +1,7 @@
+{
+  "paired_24_exposed_to_challenger": false,
+  "paired_24_exposed_to_proposer": false,
+  "paired_24_exposed_to_generator": false,
+  "formal_test_read": false,
+  "expert_seed_loaded": false
+}
