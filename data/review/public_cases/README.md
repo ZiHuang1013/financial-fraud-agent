@@ -1,207 +1,206 @@
-# 公开案例数据规范
+# 公开案例训练数据规范
 
-本目录包含50条公开诈骗案例的人工评审材料。当前目标是先建立可信、可追溯的轻量知识数据，用于RAG；以后再按需求补充字段或生成关系图。
+本目录包含50条公开诈骗案例的人工评审材料。当前项目不建设RAG或知识图谱；公开案例通过审核后，直接使用团队现有训练案例Schema，并入对抗训练和评测流程。
 
-## 基本原则
+## 核心原则
 
-1. 原始来源长期保留，结构化结果按需求逐步提取。
-2. 原始来源不因Schema升级而重写；标签和提取结果允许纠错、补充和升级。
-3. 知识数据与对抗训练数据分开。知识可以派生训练题，合成训练题不能反向成为真实知识。
-4. 只记录来源支持的中性事实；未知信息不得由AI补造。
-5. 只有人工审批通过的数据才能进入正式知识库和RAG。
+1. 只维护一套案例Schema，不再单独维护知识版和训练版。
+2. 原始出处长期保留，训练案例是来源经过脱敏和事前场景化后的派生数据。
+3. 公开案例、正常对照、信息不足题和合成对抗题使用相同字段，通过`construction_type`区分。
+4. 同一来源派生的数据必须放在同一个数据分区，防止训练集和测试集泄漏。
+5. 自动检查通过不等于人工通过；未完成人工审核的数据不得作为正式训练或测试结论。
+
+## 数据流
+
+```text
+公开来源
+→ 登记source_id和source_group_id
+→ 编写Markdown评审稿
+→ 改写成事前判断题面
+→ 按团队训练Schema生成JSON
+→ 自动校验、去重和隐私检查
+→ 人工审批
+→ 按source_group_id分配数据集
+→ 并入训练或评测数据
+```
 
 ## 文件分工
 
-每条案例当前对应两类文件：
+- `cases/Cxxx.md`：保存来源、必要摘录、改写说明、预评分和人工审批意见。
+- `structured/Cxxx.json`：保存与团队训练数据一致的机器记录。
+- `data/sources/source_registry.jsonl`：保存团队统一的来源元数据。
+- `data/reviewed/accepted_cases.jsonl`：保存通过结构检查的训练案例；其中`human_review_status=unreviewed`仍表示没有完成人工审核。
 
-- `cases/Cxxx.md`：供人审批，保存来源、必要原文摘录、改写内容、评分和审批意见。
-- `structured/Cxxx.json`：供程序使用，保存当前版本需要的结构化知识。
+原始来源和稳定ID长期沿用。标签、题面和风险判断发现错误时可以修正，但必须通过Git保留修改记录。
 
-Markdown是来源与审批依据，JSON是可重新生成、可升级的派生数据。两者通过`case_id`关联。
+## 来源要求
 
-团队已有的`data/reviewed/accepted_cases.jsonl`服务于对抗训练和评测，包含题面、答案、难度、数据切分和生成约束，不是本目录的知识库输入。团队的`fact_skeletons.jsonl`可以提供字段参考，但不直接替代这里的人工审批知识记录。
+每条公开案例必须记录：来源标题、发布机构、原始链接、发布日期、访问日期、必要原文摘录、来源等级，以及对原文做过的脱敏和改写。
 
-## 来源保存要求
+只保存链接不够，因为网页可能删除或修改。能够合法保存快照时记录快照路径和内容哈希；不能保存全文时，至少保留必要摘录。个人信息必须脱敏。
 
-每条案例必须在Markdown中记录：
+每个来源分配唯一`source_id`和`source_group_id`。同一篇来源生成的公开改写、正常对照、信息不足题和对抗变体共用`source_group_id`。
 
-- 来源标题、发布机构和原始链接；
-- 发布日期和本次访问日期；
-- 支持本案例的必要原文摘录；
-- 来源等级和核验结果；
-- 对原文做过哪些脱敏、删减或场景化改写。
+## 统一训练案例Schema
 
-能够合法保存原文快照时，可记录快照路径和内容哈希；不能保存全文时，至少保留必要摘录、链接和访问日期。只保存链接不够，因为网页可能删除或修改。
+新案例沿用`data/reviewed/accepted_cases.jsonl`的字段，不增加第二套知识字段。
 
-原始来源原则上不修改。需要修正标题、链接或摘录时，在审批记录中说明原因。旧的结构化标签不是永久结论，发现错误后可以修正，但不得静默覆盖已经发布的知识版本。
+身份与来源字段：
 
-## knowledge_case_v1
+- `case_id`
+- `source_id`
+- `source_group_id`
+- `construction_type`
 
-V1只提取当前RAG、风险识别和人工审批需要的信息。
+模型题面字段：
 
-必填字段：
+- `text`
+- `conversation`
 
-- `schema_version`：固定为`knowledge_case_v1`；
-- `case_id`：稳定且唯一；
-- `scenario_name`：方便人阅读的中文案例名；
-- `case_summary`：不泄漏事后答案的中性摘要；
-- `fraud_type`：统一主类型；
-- `marketing_hooks`：吸引用户或建立信任的方式；
-- `claimed_purposes`：对方声称资金或操作的用途；
-- `requested_actions`：要求用户执行的动作；
-- `risk_signals`：可跨案例复用的异常行为；
-- `missing_information`：仍需核验的信息；
-- `interventions`：建议采取的干预；
-- `information_boundary`：事前可用信息与事后信息的边界；
-- `review_status`：审批状态。
+正确答案与依据字段：
 
-当前确有信息时再填写的可选字段：
+- `binary_label`
+- `fraud_type`
+- `secondary_types`
+- `risk_level`
+- `risk_stage`
+- `evidence`
+- `missing_information`
 
-- `secondary_types`；
-- `payment_methods`；
-- `contact_channels`；
-- `follow_up_questions`；
-- `evidence`。
+追问与处置字段：
+
+- `recommended_questions`
+- `recommended_intervention`
+
+实验管理字段：
+
+- `multi_actor`
+- `difficulty`
+- `probe_type`
+- `normal_pair_id`
+- `fraud_pair_id`
+- `generation_constraints`
+- `fact_alignment`
+- `split`
+
+治理字段：
+
+- `human_review_status`
+- `reviewer_notes`
+- `privacy_check`
+- `quality_status`
+
+公开来源改写统一使用：
 
 ```json
 {
-  "schema_version": "knowledge_case_v1",
   "case_id": "C001",
-  "scenario_name": "虚假投资理财",
-  "case_summary": "对方以投资指导为由，要求用户下载指定平台并充值。",
+  "source_id": "SRC-PUBLIC-001",
+  "source_group_id": "SG-PUBLIC-001",
+  "construction_type": "public_case_rewritten",
+  "text": "用户准备向某投资平台充值，对方自称投资导师并展示盈利截图，但平台和收款主体尚未独立核验。",
+  "conversation": [],
+  "binary_label": "fraud",
   "fraud_type": "fake_investment",
-  "marketing_hooks": ["high_return_promise", "expert_authority"],
-  "claimed_purposes": ["investment"],
-  "requested_actions": ["install_unknown_app", "recharge_platform"],
-  "risk_signals": ["unverifiable_platform", "designated_payment_channel"],
+  "secondary_types": [],
+  "risk_level": "high",
+  "risk_stage": "preparing_payment",
+  "evidence": ["自称投资导师", "展示盈利截图", "要求向指定平台充值"],
   "missing_information": ["平台资质", "实际收款主体"],
-  "interventions": ["暂停充值", "核验平台和收款主体"],
-  "information_boundary": {
-    "bank_directly_available": [],
-    "user_provided": ["对方自称投资导师", "对方要求下载指定平台"],
-    "post_event_only": ["平台实际控制人", "最终受害人数", "判决结果"]
-  },
-  "review_status": "pending"
+  "recommended_questions": ["平台能否通过官方渠道核验？", "实际收款主体是谁？"],
+  "recommended_intervention": ["暂停充值", "核验平台和收款主体"],
+  "multi_actor": false,
+  "difficulty": "medium",
+  "probe_type": "standard",
+  "normal_pair_id": "",
+  "fraud_pair_id": "",
+  "generation_constraints": [],
+  "fact_alignment": [],
+  "split": "",
+  "human_review_status": "unreviewed",
+  "reviewer_notes": [],
+  "privacy_check": "passed",
+  "quality_status": "accepted"
 }
 ```
 
-## 标签规则
+## 字段规则
 
-`fraud_type`使用团队已有的稳定主类型：
+`construction_type`用于区分数据来源：
 
-- `fake_investment`
-- `task_rebate`
-- `impersonated_customer_service`
-- `impersonated_law_enforcement`
-- `impersonated_acquaintance_or_leader`
-- `loan_or_credit`
-- `phishing_or_account_takeover`
-- `ticket_game_virtual_goods`
-- `romance_or_trust_fraud`
-- `ai_impersonation`
-- `other_fraud`
+- `public_case_rewritten`：根据公开来源重写；
+- `controlled_synthetic`：受控合成诈骗题；
+- `normal_counterfactual`：同主题正常对照；
+- `information_insufficient`：信息不足边界题。
 
-具体产品、人物称呼和工具不是主类型。例如“伦敦金”“指导老师”“FaceTime”和“GOIP”应分别放入场景、话术、渠道或证据。
+`text`只能包含智能体在判断时允许看到的事前信息。法院判决、犯罪集团结构、最终损失和完整资金流向属于事后答案，不得写入题面。
 
-机器标签统一使用小写英文和下划线。同义表达只能对应一个正式标签，例如“稳赚”“保本高收益”和“保证收益”统一为`high_return_promise`。单条案例不得自行创造正式标签；无法归类时保留原始表达并提交人工审批。
+`evidence`记录题面中支持答案的决定性证据，优先使用题面中的原句或中性短语。具体产品、人物称呼和通信工具不需要单独创建标签。
 
-`normal`和`insufficient`是训练或评测结论，不是公开诈骗知识的主类型。
+`binary_label`只允许`fraud`、`normal`和`insufficient`。信息不足不等于低风险；如果当前操作不可逆，可以使用`binary_label=insufficient`和`risk_level=high`。
 
-## 信息边界
+`fraud_type`沿用团队已有主类型：`fake_investment`、`task_rebate`、`impersonated_customer_service`、`impersonated_law_enforcement`、`impersonated_acquaintance_or_leader`、`loan_or_credit`、`phishing_or_account_takeover`、`ticket_game_virtual_goods`、`romance_or_trust_fraud`、`ai_impersonation`、`other_fraud`、`normal`和`insufficient`。
 
-审批必须站在交易发生前：
+单条案例不得自行创建新主类型。现有类型无法表达时先使用`other_fraud`并在`reviewer_notes`中提出候选类型，由团队统一修改枚举。
 
-- `bank_directly_available`：当前银行系统依法、实际能够取得的信息；
-- `user_provided`：银行询问后由用户描述或提交的信息；
-- `post_event_only`：侦查、起诉、判决或损失发生后才能确认的信息。
+## 银行信息边界
 
-当前V1程序实际只有用户描述`text`和模拟金额`amount`，没有接入真实账户、历史交易、设备、IP、位置、外部风险名单或聊天记录。事后事实可以用于核对标签，但不能写进智能体的事前判断输入。
+当前V1程序实际只使用用户描述`text`和模拟金额`amount`，没有接入真实账户、历史交易、设备、IP、位置、外部风险名单或聊天记录。
 
-## 审批和发布
+银行可以使用本行交易、账户和认证信息，但异常不等于诈骗结论。聊天内容、转账目的、对方承诺和双方关系必须由用户主动提供。侦查和判决后确认的事实只能用于核对标签，不能作为事前输入。
 
-JSON只使用四种状态：
+来源没有写明支付渠道、收款主体或银行触点时，放入`missing_information`，不得自行补造。
 
-- `pending`：待审批；
-- `approved`：人工通过，可以发布；
-- `disputed`：存疑，等待复核；
-- `rejected`：退回，不得使用。
+## 审批状态
 
-Markdown中的“预通过-待抽检”仍对应`pending`，不等于人工通过。只有`approved`记录可以合并进正式知识JSONL并建立RAG索引。
+- `human_review_status=unreviewed`：尚未人工审核；
+- `human_review_status=approved`：人工通过；
+- `human_review_status=disputed`：存在争议；
+- `human_review_status=rejected`：退回。
 
-审批顺序：
+`quality_status=accepted`只表示自动结构和质量门禁通过，不代表人工批准。Markdown中的“预通过-待抽检”仍对应`unreviewed`。
 
-```text
-核对来源
-→ 区分原文事实、改写和推断
-→ 检查信息边界
-→ 检查主类型和行为标签
-→ 检查缺失信息与干预建议
-→ 评分并填写审批意见
-→ 更新review_status
-```
+## 数据切分和防泄漏
+
+`split`只能在来源和案例审核完成后分配。同一个`source_group_id`的所有派生案例必须进入同一个`dev`、`validation`或`test`分区。
+
+用于调整Prompt、规则、Skill或模型的数据不能再作为独立测试数据。模型生成的对抗题必须标记为合成数据，不得冒充公开真实案例。
 
 ## 质量评分
 
-每个维度0～2分，总分10分：
-
-- 来源可核验性；
-- 事实忠实度；
-- 逻辑合理性；
-- 标签准确性；
-- 工行适配性。
+每个维度0～2分，总分10分：来源可核验性、事实忠实度、逻辑合理性、标签准确性、工行适配性。
 
 10分只表示“预通过-待抽检”；9分继续人工审批；6～8分修改或复审；0～5分原则上退回。
 
-出现以下任一问题时，无论总分多少都不能通过：来源伪造或无关、未脱敏个人信息、改写与原文冲突、把银行不可见信息写成实时输入、把合成或训练数据冒充真实知识。
+出现以下任一问题时不能通过：来源伪造或无关、未脱敏个人信息、改写与原文冲突、把银行不可见信息写成实时输入、把合成数据冒充真实案例、同源数据跨训练和测试分区。
 
-来源等级仅表示出处权威性：`S`为中央司法机关或国家部委，`A`为地方司法或政府机关，`B`为可追溯一手来源的正规媒体，`C`为自媒体或无法独立核验的二手材料。来源等级不能替代案例质量评分。
+来源等级：`S`为中央司法机关或国家部委，`A`为地方司法或政府机关，`B`为可追溯一手来源的正规媒体，`C`为自媒体或无法独立核验的二手材料。来源等级不能替代案例质量评分。
 
-## 版本迭代
+## 版本计划
 
-### V1：轻量知识数据
+### V1：统一前5条
 
-适用阶段：当前50条公开案例。
+为C001至C005登记`source_id`和`source_group_id`，迁移到团队训练Schema，完成人工审核和校验。删除不再需要的独立知识结构。
 
-要求：保存来源和必要摘录；填写V1必填字段；人工审批；只把`approved`记录用于RAG。暂不建设Neo4j，不提取账户、设备、IP和复杂实体关系。
+完成标志：五条案例字段一致、来源可追踪、没有事后答案泄漏、校验程序通过。
 
-完成标志：C001至C005验证通过，字段没有明显缺口；随后再处理剩余案例并冻结`knowledge_case_v1`。
+### V1.1：处理50条
 
-### V1.1：规模化治理
+按V1标准迁移剩余案例，建立统一标签字典、自动Schema校验、重复检测和来源分组检查。
 
-适用阶段：案例持续增加或多人同时维护。
+完成标志：50条案例均有明确状态；只有人工通过的数据可以进入后续训练流程。
 
-要求：把公开案例正式接入团队现有`source_registry`，建立正式标签字典和JSON Schema；增加自动字段校验、重复检测、来源失效检查和版本迁移脚本。V1数据继续有效，只补充可选字段和来源ID。
+### V1.5：对抗训练扩展
 
-升级限制：V1.1只能新增可选字段或新增已审批标签，不能改变旧字段含义。
+从人工通过的公开案例生成正常对照、信息不足题、多轮题和对抗变体。所有派生数据保留原`source_group_id`，并明确`construction_type`。
 
-### V1.5：正式RAG
+完成标志：训练、验证和测试分区无同源泄漏；新数据对模型能力的提升通过固定评测验证。
 
-适用阶段：审批数据达到可评测规模，智能体开始稳定调用知识库。
+### V2：真实银行信号扩展
 
-要求：生成正式知识JSONL；定义切片和索引规则；记录检索命中的`case_id`；建立RAG评测集，分别检查检索召回、回答忠实度和引用正确性。
+只有在获得合法、明确的账户、交易、设备或外部风险数据后，才扩展交易上下文字段和权限规则。V2需要迁移脚本，V1数据继续保留。
 
-完成标志：可以说明智能体引用了哪条知识，更新单条案例后可以重新索引，不需要重新训练模型。
-
-### V2：关系数据与Graph RAG
-
-适用阶段：出现明确的多跳关系需求，或接入经授权的账户、设备、平台、域名和资金链路数据。
-
-要求：新增稳定实体ID、关系类型、时间信息、事实级证据和权限控制；提供V1到V2迁移程序。V2建立在已审批知识之上，不从合成训练题生成真实关系。
-
-没有多跳查询和实体关联需求时，不进入V2。
-
-## 迭代规则
-
-新增需求时先回到原始来源，再补充结构化字段。旧来源、`case_id`和已核验事实继续沿用；旧标签或旧提取结果发现错误时必须修正，并通过Git记录变化。
-
-版本升级遵循：
-
-```text
-新增可选字段 → 升级小版本
-修改字段含义或必填结构 → 升级大版本并迁移
-新增标签 → 先评审字典，再修改数据
-修改已发布知识 → 重新人工审批和建立索引
-```
+没有真实数据接口时，不在案例中伪造银行可见字段。
 
 ## 案例入口
 
@@ -211,4 +210,4 @@ Markdown中的“预通过-待抽检”仍对应`pending`，不等于人工通�
 - C031–C040：[C031](cases/C031.md) · [C032](cases/C032.md) · [C033](cases/C033.md) · [C034](cases/C034.md) · [C035](cases/C035.md) · [C036](cases/C036.md) · [C037](cases/C037.md) · [C038](cases/C038.md) · [C039](cases/C039.md) · [C040](cases/C040.md)
 - C041–C050：[C041](cases/C041.md) · [C042](cases/C042.md) · [C043](cases/C043.md) · [C044](cases/C044.md) · [C045](cases/C045.md) · [C046](cases/C046.md) · [C047](cases/C047.md) · [C048](cases/C048.md) · [C049](cases/C049.md) · [C050](cases/C050.md)
 
-当前`structured/C001.json`和`structured/C001.fact.json`是过渡草稿。规范确认后，先把C001合并为一个`knowledge_case_v1`文件，再用C002至C005验证标准。
+当前`structured/C001.json`和`structured/C001.fact.json`是过渡草稿。下一步先把C001合并为一条符合团队训练Schema的记录，再处理C002至C005。
