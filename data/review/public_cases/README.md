@@ -54,23 +54,147 @@
 
 因此，V1目前准确的定位是：一个根据“用户主动描述和模拟金额”提供风险提示的原型，而不是已经接入工商银行账户、交易、设备和风控数据的生产系统。
 
-### 一条案例的结构化数据是什么样
+## 公开案例知识数据标准 V1
 
-Markdown继续保存官方来源、原始案情和人工审批记录。机器数据通过`case_id`与Markdown对应。
+这50条公开案例首先用于建设可检索的反诈知识，不直接作为对抗训练题。知识数据和训练数据必须分开：知识数据保存经来源支持、经人工审批的诈骗机制；训练数据保存题面、答案、难度和对抗设计。知识数据可以派生训练案例，合成训练案例不能反向写成真实知识。
 
-为了沿用团队已有成果，每个公开案例拆成两份草稿。案例记录沿用团队现有的`binary_label`、`fraud_type`、`risk_level`、`risk_stage`、`evidence`、`missing_information`、`recommended_questions`和`recommended_intervention`等字段，用于风险识别和评测。事实骨架沿用`data/extracted/fact_skeletons.jsonl`里的`contact_channels`、`claimed_identity`、`initial_hook`、`trust_building_methods`、`requested_actions`、`payment_methods`、`intervention_points`和`unknown_fields`等字段，用于后续构建知识图谱。
+V1暂时不建设复杂知识图谱，也不引入Neo4j。每条案例先整理成统一JSON，审批通过后进入RAG；这些字段同时保留了未来转换为简单节点和关系的能力。
 
-C001已经形成两份可直接打开的结构化草稿：
+### 我们需要制定的七项标准
 
-- [案例记录C001.json](structured/C001.json)
-- [事实骨架C001.fact.json](structured/C001.fact.json)
-- [结构化草稿说明](structured/README.md)
+第一项是文件与数据单元标准。一条公开案例固定对应一个Markdown和一个知识JSON。Markdown供人阅读，保存官方来源、原始案情、改写说明、质量评分和审批意见；JSON供程序读取，只保存归一后的知识。两者使用同一个`case_id`关联。V1不要求在JSON中重复保存完整来源信息，来源页面和核验过程继续以Markdown为准。
 
-C001的诈骗类型沿用`fake_investment`，风险阶段沿用`preparing_payment`。具体话术保留在`evidence`和事实骨架中，不再创建另一套行为标签ID。字段值必须使用中性事实表达，不能提前写成“身份虚假”“截图虚假”或“平台未经核验”。
+第二项是字段标准。每个知识JSON只回答：这是什么诈骗、用什么方式吸引、声称为什么需要操作、要求用户做什么、出现了哪些异常、银行当时能获得什么、还缺什么信息、应该怎样追问和干预。字段不得为了某一个案例临时增加。
 
-案例记录中的`text`是模型可读取的事前场景。`binary_label`、`fraud_type`、`risk_level`和其他标注字段属于标准答案，评测时不能送给模型。来源缺少的金额、收款主体、交易历史和账户风险信息放入`missing_information`或`unknown_fields`，不能补造成银行输入。
+第三项是标签标准。`fraud_type`只使用少量稳定的主类型；具体产品、平台、人物称呼和作案工具不能直接成为主类型。营销话术、声称用途、要求动作、支付方式、联系渠道和风险信号分别保存，不能全部混进一个`tags`数组。
 
-当前草稿仍是`pending`和`draft`状态。只有人工审批通过后，案例记录才能合并进正式案例JSONL，事实骨架才能合并进知识图谱输入数据。
+第四项是信息边界标准。每条案例必须区分银行直接掌握、用户主动提供、银行默认不可见或案件结束后才知道的信息。事后判决、犯罪集团结构、最终损失和平台实际控制人可以用于核对标准答案，但不能作为智能体在交易前的输入。
+
+第五项是事实与证据标准。JSON只能写来源明确支持或案例改写明确呈现的中性事实。不能因为案件最终被认定为诈骗，就提前把“自称导师”改写成“假导师”，也不能把“对方提供盈利截图”写成“虚假截图”。具体原话和来源依据保留在`evidence`及相邻Markdown中。
+
+第六项是审批状态标准。知识记录只允许`pending`、`approved`、`disputed`和`rejected`四种状态。`pending`表示等待人工审批，`approved`表示可以进入正式知识库，`disputed`表示存在事实或分类争议，`rejected`表示不得使用。自动检查通过不等于人工批准。
+
+第七项是发布标准。只有`approved`记录可以合并进正式知识JSONL并建立RAG索引。`pending`、`disputed`和`rejected`记录只能留在评审目录。以后生成关系图时，也只能读取`approved`记录。
+
+### 唯一知识JSON结构
+
+所有新案例使用下面的结构。数组没有内容时使用空数组，不得省略字段，也不得用模型猜测补齐。
+
+```json
+{
+  "schema_version": "knowledge_case_v1",
+  "case_id": "C001",
+  "scenario_name": "虚假投资理财",
+  "fraud_type": "fake_investment",
+  "secondary_types": [],
+  "marketing_hooks": [
+    "high_return_promise",
+    "expert_authority"
+  ],
+  "claimed_purposes": [
+    "investment"
+  ],
+  "requested_actions": [
+    "install_unknown_app",
+    "recharge_platform"
+  ],
+  "payment_methods": [],
+  "contact_channels": [
+    "social_platform"
+  ],
+  "risk_signals": [
+    "unverifiable_platform",
+    "designated_payment_channel"
+  ],
+  "bank_information": {
+    "directly_available": [],
+    "user_provided": [
+      "对方自称投资导师",
+      "对方提供盈利截图",
+      "对方要求下载指定平台"
+    ],
+    "not_available_or_post_event": [
+      "平台实际控制人",
+      "最终受害人数",
+      "法院判决结果"
+    ]
+  },
+  "missing_information": [
+    "平台是否持牌",
+    "收款主体是否与平台一致"
+  ],
+  "follow_up_questions": [
+    "平台能否通过官方渠道独立核验？",
+    "实际收款主体是谁？"
+  ],
+  "interventions": [
+    "暂停充值",
+    "核验平台资质",
+    "核验收款主体"
+  ],
+  "evidence": [
+    "对方以投资指导为由要求用户下载指定平台并充值"
+  ],
+  "review_status": "pending"
+}
+```
+
+`scenario_name`是方便人理解的中文案例名称，可以具体；`fraud_type`是稳定主类型，必须从统一枚举中选择。`marketing_hooks`记录吸引用户和建立信任的方式，`claimed_purposes`记录对方声称资金或操作的用途，`requested_actions`记录要求用户执行的动作，三者不能互相替代。
+
+`risk_signals`必须描述可跨案例复用的行为模式，例如收益承诺、脱离官方平台、索要验证码、屏幕共享和第三方收款。类似“伦敦金”“指导老师”“FaceTime”和“GOIP”这样的具体产品、称呼、渠道或工具，不直接作为诈骗主类型。
+
+### 主类型字典
+
+V1优先复用团队已经在对抗训练流程中使用的主类型：
+
+- `fake_investment`：虚假投资理财；
+- `task_rebate`：刷单、任务和返利诈骗；
+- `impersonated_customer_service`：冒充客服；
+- `impersonated_law_enforcement`：冒充公检法；
+- `impersonated_acquaintance_or_leader`：冒充熟人、老师或领导；
+- `loan_or_credit`：贷款或征信诈骗；
+- `phishing_or_account_takeover`：钓鱼或账户接管；
+- `ticket_game_virtual_goods`：票务、游戏和虚拟商品诈骗；
+- `romance_or_trust_fraud`：婚恋或长期信任诈骗；
+- `ai_impersonation`：AI换脸、拟声等身份冒充；
+- `other_fraud`：现有主类型无法容纳且尚未批准新增类型的诈骗。
+
+`normal`和`insufficient`是训练或评测结论，不是诈骗知识主类型，不进入公开诈骗知识JSON的`fraud_type`。
+
+单条案例不能自行创造正式主类型。无法归类时先使用`other_fraud`，在Markdown审批意见中写明候选类型；只有多个案例反复出现、现有分类确实无法表达并经团队审批后，才能修改主类型字典。
+
+### 标签值的统一规则
+
+机器标签使用小写英文和下划线，中文解释写在本README的字典中。同一行为只能有一个正式名称。例如“稳赚”“保本高收益”和“保证收益”统一到`high_return_promise`；“转到微信聊”“离开交易平台”和“加私人客服”根据实际含义统一到`move_official_platform`；“验证码”“短信码”和“动态码”统一到`request_verification_code`。
+
+非常具体、只出现一次的词先保留在`evidence`，不立即创建标签。出现现有字典无法表达的新行为时，先记录原始表达并在人工审批中提出候选标签；审核人决定映射到旧标签还是扩展字典。禁止由批量生成程序自行扩展正式标签。
+
+### 与团队已有结构化数据的关系
+
+团队的`data/reviewed/accepted_cases.jsonl`主要服务于对抗式训练和评测。它保存`text`、`binary_label`、`risk_level`、`difficulty`、`probe_type`、`split`、对照案例和生成约束等字段。它回答的是“给模型什么题、正确答案是什么、这道题如何用于实验”，不是“来源中有哪些事实可以成为知识”。因此这些训练案例不能直接进入RAG知识库，也不能直接生成知识图谱。
+
+团队的`data/extracted/fact_skeletons.jsonl`保存`contact_channels`、`claimed_identity`、`initial_hook`、`trust_building_methods`、`requested_actions`和`intervention_points`等来源级事实骨架。这些字段与我们的目标接近，可以复用其含义；但现有事实骨架主要为生成训练案例服务，按`source_id`组织，一个来源可能派生多个训练案例。我们的知识JSON按一条人工审批案例组织，并额外明确营销话术、声称用途、风险信号、银行信息边界和知识发布状态。
+
+团队的`data/sources/source_registry.jsonl`继续用于团队级来源追踪。本轮人工审批仍以相邻Markdown中的官方链接和核验记录为准；案例正式并入团队主数据管线时，再分配或关联团队`source_id`，不在评审初期重复维护两份来源信息。
+
+可以直接复用的团队字段含义包括`fraud_type`、`secondary_types`、`contact_channels`、`requested_actions`、`payment_methods`、`missing_information`和干预建议。需要新增或明确拆分的是`scenario_name`、`marketing_hooks`、`claimed_purposes`、`risk_signals`、`bank_information`、`schema_version`和`review_status`。
+
+训练数据与知识数据只允许单向衍生：审批通过的知识事实可以生成训练案例，训练案例必须使用`source_id`或以后增加的`derived_from_fact_ids`说明依据；模型生成、反事实改写和对抗式合成内容不得反向写入公开案例知识库。
+
+### 新数据进入RAG的顺序
+
+```text
+新增公开案例
+→ 编写Markdown并保留来源
+→ 按knowledge_case_v1提取JSON
+→ 检查字段完整性和标签合法性
+→ 人工核对来源、事实和信息边界
+→ 修改review_status
+→ 仅合并approved记录
+→ 建立RAG索引
+```
+
+当前`structured/C001.json`和`structured/C001.fact.json`是过渡草稿，还不是最终的`knowledge_case_v1`。规范审批后，应先把C001合并为一个知识JSON，再用C002至C005验证标签和字段是否足够，最后才冻结V1并批量处理剩余案例。
 
 ### 风险判断采用什么机制
 
