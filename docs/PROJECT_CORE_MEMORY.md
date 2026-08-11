@@ -12,6 +12,24 @@
 
 后续所有实验、代码和答辩材料必须围绕这个问题展开。
 
+### 正式轮次统一定义（2026-08-11起覆盖旧轮次口径）
+
+为区分早期工程调试与正式效果实验，后续统一采用三层命名：历史工程目录保持不变；历史Agent版本保持不变；正式自进化从R3开始重新计轮。
+
+- 历史R1（3.9.1）和R2（3.9.2）是预实验，用于调试多Agent闭环、发现标签边界问题并验证安全拒绝机制，不能作为三轮正式自进化效果的主体证据。
+- `Auto-R1-SAFE-EMPTY`、`Auto-R2-SAFE-INHERIT`和`Auto-R2-Calibrated-Base`保留原名，不得改写历史含义。
+- R3是Formal Evolution Round 1，输入`Auto-R2-Calibrated-Base`，输出`Auto-R3`。
+- R4是Formal Evolution Round 2，输入`Auto-R3`，输出`Auto-R4`。
+- R5是Formal Evolution Round 3，输入`Auto-R4`，输出`Auto-R5`。
+- 三轮后通过Cross-Time Replay比较校准起点、Auto-R3、Auto-R4和Auto-R5，选择`Auto-Best`；不默认最后一轮最好。
+- `Auto-R2-Calibrated-Base`不含已接受Skill，只是经过标签校准、六赛道和数据权限冻结的正式起点。
+
+R3、R4、R5每轮都必须完整执行八步闭环：六赛道与边界冻结、Challenger出题、双Data Judge审题、当前Reasoner答题、双Error Judge确认错误、按底层原因聚类并由Proposer/Generator自动提取Skill、Critic与隔离验证、更新Agent并历史回放。
+
+六赛道全覆盖不等于强制六赛道都生成Skill。每个赛道最终必须标记为`skill_validated`、`baseline_currently_sufficient`、`capability_gap_confirmed`或`evidence_insufficient`，并分别报告案例量、真实错误、候选/接受Skill数量、修复收益和新增退化。
+
+Auto Skill只能来自当前Solver经独立Judge确认的真实失败。24条成对边界验证案例禁止进入Challenger、Proposer和Generator输入；正式封存测试集只在Auto-Best和路由方案冻结后运行一次。Expert-Seed Skill仅作为人工基线，不得混入自动演化成果。
+
 ### 主要技术基准
 
 项目以Ctx2Skill的“Context → Challenger → Reasoner → Judge → Failure Analysis → Skill Proposal → Skill Evolution → Cross-time Replay”为主要算法基准，并做金融安全改造。
@@ -114,7 +132,7 @@ Router按输入信号加载1至3个经过筛选的Skill
 连接交易前提醒、加强认证、暂停建议和人工核验
 ```
 
-比赛版本固定以三轮完整闭环为目标：Auto-R1用于广泛发现，Auto-R2用于修复剩余错误和Skill副作用，Auto-R3用于组合压力测试与收敛。若某轮没有可靠错误簇，可以不新增Skill，但仍须保存审核、验证和回放结果。三轮结束后必须执行Cross-Time Replay，不默认最后一轮最好。
+比赛版本固定以三轮正式闭环为目标：Auto-R3用于六赛道广泛发现，Auto-R4用于修复剩余错误和Skill副作用，Auto-R5用于组合压力测试与收敛。历史Auto-R1、Auto-R2属于预实验。若某轮没有可靠错误簇，可以不新增Skill，但仍须保存审核、验证和回放结果。三轮结束后必须执行Cross-Time Replay，不默认最后一轮最好。
 
 ### 固定对照组
 
@@ -124,10 +142,11 @@ Router按输入信号加载1至3个经过筛选的Skill
 |---|---|
 | Base | 不加载领域Skill |
 | Expert-Seed | 使用人工整理的LIB-SK-001至006，仅作为人工基线 |
-| Auto-R1 | 第一轮完整闭环后形成的自动Skill版本 |
-| Auto-R2 | 第二轮基于Auto-R1当前轨迹形成的自动Skill版本 |
-| Auto-R3 | 第三轮压力测试与收敛后形成的自动Skill版本 |
-| Auto-Replay | Cross-time Replay选择的稳定自动Skill集合 |
+| Auto-R2-Calibrated-Base | 标签校准后的无已接受Skill正式起点 |
+| Auto-R3 | 正式第1轮完整闭环后的自动Skill版本 |
+| Auto-R4 | 正式第2轮基于Auto-R3当前轨迹形成的自动Skill版本 |
+| Auto-R5 | 正式第3轮压力测试与收敛后的自动Skill版本 |
+| Auto-Best | Cross-Time Replay选择的稳定自动Skill集合 |
 | Router-Auto | 按需加载自动Skill |
 | Full Agent | 自动Skill＋路由＋多源模拟信号＋受控业务干预 |
 
@@ -197,16 +216,16 @@ Router按输入信号加载1至3个经过筛选的Skill
 - 007可以作为早期失败驱动候选Skill原型，但仍不能夸大为完整论文复现；
 - 最终主要算法结果必须来自后续Auto-Evolved Skill闭环。
 
-### 从当前状态开始的固定后续路线（3.9.0—3.10）
+### 从当前状态开始的固定后续路线（正式轮次口径）
 
 为控制工程量，后续优先完成：
 
-1. **3.9.0 协议冻结**：冻结六条银行业务赛道、角色、数据空间、Schema、准入门槛、审计协议和正式封存集；
-2. **3.9.1 Auto-R1**：从Base开始，完整执行八步闭环，形成第一轮可回退Agent；
-3. **3.9.2 Auto-R2**：用Auto-R1作为当前Solver，针对剩余错误和Skill副作用再次完整执行八步闭环；
-4. **3.9.3 Auto-R3**：用Auto-R2完成组合压力测试、Skill修改/合并/淘汰和全历史回放；
-5. **3.9.4 Cross-Time Replay**：统一比较Base、Auto-R1、Auto-R2、Auto-R3和Expert-Seed参考基线，选出Auto-Best；
-6. **3.10 Router-Auto**：比较无Skill、全部加载和按需加载，路由器每次原则上只加载1至2个Skill；
+1. **历史3.9.1—3.9.2.2**：R1、R2预实验、标签边界校准和R3正式输入冻结；
+2. **stage_3_9_3_formal_r3**：以Auto-R2-Calibrated-Base开始正式第1轮，六赛道广泛发现并形成Auto-R3；
+3. **stage_3_9_4_formal_r4**：以Auto-R3的新轨迹定向挑战剩余弱点和Skill副作用，形成Auto-R4；
+4. **stage_3_9_5_formal_r5**：以Auto-R4进行跨赛道组合压力测试和收敛，形成Auto-R5；
+5. **stage_3_9_6_cross_time_replay**：统一比较校准起点、Auto-R3、Auto-R4、Auto-R5及Expert-Seed参考基线，选择Auto-Best；
+6. **stage_3_10_router_auto**：比较无Skill、全部加载和按需加载，路由器原则上加载1至3个Skill；
 7. **业务沙盒与正式评测**：将Auto-Best Router连接交易前受控干预；方案冻结后只使用一次正式封存集。
 
 三轮中每一轮都必须依次完成“出题—题目审核—当前Solver答题—错误确认—错误聚类—Agent自动提取Skill—Skill审核与隔离验证—更新Agent与历史回放”，不得把这些步骤拆散后仍宣称完成一轮自进化。

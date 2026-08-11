@@ -1,0 +1,17 @@
+{
+  "max_candidate_skills": 3,
+  "max_revisions_per_candidate": 1,
+  "conditions": [
+    "API费用达到本轮上限",
+    "连续接口失败达到阈值",
+    "正式测试泄漏风险",
+    "24条隔离验证数据泄漏",
+    "输入Agent或冻结文件哈希变化",
+    "六赛道配额未满足",
+    "双Judge协议被绕过",
+    "候选Skill出现明确诈骗漏报",
+    "工作树出现无关或不可解释修改"
+  ],
+  "no_reliable_cluster_may_yield_zero_skill": true,
+  "do_not_expand_data_to_chase_skill_count": true
+}

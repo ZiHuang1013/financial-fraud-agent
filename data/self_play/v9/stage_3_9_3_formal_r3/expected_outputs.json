@@ -1,0 +1,28 @@
+{
+  "round": "R3",
+  "completion_requires_all": true,
+  "outputs": [
+    "challenger_cases",
+    "data_judge_a_b",
+    "accepted_rejected_disputed_cases",
+    "reasoner_outputs",
+    "error_judge_a_b",
+    "confirmed_failures",
+    "six_track_metrics",
+    "failure_clusters",
+    "proposer_operations",
+    "candidate_auto_skills",
+    "critic_results",
+    "per_skill_validation",
+    "paired_24_validation",
+    "historical_replay",
+    "skill_manager_decisions",
+    "auto_r3_snapshot",
+    "rollback_manifest",
+    "cost_latency",
+    "data_leakage_audit",
+    "six_track_result_report",
+    "objective_result_assessment"
+  ],
+  "launch_seal_is_not_round_completion": true
+}

@@ -1,0 +1,23 @@
+{
+  "min_unseen_fixes": 1,
+  "fixes_must_exceed_new_errors": true,
+  "max_new_clear_fraud_misses": 0,
+  "max_new_severe_normal_blocks": 0,
+  "high_risk_recall_must_not_decline": true,
+  "paired_24_must_not_materially_degrade": true,
+  "historical_replay_must_not_materially_degrade": true,
+  "requires_applicable_conditions": true,
+  "requires_non_applicable_conditions": true,
+  "requires_normal_protection": true,
+  "requires_targeted_questions_for_insufficient": true,
+  "forbidden_broad_pattern": "证据不足就统一降级",
+  "paired_validation_must_not_materially_degrade": true,
+  "applicable_conditions_required": true,
+  "non_applicable_conditions_required": true,
+  "normal_business_protection_required": true,
+  "targeted_questions_for_insufficient_required": true,
+  "source_lineage_required": true,
+  "independent_critic_required": true,
+  "rollback_target_required": true,
+  "gates_must_not_be_lowered_to_force_skill": true
+}

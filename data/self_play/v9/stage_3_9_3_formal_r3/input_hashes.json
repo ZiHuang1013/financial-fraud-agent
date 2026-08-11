@@ -1,0 +1,50 @@
+{
+  "input_manifest": {
+    "path": "data/self_play/v9/stage_3_9_2_2/r3_frozen_input_manifest.json",
+    "sha256": "7cfea570844984edbd54bd6d87b6b7110d4c7e8a1258732893bae24402183f76"
+  },
+  "stage_a_run_manifest": {
+    "path": "data/self_play/v9/stage_3_9_2_2/run_manifest.json",
+    "sha256": "64ac3eb1fb992b876573cc78cc78ab03d87d5aa2b462c4dce1f5ef643afb1430"
+  },
+  "calibrated_base": {
+    "path": "data/self_play/v9/stage_3_9_2_2/auto_r2_calibrated_base.json",
+    "sha256": "7152f243debc26ee04105b39f38a7cea92aa5540a4043d2dbba430984351d19b"
+  },
+  "boundary_policy": {
+    "path": "configs/stage_3_9_2_1/fraud_boundary_policy.yaml",
+    "sha256": "e65f953ab62af44994e5fe6847ae2b9ce67a4acf17f275f3ca9c18241671e79c"
+  },
+  "calibrated_labels": {
+    "path": "data/self_play/v9/stage_3_9_2_2/calibrated_label_overrides.jsonl",
+    "sha256": "5eb16d0e25f51735e613e2dfaf1d25b65464bb7587d078f5aa18c563f268c96f"
+  },
+  "paired_validation_manifest": {
+    "path": "data/self_play/v9/stage_3_9_2_1/r3_paired_validation_manifest.json",
+    "sha256": "166e63d6493e9899e88ffc0057bec3fceb59920fc64602ea3391ab5302df3baa"
+  },
+  "historical_replay": {
+    "path": "data/self_play/v9/stage_3_9_2/historical_replay_metrics.json",
+    "sha256": "94c2ebf2883a202a7465f3e6cabfdb048a5a44c2ef58cb572b58c910090af5b1"
+  },
+  "six_track_quota": {
+    "path": "data/self_play/v9/stage_3_9_2_2/r3_track_quota.json",
+    "sha256": "1c1cbcf160576305c85adedebdb4ae43b1e34e17200b624c9d09a513add09f5e"
+  },
+  "acceptance_gates": {
+    "path": "data/self_play/v9/stage_3_9_2_2/r3_acceptance_gates.json",
+    "sha256": "a30fa89cbfa6a56bf9bd2366dc655da9b7aa36d7b2ef449b04fc1a791f98e9d6"
+  },
+  "capability_map": {
+    "path": "data/self_play/v9/stage_3_9_2_2/six_track_capability_map.json",
+    "sha256": "cb5ced7a6194f4d1a756e589d8eeeaa6ee1f7c4a581880f04eafc72167311edc"
+  },
+  "formal_test_manifest": {
+    "path": "data/self_play/v1/manifests/frozen_test_manifest.json",
+    "sha256": "2462dcd3a814ce2de25e8944d80c7ee5b5f2d0cda049f1b9afecc0597b854edb"
+  },
+  "round_mapping": {
+    "path": "configs/formal_evolution/round_mapping.json",
+    "sha256": "22ef92d900da005a89a8b32a3686853d3d53c4cafd60324de8e5729e4f38517c"
+  }
+}

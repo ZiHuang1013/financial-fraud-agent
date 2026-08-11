@@ -53,6 +53,18 @@ Critic审核＋隔离验证＋历史回放
 | R2 / 3.9.2 | 预实验：检验剩余错误和Skill副作用 | 候选Skill修复0条、新增9错，已拒绝 |
 | 3.9.2.1 | 三角色边界复核＋成对验证集 | 9条失败中4条模型错误、5条标签错误；形成24条隔离验证题 |
 | 3.9.2.2 | 校准后复算＋六赛道R3输入冻结 | `Auto-R2-Calibrated-Base`，`R3_READY` |
+| R3启动封签 | 统一正式轮次、角色、数据权限和验收门槛 | `SEALED_READY_TO_RUN`，尚未运行R3训练 |
+
+### 轮次命名说明
+
+| 名称 | 实验定位 | 输入 | 输出 |
+|---|---|---|---|
+| 历史R1 | 预实验与工程调试 | Base | `Auto-R1-SAFE-EMPTY` |
+| 历史R2 | 预实验与边界诊断 | Auto-R1 | `Auto-R2-SAFE-INHERIT` |
+| R3 / 正式第1轮 | 六赛道广泛发现 | `Auto-R2-Calibrated-Base` | `Auto-R3` |
+| R4 / 正式第2轮 | 定向修复剩余错误和副作用 | `Auto-R3` | `Auto-R4` |
+| R5 / 正式第3轮 | 组合压力测试与收敛 | `Auto-R4` | `Auto-R5` |
+| Cross-Time Replay | 跨轮比较，不默认R5最好 | 校准起点＋R3/R4/R5 | `Auto-Best` |
 
 R2的22条发现题在纠正5条错误标签后，三分类准确率由63.64%变为86.36%。这是评价标签得到修正，不是模型重新训练后的性能提升。
 
@@ -71,6 +83,10 @@ R2的22条发现题在纠正5条错误标签后，三分类准确率由63.64%变
 - 六赛道能力地图：[`reports/stage_3_9_2_2/SIX_TRACK_BASELINE_CAPABILITY_MAP.md`](reports/stage_3_9_2_2/SIX_TRACK_BASELINE_CAPABILITY_MAP.md)
 - R3输入冻结：[`reports/stage_3_9_2_2/R3_INPUT_FREEZE_REPORT.md`](reports/stage_3_9_2_2/R3_INPUT_FREEZE_REPORT.md)
 - 阶段A总评：[`reports/stage_3_9_2_2/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_2_2/OBJECTIVE_RESULT_ASSESSMENT.md)
+- 正式轮次映射：[`configs/formal_evolution/round_mapping.json`](configs/formal_evolution/round_mapping.json)
+- R3启动封签：[`reports/stage_3_9_3_formal_r3_launch/R3_LAUNCH_SEAL_REPORT.md`](reports/stage_3_9_3_formal_r3_launch/R3_LAUNCH_SEAL_REPORT.md)
+- R3角色协议：[`reports/stage_3_9_3_formal_r3_launch/R3_ROLE_PROTOCOL.md`](reports/stage_3_9_3_formal_r3_launch/R3_ROLE_PROTOCOL.md)
+- R3就绪结论：[`reports/stage_3_9_3_formal_r3_launch/R3_READINESS.md`](reports/stage_3_9_3_formal_r3_launch/R3_READINESS.md)
 
 ## 运行Demo
 
