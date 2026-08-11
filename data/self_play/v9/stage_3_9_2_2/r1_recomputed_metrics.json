@@ -1,0 +1,42 @@
+{
+  "round": "R1",
+  "scope": "historical replay summary",
+  "original_metrics": {
+    "case_count": 66,
+    "valid": 66,
+    "accuracy": 0.9394,
+    "fraud_precision": 0.9722,
+    "fraud_recall": 1.0,
+    "fraud_f1": 0.9859,
+    "normal_false_positive_rate": 0.0,
+    "insufficient_accuracy": 0.9,
+    "risk_accuracy": 0.8939,
+    "api_error_rate": 0.0
+  },
+  "calibrated_metrics": {
+    "case_count": 66,
+    "valid": 66,
+    "accuracy": 0.9394,
+    "fraud_precision": 0.9722,
+    "fraud_recall": 1.0,
+    "fraud_f1": 0.9859,
+    "normal_false_positive_rate": 0.0,
+    "insufficient_accuracy": 0.9,
+    "risk_accuracy": 0.8939,
+    "api_error_rate": 0.0
+  },
+  "delta": {
+    "accuracy": 0,
+    "fraud_precision": 0,
+    "fraud_recall": 0,
+    "fraud_f1": 0,
+    "normal_false_positive_rate": 0,
+    "insufficient_accuracy": 0,
+    "risk_accuracy": 0
+  },
+  "changed_case_count": 0,
+  "reason": "3.9.2.1的9条校准记录全部属于R2，未涉及R1案例；R1公开产物未保存完整逐题预测，因此只对可验证的历史Replay汇总确认不变",
+  "type_accuracy": "not_available",
+  "intervention_accuracy": "not_available",
+  "new_api_calls": 0
+}

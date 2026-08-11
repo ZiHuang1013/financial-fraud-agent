@@ -1,0 +1,14 @@
+{
+  "min_unseen_fixes": 1,
+  "fixes_must_exceed_new_errors": true,
+  "max_new_clear_fraud_misses": 0,
+  "max_new_severe_normal_blocks": 0,
+  "high_risk_recall_must_not_decline": true,
+  "paired_24_must_not_materially_degrade": true,
+  "historical_replay_must_not_materially_degrade": true,
+  "requires_applicable_conditions": true,
+  "requires_non_applicable_conditions": true,
+  "requires_normal_protection": true,
+  "requires_targeted_questions_for_insufficient": true,
+  "forbidden_broad_pattern": "证据不足就统一降级"
+}

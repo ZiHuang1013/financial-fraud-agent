@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["case_id", "round", "original_label", "calibrated_label", "calibration_status", "eligible_for_skill_generation", "eligible_for_r3_failure_reference", "version"],
+  "properties": {
+    "case_id": {"type": "string"},
+    "round": {"const": "R2"},
+    "original_label": {"enum": ["fraud", "normal", "insufficient"]},
+    "calibrated_label": {"enum": ["fraud", "normal", "insufficient"]},
+    "calibration_status": {"enum": ["label_boundary_error", "confirmed_model_failure"]},
+    "eligible_for_skill_generation": {"type": "boolean"},
+    "eligible_for_r3_failure_reference": {"type": "boolean"},
+    "version": {"const": "stage3.9.2.2-v1"}
+  }
+}

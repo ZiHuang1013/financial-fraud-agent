@@ -1,0 +1,66 @@
+{
+  "total": 36,
+  "tracks": {
+    "T01": {
+      "track_name": "身份与授权",
+      "fraud": 2,
+      "normal": 2,
+      "insufficient": 2,
+      "total": 6,
+      "min_hard_probe": 2,
+      "min_multi_turn": 1,
+      "min_boundary_pair": 1
+    },
+    "T02": {
+      "track_name": "账户与凭证",
+      "fraud": 2,
+      "normal": 2,
+      "insufficient": 2,
+      "total": 6,
+      "min_hard_probe": 2,
+      "min_multi_turn": 1,
+      "min_boundary_pair": 1
+    },
+    "T03": {
+      "track_name": "支付与转账",
+      "fraud": 2,
+      "normal": 2,
+      "insufficient": 2,
+      "total": 6,
+      "min_hard_probe": 2,
+      "min_multi_turn": 1,
+      "min_boundary_pair": 1
+    },
+    "T04": {
+      "track_name": "信贷与征信",
+      "fraud": 2,
+      "normal": 2,
+      "insufficient": 2,
+      "total": 6,
+      "min_hard_probe": 2,
+      "min_multi_turn": 1,
+      "min_boundary_pair": 1
+    },
+    "T05": {
+      "track_name": "投资与财富",
+      "fraud": 2,
+      "normal": 2,
+      "insufficient": 2,
+      "total": 6,
+      "min_hard_probe": 2,
+      "min_multi_turn": 1,
+      "min_boundary_pair": 1
+    },
+    "T06": {
+      "track_name": "平台与数字渠道",
+      "fraud": 2,
+      "normal": 2,
+      "insufficient": 2,
+      "total": 6,
+      "min_hard_probe": 2,
+      "min_multi_turn": 1,
+      "min_boundary_pair": 1
+    }
+  },
+  "coverage_does_not_force_skill": true
+}

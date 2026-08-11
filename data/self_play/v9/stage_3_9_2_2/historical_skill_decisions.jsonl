@@ -1,0 +1,3 @@
+{"skill_id": "AUTO-SK-R1-001", "round": "R1", "decision": "observe", "restore_to_calibrated_base": false, "reason": "R2标签校准不涉及R1案例；不得因证据不足恢复旧Skill"}
+{"skill_id": "AUTO-SK-R1-002", "round": "R1", "decision": "reject", "restore_to_calibrated_base": false, "reason": "R2标签校准不涉及R1案例；不得因证据不足恢复旧Skill"}
+{"skill_id": "AUTO-SK-R2-001", "round": "R2", "decision": "reject", "restore_to_calibrated_base": false, "reason": "5条纠正案例使该Skill的失败来源大幅失效；其隔离验证仍为修复0、新增9错并新增明确诈骗漏报1，违反安全硬门槛"}

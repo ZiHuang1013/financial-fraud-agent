@@ -1,0 +1,38 @@
+{
+  "agent_version": "Auto-R2-Calibrated-Base",
+  "base_agent": "Auto-R2-SAFE-INHERIT",
+  "behavior_equivalent_to": "Auto-R2-SAFE-INHERIT",
+  "new_skill_count": 0,
+  "inherited_accepted_skills": [],
+  "rejected_skills_included": false,
+  "historical_rejected_skill_decisions": [
+    {
+      "skill_id": "AUTO-SK-R1-001",
+      "round": "R1",
+      "decision": "observe",
+      "restore_to_calibrated_base": false,
+      "reason": "R2标签校准不涉及R1案例；不得因证据不足恢复旧Skill"
+    },
+    {
+      "skill_id": "AUTO-SK-R1-002",
+      "round": "R1",
+      "decision": "reject",
+      "restore_to_calibrated_base": false,
+      "reason": "R2标签校准不涉及R1案例；不得因证据不足恢复旧Skill"
+    },
+    {
+      "skill_id": "AUTO-SK-R2-001",
+      "round": "R2",
+      "decision": "reject",
+      "restore_to_calibrated_base": false,
+      "reason": "5条纠正案例使该Skill的失败来源大幅失效；其隔离验证仍为修复0、新增9错并新增明确诈骗漏报1，违反安全硬门槛"
+    }
+  ],
+  "boundary_policy_version": "e65f953ab62af44994e5fe6847ae2b9ce67a4acf17f275f3ca9c18241671e79c",
+  "calibrated_label_override_version": "stage3.9.2.2-v1",
+  "historical_replay_version": "94c2ebf2883a202a7465f3e6cabfdb048a5a44c2ef58cb572b58c910090af5b1",
+  "six_track_protocol_version": "stage3.9.2.2-v1",
+  "paired_validation_manifest_version": "166e63d6493e9899e88ffc0057bec3fceb59920fc64602ea3391ab5302df3baa",
+  "formal_test_read": false,
+  "created_by": "deterministic_no_api_calibration"
+}

@@ -1,0 +1,18 @@
+{
+  "stage": "3.9.2.2",
+  "seed": 3922,
+  "input_agent": "Auto-R2-SAFE-INHERIT",
+  "output_agent": "Auto-R2-Calibrated-Base",
+  "api_calls_allowed": false,
+  "formal_test_body_allowed": false,
+  "tracks": {
+    "T01": "身份与授权",
+    "T02": "账户与凭证",
+    "T03": "支付与转账",
+    "T04": "信贷与征信",
+    "T05": "投资与财富",
+    "T06": "平台与数字渠道"
+  },
+  "r3_per_track_quota": {"fraud": 2, "normal": 2, "insufficient": 2, "total": 6},
+  "r3_total_cases": 36
+}
