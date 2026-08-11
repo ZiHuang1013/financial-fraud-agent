@@ -1,0 +1,87 @@
+{
+  "case_count": 64,
+  "source_disjoint": true,
+  "base_metrics": {
+    "case_count": 64,
+    "valid": 64,
+    "accuracy": 0.8281,
+    "fraud_precision": 0.7027,
+    "fraud_recall": 1.0,
+    "fraud_f1": 0.8254,
+    "normal_false_positive_rate": 0.0,
+    "insufficient_accuracy": 0.2667,
+    "risk_accuracy": 0.875,
+    "api_error_rate": 0.0
+  },
+  "per_skill": [
+    {
+      "skill_id": "AUTO-SK-R4-001",
+      "metrics": {
+        "case_count": 64,
+        "base_metrics": {
+          "case_count": 64,
+          "valid": 64,
+          "accuracy": 0.8281,
+          "fraud_precision": 0.7027,
+          "fraud_recall": 1.0,
+          "fraud_f1": 0.8254,
+          "normal_false_positive_rate": 0.0,
+          "insufficient_accuracy": 0.2667,
+          "risk_accuracy": 0.875,
+          "api_error_rate": 0.0
+        },
+        "skill_metrics": {
+          "case_count": 64,
+          "valid": 63,
+          "accuracy": 0.7619,
+          "fraud_precision": 0.8571,
+          "fraud_recall": 0.48,
+          "fraud_f1": 0.6154,
+          "normal_false_positive_rate": 0.0,
+          "insufficient_accuracy": 0.8667,
+          "risk_accuracy": 0.873,
+          "api_error_rate": 0.0156
+        },
+        "base_type_accuracy": 0.4375,
+        "skill_type_accuracy": 0.3125,
+        "base_risk_accuracy": 0.875,
+        "skill_risk_accuracy": 0.875,
+        "intervention_accuracy_status": "not_independently_human_gold",
+        "fixed_errors": 9,
+        "new_errors": 14,
+        "net_improvement": -5,
+        "target_isolated_fixes": 0,
+        "new_clear_fraud_misses": 0,
+        "new_severe_normal_errors": 0,
+        "fixed_case_ids": [
+          "S392-M1-03",
+          "S392-M1-06",
+          "S392-M1-09",
+          "S392-M3-09",
+          "S392-M4-03",
+          "S392-M4-07",
+          "FR3-T01-05",
+          "FR3-T03-05",
+          "FR3-T06-05"
+        ],
+        "new_error_case_ids": [
+          "S392-M1-01",
+          "S392-M1-04",
+          "S392-M1-07",
+          "S392-M2-01",
+          "S392-M2-02",
+          "S392-M2-04",
+          "S392-M2-07",
+          "S392-M3-07",
+          "S392-M4-01",
+          "FR3-T03-01",
+          "FR3-T05-01",
+          "FR3-T05-02",
+          "FR3-T06-01",
+          "FR3-T06-02"
+        ],
+        "api_error_rate": 0.015625
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "paired_24_exposed_to_generation": false,
+  "replay_source_disjoint": true,
+  "formal_test_read": false,
+  "expert_seed_loaded": false
+}

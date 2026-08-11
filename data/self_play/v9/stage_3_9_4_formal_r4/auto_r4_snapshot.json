@@ -1,0 +1,16 @@
+{
+  "agent_version": "Auto-R4",
+  "formal_round_index": 2,
+  "parent_agent_version": "Auto-R3",
+  "accepted_skill_ids": [
+    "AUTO-SK-R4-001@1.0.1"
+  ],
+  "observed_skill_ids": [
+    "AUTO-SK-R4-001@1.0.0"
+  ],
+  "behavior_equivalent_to": null,
+  "result_status": "accepted_non_empty",
+  "rollback_target": "Auto-R3",
+  "created_at": "2026-08-11T12:13:53+0800",
+  "bounded_revision_completed": true
+}

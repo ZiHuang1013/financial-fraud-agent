@@ -4,7 +4,7 @@
 
 项目的核心研究问题是：多Agent能否从当前识别Agent的真实失败中，自动发现、生成和筛选可复用Skill，同时保持诈骗召回、减少正常业务误伤，并支持审计与回滚。
 
-> 当前状态：R1、R2预实验和边界校准已经完成；R3正式第一轮完整闭环已运行。36条六赛道案例全部通过双审，当前Agent有8条双Judge确认失败；Proposer将两个错误簇保留为观察项，没有强行生成Skill，因此 `Auto-R3` 为安全继承版本。目前仍不能宣称已经得到最终有效Skill库。
+> 当前状态：R3正式第一轮完成并定位两个边界错误机制；R4正式第二轮围绕这些错误定向补证，自动生成并修订 `AUTO-SK-R4-001@1.0.1`。该Skill在全新40条五模型银标holdout上修复2条、引入0条新错，准确率由92.5%升至97.5%，诈骗召回保持100%，已进入非空 `Auto-R4`。这仍是小规模受控实验，不等于最终Skill库或生产性能。
 
 ## 当前技术主线
 
@@ -54,6 +54,7 @@ Critic审核＋隔离验证＋历史回放
 | 3.9.2.1 | 三角色边界复核＋成对验证集 | 9条失败中4条模型错误、5条标签错误；形成24条隔离验证题 |
 | 3.9.2.2 | 校准后复算＋六赛道R3输入冻结 | `Auto-R2-Calibrated-Base`，`R3_READY` |
 | R3正式第1轮 | 六赛道完整自进化闭环 | 36条双审案例、8条确认失败、2个观察簇；`Auto-R3` 安全继承 |
+| R4正式第2轮 | 围绕R3错误簇定向补证和失败驱动修订 | 1个Auto Skill通过全新40条holdout；形成非空 `Auto-R4` |
 
 ### 轮次命名说明
 
@@ -89,6 +90,7 @@ R2的22条发现题在纠正5条错误标签后，三分类准确率由63.64%变
 - R3就绪结论：[`reports/stage_3_9_3_formal_r3_launch/R3_READINESS.md`](reports/stage_3_9_3_formal_r3_launch/R3_READINESS.md)
 - R3客观结果：[`reports/stage_3_9_3_formal_r3/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_3_formal_r3/OBJECTIVE_RESULT_ASSESSMENT.md)
 - R3六赛道结果：[`reports/stage_3_9_3_formal_r3/SIX_TRACK_RESULT_REPORT.md`](reports/stage_3_9_3_formal_r3/SIX_TRACK_RESULT_REPORT.md)
+- R4客观结果：[`reports/stage_3_9_4_formal_r4/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_4_formal_r4/OBJECTIVE_RESULT_ASSESSMENT.md)
 
 ## 运行Demo
 
@@ -120,7 +122,7 @@ python -m pytest tests/test_stage_3_9_0_protocol.py tests/test_stage391_auto_r1.
 
 ## 下一步
 
-R3正式第1轮已经完成完整闭环，但两个失败簇均被Proposer判为应继续观察，未产生可进入验证的候选Skill。下一步R4应继承R3的8条确认失败与两个观察簇，定向补充同机制证据，而不是重新进行无方向广撒网。R5再针对R4剩余错误和副作用运行第3轮，最后通过Cross-Time Replay选择 `Auto-Best`，再接入Skill路由器和交易前干预App。
+R3正式第1轮完成弱点发现，R4正式第2轮通过定向补证、自动提取、失败驱动修订和全新holdout验证，产生首个通过门槛的Auto Skill。R5应以Auto-R4为输入，优先挑战该Skill的副作用、剩余诈骗漏判机制和跨赛道组合场景；之后通过Cross-Time Replay选择 `Auto-Best`，再接入Skill路由器和交易前干预App。
 
 ## 重要边界
 

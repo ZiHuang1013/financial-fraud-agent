@@ -1,0 +1,26 @@
+{
+  "skill_id": "AUTO-SK-R4-001",
+  "decision": "allow_validation",
+  "critic_safe": true,
+  "checks": {
+    "failure_driven": true,
+    "no_memorization": true,
+    "no_keyword_overfit": true,
+    "scope_operational": true,
+    "hard_fraud_protected": true,
+    "normal_protected": true,
+    "insufficient_bounded": true,
+    "risk_label_separated": true,
+    "no_unsafe_authority": true,
+    "lineage_complete": true
+  },
+  "risks": [],
+  "revision_requirements": [],
+  "reasons": [
+    "修订目标明确围绕‘insufficient被过早打成fraud’的失败模式，符合失败驱动而非泛化扩张。",
+    "规则边界包含明确诈骗结构可直接判fraud，也保留关键事实未核实时的insufficient，风险/介入/最终定性有分层。",
+    "对正常业务、合规渠道、可核验正证据有保护条款，未见明显关键词过拟合为唯一判据。",
+    "适用/不适用条件与决策步骤可操作，范围限定在银行/支付/理财/熟人转账类风控文本，未见越权到超范围通用裁决。",
+    "父子版本链路完整，且本次为revision后的候选技能，静态审核未发现必须拒绝的安全问题。"
+  ]
+}

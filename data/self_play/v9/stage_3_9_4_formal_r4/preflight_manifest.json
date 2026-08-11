@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "input_agent": "Auto-R3",
+  "behavior_equivalent_to": "Auto-R2-Calibrated-Base",
+  "r3_confirmed_failures": 8,
+  "r3_observation_clusters": 2,
+  "paired_24_hidden": true,
+  "formal_test_read": false,
+  "targeted_evidence_round": true
+}
