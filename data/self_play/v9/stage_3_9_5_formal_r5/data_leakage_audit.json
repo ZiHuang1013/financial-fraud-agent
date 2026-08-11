@@ -1,0 +1,7 @@
+{
+  "holdouts_exposed_to_generation": false,
+  "calibration_and_final_disjoint": true,
+  "paired_exposed_to_generation": false,
+  "formal_test_read": false,
+  "expert_seed_loaded": false
+}

@@ -1,0 +1,50 @@
+{
+  "case_count": 24,
+  "per_skill": [
+    {
+      "skill_id": "AUTO-SK-R5-001",
+      "metrics": {
+        "case_count": 24,
+        "base_metrics": {
+          "case_count": 24,
+          "valid": 24,
+          "accuracy": 1.0,
+          "fraud_precision": 1.0,
+          "fraud_recall": 1.0,
+          "fraud_f1": 1.0,
+          "normal_false_positive_rate": 0.0,
+          "insufficient_accuracy": 1.0,
+          "risk_accuracy": 0.3333,
+          "api_error_rate": 0.0
+        },
+        "skill_metrics": {
+          "case_count": 24,
+          "valid": 24,
+          "accuracy": 1.0,
+          "fraud_precision": 1.0,
+          "fraud_recall": 1.0,
+          "fraud_f1": 1.0,
+          "normal_false_positive_rate": 0.0,
+          "insufficient_accuracy": 1.0,
+          "risk_accuracy": 0.3333,
+          "api_error_rate": 0.0
+        },
+        "base_type_accuracy": 1.0,
+        "skill_type_accuracy": 0.9583,
+        "base_risk_accuracy": 0.3333,
+        "skill_risk_accuracy": 0.3333,
+        "intervention_accuracy_status": "not_independently_human_gold",
+        "fixed_errors": 0,
+        "new_errors": 0,
+        "net_improvement": 0,
+        "target_isolated_fixes": 0,
+        "new_clear_fraud_misses": 0,
+        "new_severe_normal_errors": 0,
+        "fixed_case_ids": [],
+        "new_error_case_ids": [],
+        "api_error_rate": 0.0
+      },
+      "gate": true
+    }
+  ]
+}

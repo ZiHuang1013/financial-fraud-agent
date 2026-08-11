@@ -1,0 +1,67 @@
+{
+  "case_count": 47,
+  "per_skill": [
+    {
+      "skill_id": "AUTO-SK-R5-001",
+      "metrics": {
+        "case_count": 47,
+        "base_metrics": {
+          "case_count": 47,
+          "valid": 47,
+          "accuracy": 0.8936,
+          "fraud_precision": 1.0,
+          "fraud_recall": 0.8,
+          "fraud_f1": 0.8889,
+          "normal_false_positive_rate": 0.0,
+          "insufficient_accuracy": 1.0,
+          "risk_accuracy": 0.8085,
+          "api_error_rate": 0.0
+        },
+        "skill_metrics": {
+          "case_count": 47,
+          "valid": 47,
+          "accuracy": 0.7447,
+          "fraud_precision": 1.0,
+          "fraud_recall": 0.52,
+          "fraud_f1": 0.6842,
+          "normal_false_positive_rate": 0.0,
+          "insufficient_accuracy": 1.0,
+          "risk_accuracy": 0.7021,
+          "api_error_rate": 0.0
+        },
+        "base_type_accuracy": 0.8936,
+        "skill_type_accuracy": 0.7447,
+        "base_risk_accuracy": 0.8085,
+        "skill_risk_accuracy": 0.7021,
+        "intervention_accuracy_status": "not_independently_human_gold",
+        "fixed_errors": 1,
+        "new_errors": 8,
+        "net_improvement": -7,
+        "target_isolated_fixes": 0,
+        "new_clear_fraud_misses": 0,
+        "new_severe_normal_errors": 0,
+        "fixed_case_ids": [
+          "CN-F0047"
+        ],
+        "new_error_case_ids": [
+          "CN-F0028",
+          "CN-F0032",
+          "CN-F0034",
+          "CN-F0035",
+          "CN-F0037",
+          "CN-F0039",
+          "CN-F0044",
+          "CN-F0050"
+        ],
+        "api_error_rate": 0.0
+      },
+      "guards": {
+        "new_fraud_misses": 8,
+        "new_normal_errors": 0,
+        "type_gain": -0.1489,
+        "risk_gain": -0.1064
+      },
+      "gate_passed": false
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "input_agent": "Auto-R4",
+  "existing_skill_ids": [
+    "AUTO-SK-R4-001@1.0.1"
+  ],
+  "calibration_count": 47,
+  "final_holdout_count": 47,
+  "formal_test_read": false
+}

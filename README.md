@@ -131,3 +131,15 @@ R3正式第1轮完成弱点发现，R4正式第2轮通过定向补证、自动�
 - 正式封存测试集在方案冻结前不得读取或用于Skill生成。
 - 生成式模型不能单独执行冻结账户等高风险动作，必须结合确定性规则、可信业务信号或人工审批。
 - 本项目用于比赛研究和风险提示，不构成公安、司法或银行的最终认定。
+
+## R5 正式第三轮结果（3.9.5）
+
+R5 已完成“Challenger 出题 → 双 Data Judge 审题 → Reasoner 对照答题 → 双 Error Judge 确认 → 错误聚类 → Proposer/Generator 自动提出 Skill → Critic 审核 → 独立校准集与留出集验证”的完整闭环。
+
+- 36 条新压力案例全部通过双重数据审核，覆盖 6 条银行业务赛道。
+- Auto-R4 相比无 Skill：准确率 83.33% → 94.29%，诈骗 F1 80.00% → 92.31%，信息不足准确率 58.33% → 91.67%。
+- R5 自动产生 1 个候选 Skill；它在校准集表现很好，但在独立留出集新增 8 条诈骗漏判，因此按冻结门槛拒绝。
+- Auto-R5 安全继承 Auto-R4，当前有效 Skill 为 `AUTO-SK-R4-001@1.0.1`；正式封存测试集未读取。
+- 本轮估算费用 2.1954 元。下一步是 Cross-Time Replay 选择 `Auto-Best`，再进入 Skill 路由器。
+
+详细报告：[`reports/stage_3_9_5_formal_r5/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_5_formal_r5/OBJECTIVE_RESULT_ASSESSMENT.md)
