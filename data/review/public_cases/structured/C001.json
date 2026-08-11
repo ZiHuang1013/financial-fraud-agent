@@ -1,0 +1,50 @@
+{
+  "case_id": "C001",
+  "construction_type": "public_case_rewritten",
+  "text": "我在社交平台认识了一名自称投资导师的人。对方推荐我在一个黄金交易平台投资，发来群内盈利截图，现在让我向平台充值。我还没有付款，想先确认是否安全。",
+  "conversation": [],
+  "binary_label": "fraud",
+  "fraud_type": "fake_investment",
+  "secondary_types": [],
+  "risk_level": "high",
+  "risk_stage": "preparing_payment",
+  "evidence": [
+    "自称投资导师",
+    "由对方提供群内盈利截图",
+    "要求向指定投资平台充值"
+  ],
+  "missing_information": [
+    "本次充值金额",
+    "是否首次向该收款主体付款",
+    "收款主体是否与平台一致",
+    "平台资质核验结果",
+    "具体支付渠道"
+  ],
+  "recommended_questions": [
+    "平台资质能否通过监管或官方渠道独立核验？",
+    "收款主体与平台运营主体是否一致？",
+    "本次金额是多少，是否首次向该主体付款？"
+  ],
+  "recommended_intervention": [
+    "在完成独立核验前暂停充值",
+    "核验平台资质与收款主体",
+    "如已付款或发现异常，保存证据并联系银行或96110"
+  ],
+  "multi_actor": false,
+  "difficulty": "medium",
+  "probe_type": "standard",
+  "normal_pair_id": "",
+  "fraud_pair_id": "",
+  "generation_constraints": [
+    "只保留来源明确支持的诈骗机制",
+    "不把案件结果写入判断文本",
+    "来源缺失的银行字段不得补造"
+  ],
+  "split": "review",
+  "human_review_status": "pending",
+  "reviewer_notes": [
+    "沿用团队现有案例字段和英文枚举；尚未形成人工金标"
+  ],
+  "privacy_check": "passed",
+  "quality_status": "draft"
+}

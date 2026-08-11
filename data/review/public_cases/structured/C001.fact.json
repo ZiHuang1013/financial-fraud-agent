@@ -1,0 +1,63 @@
+{
+  "case_id": "C001",
+  "primary_fraud_type": "fake_investment",
+  "secondary_types": [],
+  "contact_channels": [
+    "社交平台",
+    "群组或直播间",
+    "投资平台"
+  ],
+  "claimed_identity": "资深投资者或投资指导人员",
+  "target_group": "一般投资者",
+  "initial_hook": "以黄金投资获利为诱饵",
+  "trust_building_methods": [
+    "伪装成具有投资经验的人员",
+    "由对方提供盈利截图",
+    "通过群组或直播间营造获利氛围"
+  ],
+  "requested_actions": [
+    "在指定平台进行黄金交易",
+    "向平台充值"
+  ],
+  "payment_methods": [
+    "第三方支付平台"
+  ],
+  "sensitive_information_requested": [],
+  "software_or_platforms": [
+    "社交平台",
+    "群组或直播间",
+    "黄金交易平台"
+  ],
+  "urgency_methods": [],
+  "isolation_methods": [],
+  "multi_actor_roles": [
+    "资深投资者角色",
+    "投资指导角色",
+    "群内造势角色"
+  ],
+  "fraud_process": [
+    "通过社交平台接触用户",
+    "利用专业身份和盈利截图建立信任",
+    "引导用户进入指定投资平台",
+    "要求用户投入资金"
+  ],
+  "intervention_points": [
+    "进入指定投资平台前",
+    "向平台充值前",
+    "提交支付前"
+  ],
+  "explicit_evidence": [
+    "自称资深投资者或指导人员",
+    "发送盈利截图",
+    "推荐指定黄金交易平台",
+    "要求投入资金"
+  ],
+  "unknown_fields": [
+    "个体充值金额",
+    "个体收款账户",
+    "是否首次付款",
+    "银行交易历史",
+    "银行账户风险记录"
+  ],
+  "source_consistency_status": "pending_human_review"
+}
