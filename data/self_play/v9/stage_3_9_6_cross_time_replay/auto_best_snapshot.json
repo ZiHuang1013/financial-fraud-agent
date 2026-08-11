@@ -1,0 +1,14 @@
+{
+  "agent_version": "Auto-Best",
+  "selected_source_version": "Auto-R2-Calibrated-Base",
+  "active_skill_ids": [],
+  "default_active_skill_ids": [],
+  "available_router_candidate_skill_ids": [
+    "AUTO-SK-R4-001@1.0.1"
+  ],
+  "selection_stage": "3.9.6-cross-time-replay-stability",
+  "formal_test_read": false,
+  "router_ready": true,
+  "rollback_target": "Auto-R2-Calibrated-Base",
+  "created_at": "2026-08-11T14:47:22+0800"
+}

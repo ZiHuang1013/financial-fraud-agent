@@ -1,0 +1,8 @@
+{
+  "api_calls": 58,
+  "api_failures": 0,
+  "input_tokens": 93294,
+  "output_tokens": 142533,
+  "estimated_cost_yuan": 1.1351,
+  "average_latency_ms": 54196.9
+}

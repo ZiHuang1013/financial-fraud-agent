@@ -1,0 +1,272 @@
+{
+  "Auto-R2-Calibrated-Base": {
+    "overall": {
+      "case_count": 111,
+      "valid": 111,
+      "accuracy": 0.982,
+      "fraud_precision": 0.9649,
+      "fraud_recall": 1.0,
+      "fraud_f1": 0.9821,
+      "normal_false_positive_rate": 0.027,
+      "insufficient_accuracy": 0.9474,
+      "risk_accuracy": 0.7297,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.973
+    },
+    "paired_24": {
+      "case_count": 24,
+      "valid": 24,
+      "accuracy": 1.0,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.3333,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.9583
+    },
+    "r4_fresh_holdout": {
+      "case_count": 40,
+      "valid": 40,
+      "accuracy": 0.975,
+      "fraud_precision": 0.9565,
+      "fraud_recall": 1.0,
+      "fraud_f1": 0.9778,
+      "normal_false_positive_rate": 0.0714,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.775,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.975
+    },
+    "r5_final_holdout": {
+      "case_count": 47,
+      "valid": 47,
+      "accuracy": 0.9787,
+      "fraud_precision": 0.9615,
+      "fraud_recall": 1.0,
+      "fraud_f1": 0.9804,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 0.8571,
+      "risk_accuracy": 0.8936,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.9787
+    }
+  },
+  "Auto-R3": {
+    "overall": {
+      "case_count": 111,
+      "valid": 111,
+      "accuracy": 0.982,
+      "fraud_precision": 0.9649,
+      "fraud_recall": 1.0,
+      "fraud_f1": 0.9821,
+      "normal_false_positive_rate": 0.027,
+      "insufficient_accuracy": 0.9474,
+      "risk_accuracy": 0.7297,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.973
+    },
+    "paired_24": {
+      "case_count": 24,
+      "valid": 24,
+      "accuracy": 1.0,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.3333,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.9583
+    },
+    "r4_fresh_holdout": {
+      "case_count": 40,
+      "valid": 40,
+      "accuracy": 0.975,
+      "fraud_precision": 0.9565,
+      "fraud_recall": 1.0,
+      "fraud_f1": 0.9778,
+      "normal_false_positive_rate": 0.0714,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.775,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.975
+    },
+    "r5_final_holdout": {
+      "case_count": 47,
+      "valid": 47,
+      "accuracy": 0.9787,
+      "fraud_precision": 0.9615,
+      "fraud_recall": 1.0,
+      "fraud_f1": 0.9804,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 0.8571,
+      "risk_accuracy": 0.8936,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.9787
+    }
+  },
+  "Auto-R4": {
+    "overall": {
+      "case_count": 111,
+      "valid": 111,
+      "accuracy": 0.9459,
+      "fraud_precision": 0.9811,
+      "fraud_recall": 0.9455,
+      "fraud_f1": 0.963,
+      "normal_false_positive_rate": 0.027,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.7748,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.8468
+    },
+    "paired_24": {
+      "case_count": 24,
+      "valid": 24,
+      "accuracy": 0.9583,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.375,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.9167
+    },
+    "r4_fresh_holdout": {
+      "case_count": 40,
+      "valid": 40,
+      "accuracy": 0.9,
+      "fraud_precision": 0.9524,
+      "fraud_recall": 0.9091,
+      "fraud_f1": 0.9302,
+      "normal_false_positive_rate": 0.0714,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.875,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.65
+    },
+    "r5_final_holdout": {
+      "case_count": 47,
+      "valid": 47,
+      "accuracy": 0.9787,
+      "fraud_precision": 1.0,
+      "fraud_recall": 0.96,
+      "fraud_f1": 0.9796,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.8936,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.9787
+    }
+  },
+  "Auto-R5": {
+    "overall": {
+      "case_count": 111,
+      "valid": 111,
+      "accuracy": 0.9459,
+      "fraud_precision": 0.9811,
+      "fraud_recall": 0.9455,
+      "fraud_f1": 0.963,
+      "normal_false_positive_rate": 0.027,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.7748,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.8468
+    },
+    "paired_24": {
+      "case_count": 24,
+      "valid": 24,
+      "accuracy": 0.9583,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.375,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.9167
+    },
+    "r4_fresh_holdout": {
+      "case_count": 40,
+      "valid": 40,
+      "accuracy": 0.9,
+      "fraud_precision": 0.9524,
+      "fraud_recall": 0.9091,
+      "fraud_f1": 0.9302,
+      "normal_false_positive_rate": 0.0714,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.875,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.65
+    },
+    "r5_final_holdout": {
+      "case_count": 47,
+      "valid": 47,
+      "accuracy": 0.9787,
+      "fraud_precision": 1.0,
+      "fraud_recall": 0.96,
+      "fraud_f1": 0.9796,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.8936,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.9787
+    }
+  },
+  "Expert-Seed-reference": {
+    "overall": {
+      "case_count": 111,
+      "valid": 111,
+      "accuracy": 0.982,
+      "fraud_precision": 1.0,
+      "fraud_recall": 0.9818,
+      "fraud_f1": 0.9908,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.7838,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.973
+    },
+    "paired_24": {
+      "case_count": 24,
+      "valid": 24,
+      "accuracy": 0.9583,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.3333,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.9167
+    },
+    "r4_fresh_holdout": {
+      "case_count": 40,
+      "valid": 40,
+      "accuracy": 0.975,
+      "fraud_precision": 1.0,
+      "fraud_recall": 0.9545,
+      "fraud_f1": 0.9767,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.925,
+      "api_error_rate": 0.0,
+      "type_accuracy": 0.975
+    },
+    "r5_final_holdout": {
+      "case_count": 47,
+      "valid": 47,
+      "accuracy": 1.0,
+      "fraud_precision": 1.0,
+      "fraud_recall": 1.0,
+      "fraud_f1": 1.0,
+      "normal_false_positive_rate": 0.0,
+      "insufficient_accuracy": 1.0,
+      "risk_accuracy": 0.8936,
+      "api_error_rate": 0.0,
+      "type_accuracy": 1.0
+    }
+  }
+}

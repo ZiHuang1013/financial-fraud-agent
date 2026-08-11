@@ -1,0 +1,10 @@
+{
+  "selected_source_version": "Auto-R2-Calibrated-Base",
+  "decision": {
+    "auto_r4_safety_gate": false,
+    "base_score": 0.9804,
+    "auto_r4_score": 0.9593,
+    "tie_policy": "prefer earliest truly improved version; Auto-R5 is behavior-equivalent to Auto-R4"
+  },
+  "expert_seed_excluded_from_auto_identity": true
+}

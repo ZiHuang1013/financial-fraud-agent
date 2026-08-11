@@ -1,0 +1,14 @@
+{
+  "selected_source_version": "Auto-R2-Calibrated-Base",
+  "decision": {
+    "auto_r4_safety_gate": false,
+    "base_score": 0.9441,
+    "auto_r4_score": 0.9711,
+    "tie_policy": "prefer earliest truly improved version; Auto-R5 is behavior-equivalent to Auto-R4"
+  },
+  "repetitions": 3,
+  "aggregation": "per-case majority vote",
+  "router_candidate_skill_ids": [
+    "AUTO-SK-R4-001@1.0.1"
+  ]
+}

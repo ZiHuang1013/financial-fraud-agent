@@ -1,0 +1,7 @@
+{
+  "Auto-R2-Calibrated-Base": "unique_behavior_base",
+  "Auto-R3": "equivalent_to_Auto-R2-Calibrated-Base",
+  "Auto-R4": "unique_behavior_AUTO-SK-R4-001@1.0.1",
+  "Auto-R5": "equivalent_to_Auto-R4",
+  "duplicate_api_calls_avoided": true
+}

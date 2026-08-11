@@ -143,3 +143,9 @@ R5 已完成“Challenger 出题 → 双 Data Judge 审题 → Reasoner 对照�
 - 本轮估算费用 2.1954 元。下一步是 Cross-Time Replay 选择 `Auto-Best`，再进入 Skill 路由器。
 
 详细报告：[`reports/stage_3_9_5_formal_r5/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_5_formal_r5/OBJECTIVE_RESULT_ASSESSMENT.md)
+
+## Cross-Time Replay结果（3.9.6）
+
+在111条统一Replay案例上进行了三次重复评测并逐案例多数投票。`AUTO-SK-R4-001@1.0.1` 将准确率94.59%提升至96.40%、信息不足识别78.95%提升至100%，且正常误报未增加；但诈骗召回由100%降至96.36%。因此 `Auto-Best` 默认使用校准基线，该Skill保留为3.10路由候选，禁止无条件全局加载。正式封存测试集尚未读取。
+
+详细报告：[`reports/stage_3_9_6_cross_time_replay/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_6_cross_time_replay/OBJECTIVE_RESULT_ASSESSMENT.md)

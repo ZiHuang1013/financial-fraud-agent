@@ -1,0 +1,9 @@
+{
+  "stage": "cross_time_replay",
+  "creates_or_modifies_skill": false,
+  "auto_evolved_selection_only": true,
+  "independent_judge_and_isolation_retained": true,
+  "formal_test_read": false,
+  "supports_router_handoff": true,
+  "stop_condition": "select one stable Auto-Best without modifying skills"
+}
