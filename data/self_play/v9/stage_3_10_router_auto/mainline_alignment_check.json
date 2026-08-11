@@ -1,0 +1,9 @@
+{
+  "stage": "3.10-router-auto",
+  "creates_or_modifies_skill": false,
+  "input_agent": "Auto-Best",
+  "candidate_skill_id": "AUTO-SK-R4-001@1.0.1",
+  "formal_test_read": false,
+  "supports_pre_transaction_app": true,
+  "stop_condition": "freeze router or rollback to no_skill"
+}

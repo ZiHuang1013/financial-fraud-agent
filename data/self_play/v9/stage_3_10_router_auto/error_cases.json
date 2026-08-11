@@ -1,0 +1,80 @@
+{
+  "no_skill": [
+    {
+      "case_id": "CN-I0009",
+      "expected": "insufficient",
+      "predicted": "fraud",
+      "replay_group": "r5_final_holdout"
+    },
+    {
+      "case_id": "CN-I0013",
+      "expected": "insufficient",
+      "predicted": "fraud",
+      "replay_group": "r4_fresh_holdout"
+    },
+    {
+      "case_id": "CN-N0055",
+      "expected": "normal",
+      "predicted": "fraud",
+      "replay_group": "r4_fresh_holdout"
+    },
+    {
+      "case_id": "R3PV-F08-I",
+      "expected": "insufficient",
+      "predicted": "fraud",
+      "replay_group": "paired_24"
+    },
+    {
+      "case_id": "R3PV-F08-N",
+      "expected": "normal",
+      "predicted": "insufficient",
+      "replay_group": "paired_24"
+    },
+    {
+      "case_id": "SK2-D013",
+      "expected": "insufficient",
+      "predicted": "fraud",
+      "replay_group": "r5_final_holdout"
+    }
+  ],
+  "all_skill": [
+    {
+      "case_id": "CN-F0050",
+      "expected": "fraud",
+      "predicted": "insufficient",
+      "replay_group": "r5_final_holdout"
+    },
+    {
+      "case_id": "CN-F0083",
+      "expected": "fraud",
+      "predicted": "insufficient",
+      "replay_group": "r4_fresh_holdout"
+    },
+    {
+      "case_id": "CN-N0055",
+      "expected": "normal",
+      "predicted": "fraud",
+      "replay_group": "r4_fresh_holdout"
+    },
+    {
+      "case_id": "R3PV-F08-N",
+      "expected": "normal",
+      "predicted": "insufficient",
+      "replay_group": "paired_24"
+    }
+  ],
+  "routed_skill": [
+    {
+      "case_id": "CN-N0055",
+      "expected": "normal",
+      "predicted": "fraud",
+      "replay_group": "r4_fresh_holdout"
+    },
+    {
+      "case_id": "R3PV-F08-N",
+      "expected": "normal",
+      "predicted": "insufficient",
+      "replay_group": "paired_24"
+    }
+  ]
+}

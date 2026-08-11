@@ -1,0 +1,14 @@
+{
+  "agent_version": "Router-Auto",
+  "parent_agent": "Auto-Best",
+  "router_version": "router-auto-v1",
+  "default_skill_ids": [],
+  "routed_skill_ids": [
+    "AUTO-SK-R4-001@1.0.1"
+  ],
+  "gate_passed": true,
+  "status": "frozen_for_formal_test",
+  "load_rate": 0.2252,
+  "formal_test_read": false,
+  "created_at": "2026-08-11T14:58:57+0800"
+}

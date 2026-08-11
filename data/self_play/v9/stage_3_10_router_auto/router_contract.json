@@ -1,0 +1,15 @@
+{
+  "version": "router-auto-v1",
+  "input_agent": "Auto-Best",
+  "candidate_skill_ids": [
+    "AUTO-SK-R4-001@1.0.1"
+  ],
+  "max_loaded_skills": 1,
+  "priority": [
+    "hard_risk_do_not_load",
+    "verified_normal_do_not_load",
+    "ambiguity_load",
+    "default_do_not_load"
+  ],
+  "formal_test_validated": false
+}

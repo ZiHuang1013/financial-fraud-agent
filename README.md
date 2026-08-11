@@ -149,3 +149,16 @@ R5 已完成“Challenger 出题 → 双 Data Judge 审题 → Reasoner 对照�
 在111条统一Replay案例上进行了三次重复评测并逐案例多数投票。`AUTO-SK-R4-001@1.0.1` 将准确率94.59%提升至96.40%、信息不足识别78.95%提升至100%，且正常误报未增加；但诈骗召回由100%降至96.36%。因此 `Auto-Best` 默认使用校准基线，该Skill保留为3.10路由候选，禁止无条件全局加载。正式封存测试集尚未读取。
 
 详细报告：[`reports/stage_3_9_6_cross_time_replay/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_9_6_cross_time_replay/OBJECTIVE_RESULT_ASSESSMENT.md)
+
+## Router-Auto结果（3.10）
+
+已实现可审计的确定性Skill路由器。在111条开发Replay上，按需加载将准确率由94.59%提升到98.20%，信息不足准确率由78.95%提升到100%，同时诈骗召回保持100%、正常误报保持2.70%。路由器仅在25条关键事实缺失案例中加载 `AUTO-SK-R4-001@1.0.1`，相对不加载版本修复4条且未引入新三分类错误。该结果仍属于开发选择；正式封存测试集尚未读取。
+
+运行与验证：
+
+```powershell
+python tools/run_router_auto.py run
+python tools/run_router_auto.py validate-only
+```
+
+详细报告：[`reports/stage_3_10_router_auto/OBJECTIVE_RESULT_ASSESSMENT.md`](reports/stage_3_10_router_auto/OBJECTIVE_RESULT_ASSESSMENT.md)
