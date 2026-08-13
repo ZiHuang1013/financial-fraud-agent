@@ -1,0 +1,43 @@
+{
+  "stage": "STAGE-2.3",
+  "candidate_count": 20,
+  "rejected_candidate_count": 15,
+  "stage2_2_pool_count": 195,
+  "new_authoritative_case_count": 5,
+  "final_dataset_count": 200,
+  "new_source_domain_count": 5,
+  "new_publisher_count": 5,
+  "province_level_region_count": 5,
+  "duplicate_text_count": 0,
+  "confirmed_same_case_count": 0,
+  "untraceable_source_count": 0,
+  "max_new_to_raw250_text_similarity": 0.226721,
+  "invalid_category_count": 0,
+  "nonconvertible_count": 0,
+  "unsupported_fact_count": 0,
+  "raw250_sha256": "935547815bd081742497670fac4c03f6b75a940747ac814412ed1a65d534cfcc",
+  "label_spec_sha256": "a3df0d84b4d2a4ef75464576292d2329c001bbcfefb00ee001ca2d5bf5a9e32a",
+  "stage2_2_pool_sha256": "17ecc13db991b0645700c96b886a1c966b804a4c06ff84e0b8b1943a8659f3e4",
+  "stage2_2_pool_modified": false,
+  "raw250_modified": false,
+  "label_spec_modified": false,
+  "training_scene_created": false,
+  "training_answer_created": false,
+  "training_executed": false,
+  "jsonl_csv_consistent": true,
+  "target_met": true,
+  "stage_2_3_passed": true,
+  "new_category_distribution": {
+    "虚假投资理财": 2,
+    "机票退改签": 1,
+    "虚假贷款或征信": 1,
+    "冒充公检法或政府机关": 1
+  },
+  "new_source_domains": [
+    "gaj.wuhan.gov.cn",
+    "www.fcgs.gov.cn",
+    "www.huadu.gov.cn",
+    "www.nanchongpeace.gov.cn",
+    "ycga.yancheng.gov.cn"
+  ]
+}
