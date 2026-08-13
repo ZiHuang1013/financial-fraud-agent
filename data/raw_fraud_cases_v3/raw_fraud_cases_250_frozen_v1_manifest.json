@@ -1,0 +1,23 @@
+{
+  "dataset_version": "RAW-FROZEN-V1",
+  "frozen_at": "2026-08-13T14:16:00+08:00",
+  "record_count": 250,
+  "fields": [
+    "编号",
+    "原文"
+  ],
+  "first_id": "CASE-0001",
+  "last_id": "CASE-0250",
+  "empty_text_count": 0,
+  "duplicate_id_count": 0,
+  "missing_id_count": 0,
+  "exact_duplicate_text_count": 0,
+  "jsonl_csv_consistent": true,
+  "encoding": "UTF-8",
+  "source_jsonl_sha256": "935547815bd081742497670fac4c03f6b75a940747ac814412ed1a65d534cfcc",
+  "source_csv_sha256": "ed1514af6b99c9f091fb7d381f4b6b44bcdb26e8dd70a0108cac78f1fbf8f88c",
+  "frozen_file_sha256": "935547815bd081742497670fac4c03f6b75a940747ac814412ed1a65d534cfcc",
+  "original_text_modified": false,
+  "source_files_unchanged_during_audit": true,
+  "stage_0_passed": true
+}
