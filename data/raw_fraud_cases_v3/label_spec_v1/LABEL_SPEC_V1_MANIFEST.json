@@ -1,0 +1,57 @@
+{
+  "spec_version": "LABEL-SPEC-V1",
+  "status": "frozen",
+  "frozen_at": "2026-08-13T14:25:17+08:00",
+  "authoritative_spec": "data/raw_fraud_cases_v3/label_spec_v1/LABEL_SPEC_V1.md",
+  "spec_sha256": "a3df0d84b4d2a4ef75464576292d2329c001bbcfefb00ee001ca2d5bf5a9e32a",
+  "stage_0_dataset_version": "RAW-FROZEN-V1",
+  "stage_0_record_count": 250,
+  "stage_0_frozen_file_sha256": "935547815bd081742497670fac4c03f6b75a940747ac814412ed1a65d534cfcc",
+  "stage_0_original_data_modified": false,
+  "allowed_annotation_fields": [
+    "编号",
+    "诈骗类别",
+    "可转换",
+    "类别依据原句",
+    "不可转换原因"
+  ],
+  "content_label_fields": [
+    "诈骗类别"
+  ],
+  "processing_status_fields": [
+    "可转换"
+  ],
+  "audit_only_fields": [
+    "类别依据原句",
+    "不可转换原因"
+  ],
+  "fraud_category_count": 11,
+  "fraud_categories": [
+    "刷单返利",
+    "虚假投资理财",
+    "虚假购物或服务",
+    "冒充电商物流客服",
+    "虚假贷款或征信",
+    "冒充公检法或政府机关",
+    "冒充领导或熟人",
+    "婚恋交友",
+    "网络游戏及虚拟物品交易",
+    "机票退改签",
+    "其他诈骗"
+  ],
+  "nonconvertible_reason_count": 8,
+  "nonconvertible_reasons": [
+    "缺少具体用户",
+    "缺少交易理由",
+    "缺少交易前互动",
+    "仅有团伙或司法信息",
+    "仅有下游资金犯罪",
+    "机构受害场景不适用",
+    "多案件边界不清",
+    "其他客观原因"
+  ],
+  "case_level_labels_created": false,
+  "training_text_created": false,
+  "data_conversion_executed": false,
+  "stage_1_passed": true
+}
