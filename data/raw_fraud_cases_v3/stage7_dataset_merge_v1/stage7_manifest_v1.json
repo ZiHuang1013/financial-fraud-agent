@@ -1,0 +1,61 @@
+{
+  "dataset_version": "STAGE-7-DATASET-MERGE-V1",
+  "generated_at": "2026-08-14T13:46:45.300953+08:00",
+  "source_pool_count": 200,
+  "source_frozen_training_count": 200,
+  "source_pool_unique_id_count": 200,
+  "source_training_unique_id_count": 200,
+  "id_sets_consistent": true,
+  "master_dataset_count": 200,
+  "training_dataset_count": 200,
+  "master_dataset_fields": [
+    "编号",
+    "诈骗类别",
+    "原始文本",
+    "训练文本"
+  ],
+  "training_dataset_fields": [
+    "编号",
+    "诈骗类别",
+    "训练文本"
+  ],
+  "empty_original_text_count": 0,
+  "empty_training_text_count": 0,
+  "empty_label_count": 0,
+  "duplicate_id_count": 0,
+  "missing_join_count": 0,
+  "extra_join_count": 0,
+  "original_text_mismatch_count": 0,
+  "training_text_mismatch_count": 0,
+  "label_mismatch_count": 0,
+  "training_text_hash_mismatch_count": 0,
+  "previous_25_modified": false,
+  "original_cases_modified": false,
+  "labels_modified": false,
+  "training_texts_modified": false,
+  "label_used_to_generate_text": false,
+  "original_text_used_as_model_input": false,
+  "label_used_as_model_input": false,
+  "stage6_data_quality_ready": true,
+  "stage6_git_push_succeeded": false,
+  "stage6_unclosed_reason": "仅GitHub网络同步失败",
+  "source_file_sha256": {
+    "data/raw_fraud_cases_v3/stage2_3_authoritative_supplement_v1/stage2_3_final_200_v1.jsonl": "25e7207f01a86652a31328c7910324b9cfe816b0d16b3cf8c216e6230962705d",
+    "data/raw_fraud_cases_v3/stage6_full_conversion_audit_v1/stage6_final_200_converted_frozen_v1.jsonl": "2efaec37664d1d0544725ffdc04f7d1b75945dadbfff4eec5202328b07220c47",
+    "data/raw_fraud_cases_v3/stage6_full_conversion_audit_v1/stage6_final_200_training_v1.jsonl": "12ab1841253a69189d4bfeb7060f24c834a90437ed7fe530caaaca2218e1b418",
+    "data/raw_fraud_cases_v3/stage6_full_conversion_audit_v1/stage6_manifest_v1.json": "9b411943899fe8b2313aa7f4dada4e15266c569f5dd3a78a1d4b87c00b844dfa",
+    "data/raw_fraud_cases_v3/stage6_full_conversion_audit_v1/stage6_checksums_v1.sha256": "f8d6da4979fd99a8c27f2fc939c5ce19415a78f8c55afc617490f81cfe1a1ab9",
+    "data/raw_fraud_cases_v3/stage5_1_case0253_closure_v1/stage5_1_final_25_frozen_v1.jsonl": "bac75f94ac90fe4171fcba257f7d99a688d1e937b857e9449983ecbaabb6204d"
+  },
+  "output_file_sha256": {
+    "stage7_final_200_master_v1.jsonl": "adbf827ecee8b103c89862cc1090443064d8d2f3925293129d2fae3f55aa69fc",
+    "stage7_final_200_training_v1.jsonl": "12ab1841253a69189d4bfeb7060f24c834a90437ed7fe530caaaca2218e1b418",
+    "stage7_merge_audit_v1.jsonl": "050d0f559585289fd84380a61dfaa9f4e74b26b9476c4760466ee0a4584282bd",
+    "stage7_training_loading_contract_v1.json": "a6d877586d6511eda79bd833416a079b0e3eeaf6399676bad8829b33d702e506"
+  },
+  "git_branch": "experiment/self-play-skill-validation-v1",
+  "git_commit": "PENDING_STAGE7_COMMIT",
+  "git_push_succeeded": false,
+  "ready_for_dataset_split": false,
+  "stage_7_passed": false
+}

@@ -1,0 +1,21 @@
+{
+  "dataset_file": "stage7_final_200_training_v1.jsonl",
+  "record_id_field": "编号",
+  "model_input_field": "训练文本",
+  "target_label_field": "诈骗类别",
+  "audit_only_fields": [
+    "原始文本"
+  ],
+  "fields_forbidden_in_model_input": [
+    "编号",
+    "诈骗类别",
+    "原始文本",
+    "盲审状态",
+    "训练文本版本",
+    "来源URL",
+    "事实依据"
+  ],
+  "label_used_as_input": false,
+  "original_text_used_as_input": false,
+  "note": "训练加载器必须显式读取训练文本作为唯一语义输入，诈骗类别仅作为监督目标，编号仅用于追踪。"
+}
