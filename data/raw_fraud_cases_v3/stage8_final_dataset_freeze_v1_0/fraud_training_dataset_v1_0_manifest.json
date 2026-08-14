@@ -67,8 +67,9 @@
   "release_content_sha256": "e2642abf1d639f19748050f75f799214c8de74c55a3cf11baf378f5d76552c94",
   "release_content_hash_method": "按4个发布文件的规定顺序，以‘文件名+两个空格+文件SHA256’逐行连接（行间LF、末尾无换行）后计算SHA256",
   "git_branch": "experiment/self-play-skill-validation-v1",
-  "release_data_commit": "PENDING_STAGE8_DATA_COMMIT",
+  "release_data_commit": "e53752ec6c661a9e9f3b72fc2df187ce075396b6",
   "git_push_succeeded": false,
+  "git_push_error": "连接github.com:443超时；不可变数据提交推送失败，本地提交已保留。",
   "dataset_frozen": false,
   "ready_for_dataset_split": false,
   "stage_8_passed": false
