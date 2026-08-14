@@ -44,12 +44,12 @@
     "stage5_1_case0253_revision_history.jsonl": "6f50ad88886ae13c5eddb379b669f989b44d32075f8d060997de14c711e32b6f",
     "stage4_conversion_prompt_frozen_v1_1.txt": "7bcc14b2f80b3d9c779502fd309260b084916776b96eccc2d7e9e2bba38797c8",
     "stage5_1_final_25_frozen_v1.jsonl": "bac75f94ac90fe4171fcba257f7d99a688d1e937b857e9449983ecbaabb6204d",
-    "STAGE_5_1_CASE0253_CLOSURE_REPORT.md": "b15d508ba411c27ccc61c37facefb095c329e27140b1885f04020913468e9194"
+    "STAGE_5_1_CASE0253_CLOSURE_REPORT.md": "12e4ba927854f4431c9d7e5d45079c2375b382841f39dcc54b64a9ce3d7868fb"
   },
   "git_branch": "experiment/self-play-skill-validation-v1",
-  "git_commit": "pending",
-  "git_push_succeeded": false,
-  "git_sync_note": "在成果提交和推送后，以Git历史及最终执行报告为准。",
+  "git_commit": "2553ef39182ac1639c22e720e944f73edfb81fbb",
+  "git_push_succeeded": true,
+  "git_sync_note": "阶段5及阶段5.1闭环成果已推送到远程同名分支；本字段记录首次包含完整阶段5.1数据成果的提交。",
   "stage_5_closed": true,
   "stage_5_1_passed": true
 }
