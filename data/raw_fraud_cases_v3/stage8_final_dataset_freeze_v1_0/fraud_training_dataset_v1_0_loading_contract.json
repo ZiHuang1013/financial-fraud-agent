@@ -1,0 +1,26 @@
+{
+  "dataset_version": "FRAUD-TRAINING-DATASET-V1.0",
+  "training_file": "fraud_training_dataset_v1_0_training.jsonl",
+  "master_file": "fraud_training_dataset_v1_0_master.jsonl",
+  "record_id_field": "编号",
+  "model_input_field": "训练文本",
+  "target_label_field": "诈骗类别",
+  "audit_only_fields": [
+    "原始文本"
+  ],
+  "fields_forbidden_in_model_input": [
+    "编号",
+    "诈骗类别",
+    "原始文本",
+    "盲审状态",
+    "训练文本版本",
+    "来源URL",
+    "事实依据"
+  ],
+  "label_used_as_input": false,
+  "original_text_used_as_input": false,
+  "record_id_used_as_semantic_input": false,
+  "frozen": true,
+  "derivatives_must_record_release_content_sha256": true,
+  "immutable_version_policy": "不得覆盖V1.0；修订必须创建V1.0.1或V1.1并保存变更清单。"
+}
