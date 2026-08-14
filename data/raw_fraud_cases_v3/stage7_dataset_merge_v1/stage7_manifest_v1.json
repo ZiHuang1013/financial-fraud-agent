@@ -54,8 +54,9 @@
     "stage7_training_loading_contract_v1.json": "a6d877586d6511eda79bd833416a079b0e3eeaf6399676bad8829b33d702e506"
   },
   "git_branch": "experiment/self-play-skill-validation-v1",
-  "git_commit": "PENDING_STAGE7_COMMIT",
+  "git_commit": "9db9b78d286f241bb34e4f7379475156c1d1ed74",
   "git_push_succeeded": false,
+  "git_push_error": "连接github.com:443超时；阶段7首次推送失败。本地提交已保留。",
   "ready_for_dataset_split": false,
   "stage_7_passed": false
 }

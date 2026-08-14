@@ -34,11 +34,11 @@
 
 ## Git与下一阶段
 
-当前分支：`experiment/self-play-skill-validation-v1`。本报告生成时尚未创建阶段7提交，因此阶段状态保持 `stage_7_passed=false`、`ready_for_dataset_split=false`。只有实际提交并成功推送后才更新为通过。
+当前分支：`experiment/self-play-skill-validation-v1`。阶段7本地数据提交为 `9db9b78d286f241bb34e4f7379475156c1d1ed74`。推送时连接 `github.com:443` 超时，因此阶段状态保持 `stage_7_passed=false`、`ready_for_dataset_split=false`；本地提交已安全保留。
 
 ## 尚未解决的问题
 
-数据合并层面无未解决问题。外部问题仅为此前GitHub网络连接失败；本阶段完成后将重新尝试推送。
+数据合并层面无未解决问题。外部问题仅为GitHub网络连接失败，导致本地分支尚未与远程同步。
 
 ## 最终执行声明
 
