@@ -198,8 +198,9 @@
     "stage6_review_findings.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   "git_branch": "experiment/self-play-skill-validation-v1",
-  "git_commit": "PENDING_STAGE6_COMMIT",
+  "git_commit": "8a235e93ebf36e874bf313ab592e1e59611e5640",
   "git_push_succeeded": false,
+  "git_push_error": "连接github.com:443超时；两次推送均失败。本地提交已保留。",
   "ready_for_training": false,
   "stage_6_passed": false
 }
