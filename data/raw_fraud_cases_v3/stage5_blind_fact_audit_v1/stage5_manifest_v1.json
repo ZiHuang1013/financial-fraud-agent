@@ -1,0 +1,48 @@
+{
+  "dataset_version": "STAGE-5-BLIND-FACT-AUDIT-V1",
+  "audit_scope": "阶段4的25条小样；初次独立盲审",
+  "input_count": 25,
+  "audited_count": 25,
+  "pass_count": 24,
+  "reconversion_count": 1,
+  "manual_review_count": 0,
+  "exclude_count": 0,
+  "unsupported_fact_case_count": 0,
+  "conflict_case_count": 0,
+  "chronology_error_case_count": 0,
+  "post_event_leakage_case_count": 1,
+  "answer_leakage_case_count": 1,
+  "blind_fields": [
+    "编号",
+    "案件原文",
+    "训练文本"
+  ],
+  "labels_used_during_audit": false,
+  "previous_audit_results_used": false,
+  "external_sources_used": false,
+  "source_files": [
+    "data/raw_fraud_cases_v3/stage4_scene_conversion_pilot_v1/stage4_pilot_blind_input_v1.jsonl",
+    "data/raw_fraud_cases_v3/stage4_scene_conversion_pilot_v1/stage4_pilot_converted_texts_v1.jsonl"
+  ],
+  "source_file_sha256": {
+    "data/raw_fraud_cases_v3/stage4_scene_conversion_pilot_v1/stage4_pilot_blind_input_v1.jsonl": "2b2d4719c9398ec0d96526430134875009cec1a10834e794c11a0123dedb581b",
+    "data/raw_fraud_cases_v3/stage4_scene_conversion_pilot_v1/stage4_pilot_converted_texts_v1.jsonl": "922dcaaf64f23097727f2bddaa3cfeda03870cfe7ff314005313e6cb447d5d12"
+  },
+  "output_file_sha256": {
+    "stage5_blind_audit_input_v1.jsonl": "0c5b47e2e87f26af6fd2ad687e31e4781fca495cf3dcd8310850cc44393d510c",
+    "stage5_fact_unit_audit_v1.jsonl": "10a0909ae6944f5f36cb6f790eefa49f6d4447cc318e15ff233f9c68a948277b",
+    "stage5_adjudication_v1.jsonl": "943c92cc800ca0cf34e2c4662983b8dd65ea256d12cf9a043d3949292e684ce0",
+    "stage5_reconversion_queue_v1.jsonl": "83a2e7e778658f3cc4a6b46ae51e3313dfbdedf6162a2c9a81bfecbcf3b40e62",
+    "stage5_manual_review_queue_v1.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stage5_pilot_passed_frozen_v1.jsonl": "9bc6f02c782fc4b46be71fcb8b373b098eb73916be041cfeeef103d266e000dd",
+    "STAGE_5_BLIND_FACT_AUDIT_REPORT.md": "0ef2dc6c1ba92f07615c00a4ebf78173cc997d8fc672e7b495f442e3cc376e4a"
+  },
+  "systematic_conversion_bias_found": false,
+  "stage_4_prompt_revision_required": false,
+  "ready_for_full_200_conversion": false,
+  "stage_5_passed": false,
+  "blocking_case_ids": [
+    "CASE-0253"
+  ],
+  "note": "24条初审通过已冻结；CASE-0253须重转并再次盲审。阶段5尚未达到25/25闭环通过标准。"
+}
